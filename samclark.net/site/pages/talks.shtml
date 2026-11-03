@@ -4,11 +4,12 @@
 
 <head>
   <meta name="author" content="Samuel J. Clark">
-  <meta name="description" content="Samuel J. Clark's news page.">
+  <meta name="description" content="Samuel J. Clark's talks and presentations.">
   <meta name="keywords" content="Samuel J. Clark, Samuel Clark, Sam Clark, talks, presentations.">
   <meta property="og:title" content="Talks/Presentations">
   <meta property="og:description" content="Sam Clark's talks and presentations">
   <title>Samuel Clark - Talks/Presentations</title>
+  <link rel="canonical" href="https://samclark.net/site/pages/talks.shtml">
   <!--#include virtual="/site/includes/header.html" -->
 </head>
 

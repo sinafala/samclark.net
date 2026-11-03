@@ -9,6 +9,7 @@
   <meta property="og:title" content="title">
   <meta property="og:description" content="description">
   <title>Title</title>
+  <link rel="canonical" href="https://samclark.net/site/pages/page-name.shtml">
   <!--#include virtual="/site/includes/header.html" -->
 </head>
 

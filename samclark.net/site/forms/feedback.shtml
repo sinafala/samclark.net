@@ -38,9 +38,7 @@
 
         <label for="fb-message">Your message</label>
         <textarea id="fb-message" name="message" required
-                  placeholder="Type your feedback here...">
-
-        </textarea>
+                  placeholder="Type your feedback here..."></textarea>
 
         <label for="fb-email">
           Your email <span class="feedback-optional">(optional &mdash; only if you would like a
@@ -132,9 +130,12 @@
         body: data,
         headers: { 'X-Requested-With': 'fetch' }
       })
-      .then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); })
+      // Success only if the handler answers with JSON {"ok": true}. Anything
+      // else - an HTML error page, an empty body - counts as a failure, even
+      // with HTTP 200, so a visitor is never thanked for a message not sent.
+      .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
       .then(function (res) {
-        if (res && res.ok) {
+        if (res && res.ok === true) {
           setStatus('Thank you! Your feedback was sent. Returning...', 'ok');
           goToIndex();
         } else {

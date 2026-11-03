@@ -9,6 +9,7 @@
   <meta property="og:title" content="Projects">
   <meta property="og:description" content="Sam Clark's projects">
   <title>Samuel Clark - Projects</title>
+  <link rel="canonical" href="https://samclark.net/site/pages/projects.shtml">
   <!--#include virtual="/site/includes/header.html" -->
 </head>
 

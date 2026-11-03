@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<!-- One error page for 401, 403 and 404, set by ErrorDocument in /.htaccess.
+     Apache serves it with the original status code and sets REDIRECT_STATUS
+     (the code) and REDIRECT_URL (the address asked for), which the SSI
+     conditionals below use to word the page. Not in sitemap.xml (noindex). -->
+
+<head>
+  <meta name="author" content="Samuel J. Clark">
+  <meta name="description" content="The page asked for on samclark.net is not available.">
+  <meta name="keywords" content="Samuel J. Clark, Samuel Clark, Sam Clark">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Page Not Available">
+  <meta property="og:description" content="The page asked for on samclark.net is not available.">
+  <!--#if expr="v('REDIRECT_STATUS') == '404'" -->
+  <title>Samuel Clark - Page Not Found</title>
+  <!--#elif expr="v('REDIRECT_STATUS') == '403'" -->
+  <title>Samuel Clark - Not Available</title>
+  <!--#elif expr="v('REDIRECT_STATUS') == '401'" -->
+  <title>Samuel Clark - Password Required</title>
+  <!--#else -->
+  <title>Samuel Clark - Page Not Available</title>
+  <!--#endif -->
+  <!--#include virtual="/site/includes/header.html" -->
+</head>
+
+<body>
+
+<div class="container">
+
+  <header>
+    <!--#include virtual="/site/includes/nav-links-top.shtml" -->
+    <!--#if expr="v('REDIRECT_STATUS') == '404'" -->
+    <div class="sam-title">Page Not Found</div>
+    <!--#elif expr="v('REDIRECT_STATUS') == '403'" -->
+    <div class="sam-title">Not Available</div>
+    <!--#elif expr="v('REDIRECT_STATUS') == '401'" -->
+    <div class="sam-title">Password Required</div>
+    <!--#else -->
+    <div class="sam-title">Page Not Available</div>
+    <!--#endif -->
+  </header>
+
+  <main>
+
+    <div class="sam-block">
+
+      <!--#if expr="v('REDIRECT_STATUS') == '404'" -->
+      <p>
+        There is no page at <b><!--#echo var="REDIRECT_URL" --></b>. It may have moved when the
+        site was reorganized, or the address may contain a typo.
+      </p>
+      <!--#elif expr="v('REDIRECT_STATUS') == '403'" -->
+      <p>
+        <b><!--#echo var="REDIRECT_URL" --></b> can't be opened directly. Folders on this site
+        aren't listed; everything in them is linked from the site's pages.
+      </p>
+      <!--#elif expr="v('REDIRECT_STATUS') == '401'" -->
+      <p>
+        This part of the site is password-protected.
+      </p>
+      <!--#else -->
+      <p>
+        The page you asked for is not available.
+      </p>
+      <!--#endif -->
+
+      <p>
+        Try the <a href="/index.shtml" target="_parent">home page</a>, the
+        <a href="/site/pages/news.shtml" target="_parent">News</a> page, the
+        <a href="/site/pages/bibliography.shtml" target="_parent">Bibliography</a>, or
+        <a href="/site/search/search.shtml" target="_parent">search the site</a>. If a link on
+        this site brought you here, the <em>Send Feedback</em> button below will report it.
+      </p>
+
+    </div>
+
+  </main>
+
+  <footer><!--#include virtual="/site/includes/bottom.shtml" --></footer>
+
+</div>
+</body>
+</html>

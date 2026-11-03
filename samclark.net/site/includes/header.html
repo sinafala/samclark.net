@@ -9,6 +9,11 @@
 </script>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Phone browsers (iOS Safari) turn digit strings that look like phone
+     numbers into tap-to-call links in the link color: the news date
+     "2026-11-01-2" showed navy instead of green. Off site-wide; a real
+     number gets an explicit tel: link (links-contacts.shtml). -->
+<meta name="format-detection" content="telephone=no">
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://samclark.net/site/media/fullsize/sam.jpg">
@@ -18,7 +23,7 @@
 <meta property="og:image" content="https://samclark.net/site/media/fullsize/sam.jpg">
 <meta property="og:locale" content="en_US">
 <!-- CSS -->
-<link rel="stylesheet" type="text/css" href="/site/css/sam-styles.css?ver=60">
+<link rel="stylesheet" type="text/css" href="/site/css/sam-styles.css?ver=64">
 <!-- MathJax config (site-wide). Must run BEFORE the loader below.
      matchFontHeight:false stops MathJax from sizing math by MEASURING the
      surrounding font: that measurement reads getBoundingClientRect, which

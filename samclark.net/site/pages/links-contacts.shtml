@@ -9,6 +9,7 @@
   <meta property="og:title" content="Links/Contacts">
   <meta property="og:description" content="Sam Clark's links and contacts">
   <title>Samuel Clark - Links/Contacts</title>
+  <link rel="canonical" href="https://samclark.net/site/pages/links-contacts.shtml">
   <!--#include virtual="/site/includes/header.html" -->
 </head>
 
@@ -40,7 +41,7 @@
           OSU email:
           <a href="mailto:clark.2962@osu.edu?subject=From%20samclark.net">clark.2962 /at/ osu.edu</a>
         </li>
-        <li>Office phone: +1 (614) 292-6681</li>
+        <li>Office phone: <a href="tel:+16142926681">+1 (614) 292-6681</a></li>
         <li>Office: 60E Townshend Hall, Institute for Population Research</li>
         <li>Mail: 238 Townshend Hall, 1885 Neil Avenue Mall, Columbus, OH 43210, USA</li>
       </ul>

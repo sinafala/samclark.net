@@ -9,6 +9,7 @@
   <meta property="og:title" content="Verbal Autopsy">
   <meta property="og:description" content="Sam Clark project: verbal autopsy (VA)">
   <title>Samuel Clark - Verbal Autopsy</title>
+  <link rel="canonical" href="https://samclark.net/site/projects/verbal-autopsy.shtml">
   <!--#include virtual="/site/includes/header.html" -->
 </head>
 
@@ -246,7 +247,7 @@
       </p>
       <ul>
         <li>
-          <a href="https://oxford.universitypressscholarship.com/view/10.1093/oso/9780198862437.001.0001/oso-9780198862437-chapter-11" target="_blank">Verbal
+          <a href="https://doi.org/10.1093/oso/9780198862437.003.0011" target="_blank">Verbal
           Autopsy Interview Standardization Study: A report from the field</a>
         </li>
       </ul>

@@ -9,6 +9,7 @@
   <meta property="og:title" content="Mountain Bike+">
   <meta property="og:description" content="Sam Clark's mountain biking and other activities">
   <title>Samuel Clark - Mountain Bike+</title>
+  <link rel="canonical" href="https://samclark.net/site/pages/mtb.shtml">
   <!--#include virtual="/site/includes/header.html" -->
   <!-- Leaflet + photo map (USA 2026 section) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"
@@ -447,7 +448,7 @@
       <!-- 71 : IMG_7861.jpeg -->
       <div class="sam-image" id="p2026-71">
         <a href="/site/media/fullsize/west-coast-mtb-2026-71.jpg" target="_blank"><img class="mtb" title="Dead Indian Campground, Chief Joseph Scenic Highway, Wyoming" alt="Dead Indian Campground, Chief Joseph Scenic Highway, Wyoming" src="/site/media/thumbs/west-coast-mtb-2026-71.jpg" loading="lazy"></a>
-        <a href="#map-71" class="sam-maplink" data-photo="71">Dead Indian Campground, Chief Joseph Scenic Highway, Wyoming. It rained about 40 minutes after I woke up - hence breakfast was curtailed and under the car's life gate.</a> <a href="#usa-2026" class="back">&#x25B2;</a>
+        <a href="#map-71" class="sam-maplink" data-photo="71">Dead Indian Campground, Chief Joseph Scenic Highway, Wyoming. It rained about 40 minutes after I woke up - hence breakfast was curtailed and under the car's liftgate.</a> <a href="#usa-2026" class="back">&#x25B2;</a>
       </div>
 
       <!-- 72 : IMG_7869.jpeg -->

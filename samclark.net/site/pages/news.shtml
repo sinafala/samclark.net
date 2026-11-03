@@ -9,6 +9,7 @@
   <meta property="og:title" content="News">
   <meta property="og:description" content="Sam Clark's news and updates">
   <title>Samuel Clark - News</title>
+  <link rel="canonical" href="https://samclark.net/site/pages/news.shtml">
   <!--#include virtual="/site/includes/header.html" -->
 </head>
 
@@ -1434,7 +1435,7 @@
         <a href="https://www.linkedin.com/in/luiz-fernando-burns-0b055926/?originalSubdomain=br" target="_blank">Luiz
         Fernando (Burns)</a> who directs the mortality surveillance unit in the Department of
         Pathology at the University of S&atilde;o Paulo,
-        <a href="https://www.agincourt.co.za/staff-page/ryan" target="_blank">Ryan Wagner</a> who
+        <a href="https://www.wits.ac.za/people/academic-a-z-listing/w/ryanwagnerwitsacza/" target="_blank">Ryan Wagner</a> who
         co-directs the new minimally-invasive tissue sample (MITS) project at the Agincourt health
         and demographic surveillance system (HDSS) site, and Alison Castle at the
         <a href="https://www.ahri.org" target="_blank">Africa Health Research Institute</a> (AHRI)

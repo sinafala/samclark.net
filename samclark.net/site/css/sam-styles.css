@@ -27,7 +27,7 @@
      11. HORIZONTAL RULES      hr base + nav-*, subnav-* variants, header divider
      12. TOP NAVBAR            shared header navigation + dropdowns + home avatar
      13. FOOTER                shared page footer + "Send Feedback" button
-     14. BIBLIOGRAPHY          citation hanging-indent + author highlight
+     14. BIBLIOGRAPHY          citation hanging-indent + search/filter controls
      15. PILL NAVIGATION       legacy inline-pill nav (older pages)
      16. IMAGES & MEDIA        img.*, video.*, iframe.* classes
      17. IMAGE GALLERIES       .gallery grid + figure tiles
@@ -139,6 +139,16 @@
    children never overflow their parent. */
 * {
   box-sizing: border-box;
+}
+
+/* A <select> sizes itself to its longest <option>, so a long entry in an
+   Index picker (news.shtml, talks.shtml) made the closed box wider than
+   a phone screen and pushed the whole page sideways. Cap every select
+   at its container's width - the same idea as max-width on images.
+   Only the closed box is affected; the open option list is drawn by
+   the browser. */
+select {
+  max-width: 100%;
 }
 
 /* Page sheet. */
@@ -390,11 +400,31 @@ div.sam-bold-block {
   line-height: 15px;
 }
 
-/* Slightly wider container used by the index page (sam.jpg + intro). */
+/* Slightly wider container for the "Index" heading + jump <select> at
+   the top of news, talks, bibliography, mtb, rda, verbal-autopsy and
+   the OSU sociology bibliography. */
 div.sam-block-index {
   max-width:     585px;
   margin:        0 auto 10px auto;
   font-size:     13px;
+}
+
+/* "Index" label and picker on one flex row. The select may shrink
+   (min-width: 0) into the space left after the label, so a long option
+   never pushes it past the column, and on phones the label and picker
+   stay on one line instead of wrapping (a shorter fixed header). The
+   gap stands in for the space that flex layout drops between them.
+   Child combinators only: the OSU sociology page nests its h1 inside
+   .socbib-bar and keeps its own layout. */
+div.sam-block-index > h1 {
+  display:     flex;
+  align-items: center;
+  gap:         0.25em;
+}
+
+div.sam-block-index > h1 > select {
+  flex:      0 1 auto;
+  min-width: 0;
 }
 
 /* Same as .sam-block plus a little vertical padding so the block is
@@ -692,7 +722,9 @@ hr.subnav-bottom {
      * a middle group of dropdown buttons (.navbar-mid > .dropdown ...)
 
    Markup lives in /site/includes/nav-links-top.shtml. Dropdown menus
-   use absolute positioning and appear on :hover of the parent .dropdown.
+   use absolute positioning and appear on :hover of the parent .dropdown,
+   or while keyboard focus is inside it (Tab), so every link can be
+   reached from the keyboard.
    ============================================================================ */
 
 .navbar {
@@ -762,6 +794,33 @@ a.dropbtn {
   display: block;
 }
 
+/* Keyboard access. A menu also opens while keyboard focus is inside it:
+   Tab to a top-level button and its menu opens; Tab again walks its links.
+   Chrome and Firefox leave focus on a button after a mouse click, which
+   would pin its menu open; the second rule closes it once the mouse leaves
+   unless that focus came from the keyboard (:focus-visible). Browsers
+   without :has() ignore the second rule (a clicked menu then stays open
+   until the next click elsewhere). Tested in Chromium, WebKit, Firefox. */
+.dropdown:focus-within .dropdown-content {
+  display: block;
+}
+
+/* The second rule applies only where the main pointer can hover (mouse,
+   trackpad). On a touch screen a tap gives the button focus without
+   :hover (Chrome on Android), so the rule would hide the menu the tap
+   had just opened; there the menu stays open until a tap elsewhere. */
+@media (hover: hover) {
+  .dropdown:has(.dropbtn:focus:not(:focus-visible)):not(:hover) .dropdown-content {
+    display: none;
+  }
+}
+
+/* Show where keyboard focus is (the button rule above removes the
+   outline): same green as hover. */
+.dropdown .dropbtn:focus-visible {
+  background-color: green;
+}
+
 /* Individual menu links inside the dropdown panel. */
 .dropdown-content a {
   display:         block;
@@ -773,7 +832,8 @@ a.dropbtn {
   text-decoration: none;
 }
 
-.dropdown-content a:hover {
+.dropdown-content a:hover,
+.dropdown-content a:focus-visible {
   background-color: #ddd;
 }
 
@@ -797,6 +857,13 @@ a.dropbtn {
   display: block;
   width:   var(--navbar-height);
   height:  var(--navbar-height);
+}
+
+/* Keyboard focus on the avatar: the image covers the green focus
+   background, so draw an inset green ring over its edge instead. */
+.navbar-home .dropbtn:focus-visible {
+  outline:        2px solid green;
+  outline-offset: -2px;
 }
 
 
@@ -859,14 +926,205 @@ a.sam-feedback-btn:focus {
 /* ============================================================================
    14. BIBLIOGRAPHY
    ============================================================================
-   Hanging-indent citation paragraph + a small inline author highlight.
-   Bibliography page also uses h2.bib-year and h3.bib (see section 5).
+   Hanging-indent citation paragraph, plus the search and filter controls
+   at the top of bibliography.shtml (driven by /site/js/bib-filter.js; see
+   the header comment there for the page contract). Bibliography page also
+   uses h2.bib-year and h3.bib (see section 5).
+
+   The controls copy the look of the OSU sociology bibliography's controls
+   (page-scoped socbib-* styles in that page): 10-11 px type, #c8c8c8
+   borders, navy text, green hover, pale-blue pressed chips.
    ============================================================================ */
 
 /* Hanging-indent: first line starts 20 px to the left of the wrap. */
 p.bibliography {
   text-indent:  -20px;
   padding-left: 20px;
+}
+
+/* --- Search and filters ------------------------------------------- */
+
+/* Index bar: the Show/Hide filters button, then the "Index:" picker (the
+   order the OSU sociology bibliography uses), wrapping onto a second line
+   when the column is too narrow. */
+div.bibfilter-bar {
+  display:     flex;
+  flex-wrap:   wrap;
+  align-items: baseline;
+  gap:         0 10px;
+}
+
+div.bibfilter-bar > h1 {
+  flex:      0 1 auto;
+  min-width: 0;
+}
+
+div.bibfilter-bar > .bibfilter-btn {
+  white-space: nowrap;
+}
+
+/* Buttons and chips. Pressed chips are pale blue with a navy border. */
+.bibfilter-btn {
+  font-family:   inherit;
+  font-size:     11px;
+  line-height:   14px;
+  padding:       3px 8px;
+  border:        1px solid #c8c8c8;
+  border-radius: 4px;
+  background:    #fff;
+  color:         #0000A0;
+  cursor:        pointer;
+}
+
+.bibfilter-btn:hover,
+.bibfilter-btn:focus-visible {
+  color:        green;
+  border-color: green;
+}
+
+.bibfilter-btn[aria-pressed="true"] {
+  background:   #eaeaff;
+  border-color: #0000A0;
+  color:        #0000A0;
+  font-weight:  bold;
+}
+
+.bibfilter-chip {
+  font-size:   10px;
+  line-height: 13px;
+  padding:     2px 6px;
+}
+
+/* Entry count inside a chip, and the "Type:" / "Topic:" row labels. */
+.bibfilter-n {
+  color:       #555;
+  font-weight: normal;
+}
+
+.bibfilter-label {
+  align-self:   center;
+  margin-right: 2px;
+  font-size:    11px;
+  color:        #555;
+}
+
+/* The panel under the bar is part of the fixed header, so it is capped
+   to leave a strip of entries visible; in a short window it scrolls
+   inside itself. 370 px (phone) and 245 px (desktop) are the rest of
+   the header, the footer and that strip - the same figures as the OSU
+   page. The desktop cap divides out the body zoom, which scales vh. */
+.bibfilter-panel {
+  max-height:     max(100px, calc(100vh - 370px));
+  overflow-y:     auto;
+  padding-bottom: 2px;
+}
+
+/* Keep [hidden] effective even if a display rule is added to these later. */
+.bibfilter-hdr[hidden],
+.bibfilter-panel[hidden],
+.bibfilter-count[hidden],
+.bibfilter-btn[hidden] {
+  display: none;
+}
+
+/* Search box and year range. */
+.bibfilter-tools {
+  display:     flex;
+  flex-wrap:   wrap;
+  gap:         5px 10px;
+  align-items: center;
+  margin:      0 0 6px 0;
+  font-size:   11px;
+  color:       #555;
+}
+
+.bibfilter-tools label {
+  display:     inline-flex;
+  gap:         4px;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.bibfilter-field {
+  font-family:   inherit;
+  color:         #111;
+  background:    #fff;
+  border:        1px solid #c8c8c8;
+  border-radius: 4px;
+  padding:       2px 5px;
+}
+
+.bibfilter-field:focus {
+  outline:      none;
+  border-color: green;
+}
+
+.bibfilter-search {
+  flex:      1 1 180px;
+  min-width: 0;
+}
+
+.bibfilter-year {
+  width: 56px;
+}
+
+/* A row of chips: types, then topics. */
+.bibfilter-row {
+  display:   flex;
+  flex-wrap: wrap;
+  gap:       4px;
+  margin:    4px 0;
+}
+
+/* "Showing N of M entries - Reset". Shown whenever a filter is on, even
+   with the panel closed, so a filtered page never looks complete. */
+p.bibfilter-count {
+  margin:    2px 0 8px 0;
+  font-size: 11px;
+  color:     #555;
+}
+
+.bibfilter-sep {
+  margin: 0 5px;
+  color:  #999;
+}
+
+.bibfilter-reset {
+  font-family: inherit;
+  font-size:   11px;
+  background:  none;
+  border:      0;
+  padding:     0;
+  color:       #0000A0;
+  cursor:      pointer;
+}
+
+.bibfilter-reset:hover,
+.bibfilter-reset:focus-visible {
+  color: green;
+}
+
+/* Shown in place of the list when nothing matches. */
+p.bibfilter-empty {
+  padding:    20px 0;
+  text-align: center;
+  color:      #555;
+}
+
+/* Phones: full-width search box, wider year boxes for the 16 px type
+   that section 2 sets on form fields, and bigger tap targets. */
+@media (max-width: 779px) {
+  .bibfilter-search { flex-basis: 100%; }
+  .bibfilter-year   { width: 72px; }
+  .bibfilter-btn    { font-size: 13px; line-height: 16px; padding: 5px 10px; }
+  .bibfilter-chip   { font-size: 11px; line-height: 14px; padding: 4px 7px; }
+}
+
+/* Desktop: fields follow the 11 px control type (section 2's 16 px rule
+   is phone-only), and the panel cap allows for the body zoom. */
+@media (min-width: 780px) {
+  .bibfilter-field { font-size: 11px; }
+  .bibfilter-panel { max-height: max(100px, calc(100vh / var(--desktop-zoom) - 245px)); }
 }
 
 
