@@ -27,6 +27,8 @@
         Index
         <select name="index" onchange="location = this.value; this.selectedIndex = 0;">
           <option value="#beginning">Date: Event</option>
+          <option value="#2026-11-26">2026-11-26: Flow-field Forecasting, Interim Update</option>
+          <option value="#2026-11-10">2026-11-10: Flow-field Forecasting, Final Draft</option>
           <option value="#2026-11-01-2">2026-11-01-2: OSU Sociology Publications</option>
           <option value="#2026-11-01">2026-11-01: Research Preview, Flow-field Forecasting</option>
           <option value="#2026-10-17">2026-10-17: Preprint, Multimodal AI for VA</option>
@@ -101,6 +103,80 @@
     <div id="beginning" class="sam-block">
 
       <!-- %%%%%%%%%%%% -->
+      <h1 class="sam-date" id="2026-11-26">
+        2026-11-26 <a href="#beginning" class="back">&#x25B2;</a>
+      </h1>
+      <!-- %%%%%%%%%%%% -->
+
+      <h2>Interim Results: Flow-field Mortality Forecasting on Two Data Sets</h2>
+
+      <p>
+        I have updated the research preview of my
+        <a href="/site/news-pages/flow-field.shtml" target="_blank">flow-field mortality
+        forecasting</a> work with interim results from the update of the paper on arXiv now in
+        progress, which adds the United Nations' World Population Prospects as a second data set.
+        In an overall comparison of thirteen forecasters on the Human Mortality Database, with
+        forecasts from 1955&ndash;2000,
+        the flow-field trend (the flow-field with the trend of each population's departure from it)
+        ranks first in 99% of the draws at 1&ndash;15 years ahead and in 100% at 16&ndash;25 years.
+        On a test half of the countries in the World Population Prospects, a tensor forecast built
+        from the flow-field and MDMx ranks first in 60% of the draws at 1&ndash;15 years, against
+        36% for bayesLife, which ranks first more often at 16&ndash;25 years.
+      </p>
+
+      <p>
+        These results replace those of the <a href="#2026-11-10">10 November preview</a>. Since
+        then the forecasts of the flow-field and MDMx start from the last observed schedule
+        smoothed over age, so the noise of a single year's rates at single ages no longer carries
+        into every forecast; each data set has a third forecaster, built from the flow-field and
+        MDMx; and the flow-field and MDMx take a form of their own on each data set. The preview
+        now also gives the error and bias of the forecasts up to 50 years ahead, forecasts for the
+        27 countries whose mortality the UN models with HIV/AIDS (an advanced pilot), and brief
+        summaries of the paper's other new results: no types of mortality age pattern beyond the
+        level, eras of change whose timing is particular to each population, and models of wars,
+        epidemics and HIV/AIDS.
+      </p>
+
+      <div class="sam-image">
+        <a href="/site/news-pages/flow-field.shtml" target="_blank"><img class="mtb" style="width: 70%; height: auto;" title="Forecast comparison by method: click for the full research preview" alt="Table comparing the flow-field forecasters with other mortality forecasters and a random-walk baseline on the Human Mortality Database and the World Population Prospects, each fitted only to data up to the start of its forecast: share of draws ranked first and mean rank at 1 to 15 and 16 to 25 years ahead, and error in life expectancy; the flow-field trend ranks first on the HMD, and the tensor forecast first on a test half of the WPP countries, ahead of bayesLife" src="/site/media/thumbs/method-comparison-table-2026-11-26.JPG"></a>
+      </div>
+
+      <!-- %%%%%%%%%%%% -->
+      <h1 class="sam-date" id="2026-11-10">
+        2026-11-10 <a href="#beginning" class="back">&#x25B2;</a>
+      </h1>
+      <!-- %%%%%%%%%%%% -->
+
+      <h2>Final Draft Results: Flow-field Mortality Forecasting</h2>
+
+      <p>
+        I have updated the research preview of my
+        <a href="/site/news-pages/flow-field-2026-11-10.shtml" target="_blank">flow-field mortality
+        forecasting</a> work with the results of the final draft of the paper. With forecasts from
+        1955&ndash;2000, the flow-field method ranked first among twelve forecasters in 66% of the
+        draws of an overall comparison, ahead of bayesLife fitted to the last 50 years (24%), which
+        ranks first at 1&ndash;10 years ahead. Against bayesLife, the flow-field forecasts life
+        expectancy more accurately and with much less bias, for about four orders of magnitude less
+        computation.
+      </p>
+
+      <p>
+        These results replace those of the <a href="#2026-11-01">1 November preview</a>. The
+        evaluation now uses the Human Mortality Database release of 29 October 2026, and two
+        corrections to the inputs of the comparison methods (the smoothing of their death rates at
+        ages where small populations record no deaths, and the age pattern from which bayesLife's
+        schedules start) improved their age-specific forecasts, bayesLife's above all. Consequently,
+        the flow-field's share of first places fell from 90% to 66%, and bayesLife moved from fifth
+        place to second. The forecasts from 2005&ndash;2015 are no longer described as held out,
+        because parts of the flow-field and of MDMx were chosen by their errors at start years up to
+        2010.
+      </p>
+
+      <div class="sam-image">
+        <a href="/site/news-pages/flow-field-2026-11-10.shtml" target="_blank"><img class="mtb" style="width: 70%; height: auto;" title="Forecast comparison by method" alt="Table comparing the flow-field method with other mortality forecasters and a random-walk baseline on Human Mortality Database data, each fitted only to data up to the start of its forecast: share of draws ranked first, mean rank, and error in life expectancy, including forecasts from 2005 to 2015; the flow-field ranks first and bayesLife second" src="/site/media/thumbs/method-comparison-table-2026-11-10.JPG"></a>
+      </div>
+
+      <!-- %%%%%%%%%%%% -->
       <h1 class="sam-date" id="2026-11-01-2">
         2026-11-01-2 <a href="#beginning" class="back">&#x25B2;</a>
       </h1>
@@ -129,7 +205,7 @@
 
       <p>
         I have updated the research preview of my
-        <a href="/site/news-pages/flow-field.shtml" target="_blank">flow-field mortality
+        <a href="/site/news-pages/flow-field-2026-11-01.shtml" target="_blank">flow-field mortality
         forecasting</a> work. The new evaluation uses the Human Mortality Database with each method seeing only the data up to the year its forecast
         starts. With forecasts from 1955&ndash;2000, the flow-field method ranked first among twelve
         forecasters in 90% of the draws of a comprehensive comparison, and it kept its lead on
@@ -137,7 +213,7 @@
       </p>
 
       <div class="sam-image">
-        <a href="/site/news-pages/flow-field.shtml" target="_blank"><img class="mtb" style="width: 70%; height: auto;" title="Forecast comparison by method" alt="Table comparing the flow-field method with six other mortality forecasters and a random-walk yardstick on Human Mortality Database data, forecasts made in real time: share of draws ranked first, mean rank, and error in life expectancy, including held-out forecasts from 2005 to 2015; the flow-field ranks first" src="/site/media/thumbs/method-comparison-table.JPG"></a>
+        <a href="/site/news-pages/flow-field-2026-11-01.shtml" target="_blank"><img class="mtb" style="width: 70%; height: auto;" title="Forecast comparison by method" alt="Table comparing the flow-field method with six other mortality forecasters and a random-walk yardstick on Human Mortality Database data, forecasts made in real time: share of draws ranked first, mean rank, and error in life expectancy, including held-out forecasts from 2005 to 2015; the flow-field ranks first" src="/site/media/thumbs/method-comparison-table.JPG"></a>
       </div>
 
       <!-- %%%%%%%%%%%% -->
@@ -669,7 +745,7 @@
         (Barbara Piperata and Sean Downey), and me in Sociology created the
         <a href="https://healmod.osu.edu" target="_blank">Health and Environment Modeling
         Co-laboratory (HEALMOD)</a> with support from the College of Arts and Sciences and the
-        School of Public Health at OSU. Together we applied for and received a
+        College of Public Health at OSU. Together we applied for and received a
         "<a href="https://news.osu.edu/good-to-great-grants-recipients-announced/" target="_blank">Good
         to Great</a>" grant from the Office of Academic Affairs to support the initial setup and
         growth of HEALMOD. We have two postdocs and a number of projects getting going, and we are

@@ -27,26 +27,20 @@
     <div class="sam-block">
 
       <div class="sam-links-list">
-        <a href="/site/cv/Samuel-Clark_CV.pdf?ver=15" target="_blank">Full CV - PDF with Links</a>
+        <a href="/site/cv/Samuel-Clark_CV.pdf?ver=15" target="_blank">Full CV - PDF</a>
         <div class="sam-note">Updated <!--#include virtual="/site/cv/cv-updated-date.txt" --></div>
       </div>
 
       <div class="sam-links-list">
-        <a href="/site/cv/Samuel-Clark_CV-short.pdf?ver=15" target="_blank">Abridged CV - PDF with
-        Links</a>
+        <a href="/site/cv/Samuel-Clark_CV-short.pdf?ver=15" target="_blank">Abridged CV - PDF</a>
         <div class="sam-note">Updated <!--#include virtual="/site/cv/cv-updated-date.txt" --></div>
       </div>
 
-      <!-- <div class="pdf-onepage">
-      <div id="pdfHost">
-      <canvas id="pdfCanvas"></canvas>
-      </div>
-      </div> -->
-
-      <div class="sam-image">
-        <a href="/site/media/fullsize/Pendleton2025.jpg" target="_blank"><img class="mtb" title="Saguaro cactus, Arizona" alt="Saguaro cactus, Arizona" src="/site/media/thumbs/Pendleton2025.jpg"></a>
-        Pendleton, OR Back Roads, 2025
-      </div>
+      <!-- The full CV in the PDF.js viewer: scroll, page, zoom, find, print and download.
+           Its options are in /site/js/pdf-viewer.js, which must load before the iframe. -->
+      <script src="/site/js/pdf-viewer.js?ver=1"></script>
+      <iframe class="pdf-viewer" title="Full CV (PDF viewer)"
+        src="/site/vendor/pdfjs-6.5.438/web/viewer.html?file=/site/cv/Samuel-Clark_CV.pdf"></iframe>
 
     </div>
 

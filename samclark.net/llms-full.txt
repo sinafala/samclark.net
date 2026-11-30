@@ -1,6 +1,6 @@
 # Samuel J. Clark: full text of samclark.net
 
-> Text of the main research pages of samclark.net, the website of Samuel J. Clark, Professor of Sociology at The Ohio State University. Generated on 2026-10-24 from the site's pages; the pages themselves are authoritative if they differ. Index: https://samclark.net/llms.txt
+> Text of the main research pages of samclark.net, the website of Samuel J. Clark, Professor of Sociology at The Ohio State University. Generated on 2026-11-26 from the site's pages; the pages themselves are authoritative if they differ. Index: https://samclark.net/llms.txt
 
 ---
 
@@ -8,7 +8,7 @@
 
 Source: https://samclark.net/
 
-I develop statistical methods, open-source software, and data resources to measure population health - above all mortality - where the underlying data are incomplete, and I apply them in Africa, at global scale, and increasingly in the United States.
+I am a formal demographer and sociologist. I develop statistical methods, open-source software, and data resources to measure population health – primarily mortality – where the underlying data are incomplete. I use them to study how inequality, households, and migration shape health in sub-Saharan Africa and the US.
 
 [CV](https://samclark.net/site/pages/cv.shtml) · [Bibliography](https://samclark.net/site/pages/bibliography.shtml) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=UrIBW-IAAAAJ) · [ORCID](https://orcid.org/0000-0002-4929-6231) · [Contact](https://samclark.net/site/pages/links-contacts.shtml)
 
@@ -18,7 +18,7 @@ My work has four main strands, most of them with [open-source software](https://
 
 - **Cause of death.** Methods for [verbal autopsy](https://samclark.net/site/projects/verbal-autopsy.shtml), including the InSilicoVA algorithm and the openVA tools, which are moving into routine use in national civil registration and vital statistics systems, and new AI methods that also read the verbal autopsy narrative.
 - **Reference Data Archive.** I led the creation of the [Reference Data Archive](https://samclark.net/site/projects/rda.shtml), a global archive of reference deaths for training and validating cause-of-death methods, hosted by WHO since December 2025 at [data.who.int/rda](https://data.who.int/rda).
-- **Mortality models.** Low-dimensional models of age-specific mortality: [SVD-Comp](https://samclark.net/site/projects/methods.shtml#svd-comp), a version of which has been part of UN World Population Prospects since the 2022 revision, and its successor [MDMx](https://arxiv.org/abs/2603.20518), which models many populations through time in a single framework to smooth, estimate, and forecast mortality. Try the [MDMx app](https://samclark.shinyapps.io/mdmx); an interactive [tutorial](https://samclark.net/site/tutorials/svd-demography.shtml) explains the SVD, SVD-Comp, and how MDMx extends them.
+- **Mortality models.** Low-dimensional models of age-specific mortality: [SVD-Comp](https://samclark.net/site/projects/methods.shtml#svd-comp), a version of which has been part of UN World Population Prospects since the 2022 revision, and its successor [MDMx](https://samclark.net/site/projects/mdmx.shtml), which models many populations through time in a single framework to smooth, estimate, and forecast mortality. Try the [MDMx app](https://samclark.shinyapps.io/mdmx); an interactive [tutorial](https://samclark.net/site/tutorials/svd-demography.shtml) explains the SVD, SVD-Comp, and how MDMx extends them.
 - **Small-area estimation.** Space-time estimates of child mortality from household surveys, a [project](https://samclark.net/site/projects/small-area-estimates.shtml) I started at the University of Washington that Jon Wakefield now leads, including subnational estimates for UNICEF.
 
 Leadership and service:
@@ -32,9 +32,13 @@ Leadership and service:
 
 ### 2026-11
 
+#### OSU Sociology Department Bibliography
+
 I have compiled a searchable [bibliography of the OSU Department of Sociology](https://samclark.net/site/news-pages/osu-sociology-bibliography-2026-11.shtml): 3,716 published and forthcoming works by members of the department, which can be arranged by person, topic, year, subfield, journal, and type. It is an unofficial compilation, not a publication of the university or the department.
 
-Preliminary results from my [flow-field mortality forecasting](https://samclark.net/site/news-pages/flow-field.shtml) work, updated in November 2026: in a real-time evaluation on the Human Mortality Database, with forecasts from 1955–2000, the flow-field method ranked first among twelve forecasters in 90% of the draws of a comprehensive comparison, and it kept its lead on forecasts from 2005–2015 held out of every modelling choice.
+#### Update to MDMx Mortality Forecasting Work
+
+Interim results from my [flow-field mortality forecasting](https://samclark.net/site/news-pages/flow-field.shtml) work (26 November 2026), from the update of the arXiv paper in progress, now on two data sets. In an overall comparison of thirteen forecasters on the Human Mortality Database, with forecasts from 1955–2000, the flow-field trend (the flow-field with the trend of each population's departure from it) ranks first in 99% of the draws at 1–15 years ahead and in 100% at 16–25 years. On a test half of the countries in the UN's World Population Prospects, a tensor forecast built from the flow-field and MDMx ranks first in 60% of the draws at 1–15 years, against 36% for bayesLife, the UN's own method, which ranks first more often at 16–25 years. Click the table below, or follow this link to the [full research preview](https://samclark.net/site/news-pages/flow-field.shtml), which also gives the error and bias of the forecasts up to 50 years ahead and brief summaries of the paper's other results.
 
 ### 2026-10
 
@@ -80,7 +84,7 @@ Samuel J. Clark, Professor, Department of Sociology, The Ohio State University
 
 - Email: [work /at/ samclark.net](mailto:work@samclark.net?subject=From%20samclark.net)
 - OSU email: [clark.2962 /at/ osu.edu](mailto:clark.2962@osu.edu?subject=From%20samclark.net)
-- Office phone: +1 (614) 292-6681
+- Office phone: [+1 (614) 292-6681](tel:+16142926681)
 - Office: 60E Townshend Hall, Institute for Population Research
 - Mail: 238 Townshend Hall, 1885 Neil Avenue Mall, Columbus, OH 43210, USA
 
@@ -184,7 +188,7 @@ To make the VA cause-coding algorithms fast and easily available using a familia
 
 [Clarissa Surek-Clark](http://www.clarissasurekclark.name) has led the openVA Team's thinking around the VA interview. Drawing on her experience as a professional translator and interpreter and training as a sociolinguist, she is curious to know how VA interviews are conducted across a variety of cultural and linguistic settings. VAs are conducted in many different languages, and sometimes multiple languages are used in a single interview; however, the questionnaire is typically in English or other official language. This results in (a lot of) *ad hoc* translation and interpreting. We want to know how this affects the VA data and the eventual comparability of causes of death ascertained through VA.
 
-- [Verbal Autopsy Interview Standardization Study: A report from the field](https://oxford.universitypressscholarship.com/view/10.1093/oso/9780198862437.001.0001/oso-9780198862437-chapter-11)
+- [Verbal Autopsy Interview Standardization Study: A report from the field](https://doi.org/10.1093/oso/9780198862437.003.0011)
 
 ## Additional papers
 
@@ -216,9 +220,31 @@ All three papers are open access. Code for our replication is on [GitHub](https:
 
 Source: https://samclark.net/site/projects/rda.shtml
 
-I am leading a project to create a **Reference Data Archive** for verbal autopsy and other mortality data. The [openVA Team](https://openva.net) has played a central role in this project, especially [Yue Chu](https://y-chu.github.io) and [Jason Thomas](https://jarathomas.github.io). The archive is hosted at the [WHO](https://www.ungeneva.org/en/about/organizations/who) Headquarters in Geneva at [**https://data.who.int/rda**](https://data.who.int/rda) and is publicly available to all researchers and VA users. The overall objective is to improve verbal autopsy cause of death ascertainment, especially in routine mortality surveillance. Deaths will come from the [CHAMPS](https://champshealth.org) and COMSA projects - [Mozambique](https://publichealth.jhu.edu/institute-for-international-programs/our-work/countrywide-mortality-surveillance-for-action-comsa-in-mozambique) and [Sierra Leone](https://www.healsl.org), the sites that are part of the [MITS Alliance](https://mitsalliance.org), and the Brazilian mortality surveillance system (SVO), starting with the city of [São Paulo SVO](https://svoc.usp.br/). The [Gates Foundation](https://www.gatesfoundation.org) supported this work and the team has included Doris Ma Fat, Philippe Boucher, and George Vasilache associated with the *Data, Digital Health, Analytics and AI Department (DDA)* of the WHO; [Kobus Herbst](https://www.ahri.org/scientist/kobus-herbst/) and [Brendan Gilbert](https://www.linkedin.com/in/brendan-gilbert-6026b949/) at [AHRI](https://www.ahri.org); and [Norman Goco](https://www.linkedin.com/in/normangoco/) and [David Plotner](https://www.linkedin.com/in/david-plotner/) at [RTI](https://www.rti.org). Below is a more detailed motivation and explanation of the archive.
+The **Reference Data Archive (RDA)** is an archive of *reference deaths* at the [WHO](https://www.who.int): deaths whose cause was established independently, by autopsy, minimally-invasive tissue sampling (MITS) with an expert panel, or medical records, usually alongside a verbal autopsy. They are the data needed to train and validate cause-of-death methods, especially automated verbal autopsy. The RDA has been live at WHO Headquarters in Geneva since 12 December 2025, at [**https://data.who.int/rda**](https://data.who.int/rda) ([News 2025-12-12](https://samclark.net/site/pages/news.shtml#2025-12-12)). I lead the team that created it; the [openVA Team](https://openva.net) at Ohio State and WHO's *Data, Digital Health, Analytics and AI Department (DDA)* run it together. The [Gates Foundation](https://www.gatesfoundation.org) funded its creation and its maintenance to date.
 
-*The RDA is now live at WHO* - see [News 2025-12-12](https://samclark.net/site/pages/news.shtml#2025-12-12).
+## Status, November 2026
+
+The RDA has two parts. A *trusted research environment* on WHO premises lets vetted researchers analyze all of the individual-level data in Julia, R or Python; the data never leave it. An online *data repository* publishes documented datasets, and the results researchers produce in the trusted research environment, under data-use licences. It holds four datasets with 3,178 reference deaths:
+
+- São Paulo, Brazil ([SVOC](https://svoc.usp.br/), University of São Paulo), 2016–2018: 2,265 adult deaths with conventional autopsy and a pathologist's cause; analysis in the trusted research environment.
+- São Paulo, Brazil (SVOC routine), 2025: 292 adult deaths with an adapted WHO 2022 verbal autopsy and a pathologist-reviewed cause; analysis in the trusted research environment.
+- Perinatal MITS Nepal (Kaski district; Gandaki Medical College), 2023–2026: 300 perinatal deaths with MITS and a DeCoDe panel cause; licensed download.
+- MakMITSCODE Uganda (Iganga-Mayuge HDSS; Makerere University), 2023–2026: 321 deaths under age five with MITS, a DeCoDe panel cause and WHO 2022 verbal autopsy narratives; licensed download.
+
+Two more [MITS Alliance](https://mitsalliance.org) sites are coming soon, and about 1,000 more deaths from Brazil with the WHO 2022 verbal autopsy, MITS pathology and full autopsy are due by the end of 2026. Each dataset will carry a citable DOI; DOIs are the one piece not yet live.
+
+## Using the RDA
+
+- Start at [data.who.int/rda](https://data.who.int/rda): the repository, the analysis environment, a user guide and two short tutorial videos.
+- Sign in with an [ORCID iD](https://orcid.org), the one identity for both parts.
+- Repository: [extranet.who.int/rda/nada](https://extranet.who.int/rda/nada). Browse the catalogue; to download a dataset, accept its data-use agreement and apply. An RDA administrator reviews the request and emails the link and the citation to use.
+- Trusted research environment: email <assistance-RDA@who.int> with your ORCID iD and a short description of what you want to do.
+- Contributing data: write to the same address. Providers sign a Participation Agreement and, if they want downloads of their individual-level data, a Microdata Use Agreement that sets the terms. Title to the data stays with the provider, and WHO names the contributing institutions and people on the platform.
+- Code: [github.com/RDAORG](https://github.com/RDAORG).
+
+## Team
+
+The RDA Development Team: Samuel J. Clark (lead), [Yue Chu](https://y-chu.github.io) and [Jason Thomas](https://jarathomas.github.io) of the openVA Team at The Ohio State University; [Kobus Herbst](https://www.ahri.org/scientist/kobus-herbst/) and [Brendan Gilbert](https://www.linkedin.com/in/brendan-gilbert-6026b949/) at [AHRI](https://www.ahri.org), who provide technical support; Doris Ma Fat, Philippe Boucher, Dan-George Vasilache, Joven Larin and Mona Sharan at WHO DDA; and [Norman Goco](https://www.linkedin.com/in/normangoco/) and [David Plotner](https://www.linkedin.com/in/david-plotner/) at [RTI International](https://www.rti.org), who coordinate with the MITS Alliance sites. Data come from SVOC (University of São Paulo) and, through the MITS Alliance, from Perinatal MITS Nepal (Gandaki Medical College) and MakMITSCODE (Makerere University, Iganga-Mayuge HDSS). Below is the motivation for the archive.
 
 ## Reference Data Archive and Verbal Autopsy
 
@@ -226,58 +252,53 @@ I am leading a project to create a **Reference Data Archive** for verbal autopsy
 
 [About 30% of global deaths are not registered at all and about 60% do not have a medically certified cause](https://doi.org/10.2471/BLT.22.289036). This limits the ability to quantify and track the burden of disease, and consequently, our ability to prioritize and monitor interventions. There is an obvious and urgent need to improve this situation.
 
-Best practice for identifying cause of death is an inquiry conducted by a trained physician, coroner, or medical examiner supported by pathology, and if necessary, an autopsy. The required resources, human capital, and infrastructure required for this are not widely available in most low- and middle-income countries.
+Best practice for identifying cause of death is an inquiry conducted by a trained physician, coroner, or medical examiner supported by pathology, and if necessary, an autopsy. The resources, human capital, and infrastructure required for this are not widely available in most low- and middle-income countries.
 
 Verbal autopsy is a feasible alternative that can be deployed widely. Verbal autopsy is an interview-based approach that does not require highly trained personnel or any biomedical infrastructure. This makes it cheap and easy and thereby possible to conduct at scale. Compared to a traditional pathology-informed method of identifying cause of death, verbal autopsy is less accurate and less reliable.
 
 Verbal autopsy consists of three elements: 1) data describing signs/symptoms displayed by the decedent, 2) a set of data that relate those signs/symptoms to a list of causes - symptom-cause information, and 3) a cause-assignment method for combining the two sets of data to identify causes of death that are jointly consistent with both. The cause-assignment method can be a physician reading the verbal autopsy interview or a computer-based algorithm that processes the two types of data together. Physicians are biased but better able to identify specific causes; algorithms are not biased but are less able to be specific. Both rely on accurate symptom-cause information - for physicians, medical training, and for algorithms, formally-defined, logical symptom-cause information. Physicians are a scarce resource that takes time and resources to train and is needed to treat living people. In contrast, computers are cheap and fast and therefore the only realistic option for at-scale verbal autopsy. Both the algorithm logic and the symptom-cause information used by the algorithm are critical to the success of computer-coded verbal autopsy.
 
-Symptom-cause information for computer algorithms originates either from physicians directly or from a set of reference deaths. Reference deaths have both verbal autopsy signs/symptoms and a cause assigned through an independent method that does not involve a computer algorithm. The physician approach is affected by bias on the part of the physicians and the fact that it is fundamentally indirect, removed from the real experience of actual deaths. The reference death approach is uses information provided by real deaths and is thereby a direct reflection of the relationship between signs/symptoms and causes for those specific reference deaths. A given set of reference deaths embodies the relationships between the specific signs/symptoms that were experienced by those deaths and the specific causes that brought about those deaths. This is both the strength and weakness of this approach: reference death symptom-cause information is precise but limited to the specific information available in a given set of reference deaths.
+Symptom-cause information for computer algorithms originates either from physicians directly or from a set of reference deaths. Reference deaths have both verbal autopsy signs/symptoms and a cause assigned through an independent method that does not involve a computer algorithm. The physician approach is affected by bias on the part of the physicians and the fact that it is fundamentally indirect, removed from the real experience of actual deaths. The reference death approach uses information provided by real deaths and is thereby a direct reflection of the relationship between signs/symptoms and causes for those specific reference deaths. A given set of reference deaths embodies the relationships between the specific signs/symptoms that were experienced by those deaths and the specific causes that brought about those deaths. This is both the strength and weakness of this approach: reference death symptom-cause information is precise but limited to the specific information available in a given set of reference deaths.
 
-Computer algorithms and reference death-based symptom-cause information are the way forward for at-scale verbal autopsy - because it is feasible, reproducible, and with the creation and growth of a representative reference death, will become increasingly accurate in diverse settings. Reasonable algorithms exist - InSilicoVA, InterVA, Tariff 2.0 - but existing reference death-based symptom-cause information is highly limited, not compatible with WHO standard verbal autopsies, and largely devoid of pathology-based information.
+Computer algorithms and reference death-based symptom-cause information are the way forward for at-scale verbal autopsy: they are feasible and reproducible, and with the creation and growth of a representative reference death archive, they will become increasingly accurate in diverse settings. Reasonable algorithms exist - InSilicoVA, InterVA, Tariff 2.0 - but existing reference death-based symptom-cause information is highly limited, not compatible with WHO standard verbal autopsies, and largely devoid of pathology-based information.
 
 ### Symptom-Cause Information and Algorithm Accuracy
 
-The existing algorithms use symptom-cause information derived from physicians using either an oracle method approach - InterVA and InSilicoVA - or a hybrid reference death/oracle method approach - SmartVA Analyze. All three algorithms typically identify the correct underlying cause of death up to a maximum of about 60%. There is wide variability in their performance depending on both the population from which the deaths come and the symptom-cause information utilized by the algorithm . For these three algorithms, given a set of verbal autopsy signs/symptoms, the symptom-cause information is more important than the algorithm logic in identifying cause of death.
+The existing algorithms use symptom-cause information derived from physicians using either an oracle method approach - InterVA and InSilicoVA - or a hybrid reference death/oracle method approach - SmartVA Analyze. All three algorithms typically identify the correct underlying cause of death up to a maximum of about 60%. There is wide variability in their performance depending on both the population from which the deaths come and the symptom-cause information utilized by the algorithm. For these three algorithms, given a set of verbal autopsy signs/symptoms, the symptom-cause information is more important than the algorithm logic in identifying cause of death.
 
 Symptom-cause information drives automated verbal autopsy coding algorithms. Physician-elicited symptom-cause information is comparatively easy to acquire and can be generally representative, but it is imprecise, potentially biased, and incorporates pathology-related information indirectly. In contrast, reference death-derived symptom-cause information can be a highly accurate representation of the symptom-cause relationship that directly incorporates pathology-based information, but it is comparatively expensive and slow, and to be useful, it must include reference deaths from a diverse set of epidemiological settings through time.
 
-Reference death-derived symptom-cause information characterizes the relationships between verbal autopsy signs/symptoms and causes of death by quantifying the strength of the relationships between each symptom and each cause - tariff scores for SmartVA Analyze or the conditional probability of a symptom given a cause for InterVA and InSilicoVA. At this time neither approach accounts for conditionality between symptoms - that some symptoms work together in groups; incorporate additional information beyond the verbal autopsy signs/symptoms and narrative account - such as pathology-based information from minimally-invasive tissue sampling; or acknowledges the fact that the symptom-cause relationship varies by epidemiological profile, place, and time. Algorithms under development now by the openVA Team address all three potential sources of improvement by building a new latent factor model for verbal autopsy cause classification . This approach allows covariates such as minimally-invasive tissue sample-derived indicators (and others) to be directly included in the creation of symptom cause information, and for that information to be applied differently in different contexts (domains), thus accounting for heterogeneity in epidemiology, place, and time. The effect of the covariates is to sharpen the quantification of the relationships between symptoms - including groups of symptoms - and causes. Preliminary testing using the Population Health Metrics Research Consortium reference death dataset demonstrate that this new approach may increase overall accuracy of verbal autopsy cause classification from roughly 60% to roughly 75% in the absence of covariates. The addition of meaningful covariates such as minimally-invasive tissue sampling indicators is likely to significantly increase this accuracy and make the process more robust and better able to adapt to specific epidemiological contexts.
+Reference death-derived symptom-cause information characterizes the relationships between verbal autopsy signs/symptoms and causes of death by quantifying the strength of the relationships between each symptom and each cause - tariff scores for SmartVA Analyze or the conditional probability of a symptom given a cause for InterVA and InSilicoVA. At this time neither approach accounts for conditionality between symptoms - that some symptoms work together in groups; incorporate additional information beyond the verbal autopsy signs/symptoms and narrative account - such as pathology-based information from minimally-invasive tissue sampling; or acknowledges the fact that the symptom-cause relationship varies by epidemiological profile, place, and time. Algorithms under development now by the openVA Team address all three potential sources of improvement by building a new latent factor model for verbal autopsy cause classification. This approach allows covariates such as minimally-invasive tissue sample-derived indicators (and others) to be directly included in the creation of symptom-cause information, and for that information to be applied differently in different contexts (domains), thus accounting for heterogeneity in epidemiology, place, and time. The effect of the covariates is to sharpen the quantification of the relationships between symptoms - including groups of symptoms - and causes. Preliminary testing using the Population Health Metrics Research Consortium reference death dataset suggests that this new approach may increase overall accuracy of verbal autopsy cause classification from roughly 60% to roughly 75% in the absence of covariates. The addition of meaningful covariates such as minimally-invasive tissue sampling indicators is likely to significantly increase this accuracy and make the process more robust and better able to adapt to specific epidemiological contexts.
 
 ### Overall Objective
 
-The overall objective of this project is to develop the tools necessary to create a pathology-based reference data archive that will allow verbal autopsy to be a pathology-informed method. When fully populated the pathology-based reference data archive will greatly improve the ability of verbal autopsy to accurately identify cause of death in a wide variety of settings around the world.
+The overall objective of the project is a pathology-based reference data archive that allows verbal autopsy to be a pathology-informed method. As it fills, the archive will greatly improve the ability of verbal autopsy to accurately identify cause of death in a wide variety of settings around the world.
 
 Specifically, a large, high quality, pathology-based reference data archive:
 
 1.  will provide symptom-cause information for computer algorithms that
-
-2.  1.  incorporates pathology-based information from minimally-invasive tissue samples, medical records, or other biomarkers, and
+    1.  incorporates pathology-based information from minimally-invasive tissue samples, medical records, or other biomarkers, and
     2.  is accurate in a wide variety of contexts;
-
-3.  will allow development, testing, and validation of new computer algorithms for verbal autopsy cause classification that are able to utilize pathology-based symptom-cause information;
-
-4.  will support the continued development and validation of existing computer algorithms for verbal autopsy cause classification;
-
-5.  will support the continued development and validation of WHO standard verbal autopsy instruments and related materials ; and
-
-6.  will provide a key resource to define and support future research on verbal autopsy.
+2.  will allow development, testing, and validation of new computer algorithms for verbal autopsy cause classification that are able to utilize pathology-based symptom-cause information;
+3.  will support the continued development and validation of existing computer algorithms for verbal autopsy cause classification;
+4.  will support the continued development and validation of WHO standard verbal autopsy instruments and related materials; and
+5.  will provide a key resource to define and support future research on verbal autopsy.
 
 ### Pathology-based Reference Data Archive
 
-The pathology-based reference data archive will consist of deaths having all three of:
+The ideal reference death in the archive has all three of:
 
 1.  pathology-based biomarkers from minimally-invasive tissue samples (MITS), medical records, or other sources with definitive pathological results produced using standard diagnostic protocols,
 2.  WHO standard verbal autopsy signs/symptoms, and
-3.  a reference cause assigned using a reliable process that does not involve a verbal autopsy cause-coding computer algorithm - such as traditional autopsy or DeCode panel.
+3.  a reference cause assigned using a reliable process that does not involve a verbal autopsy cause-coding computer algorithm, such as traditional autopsy or a DeCoDe panel.
 
-For the reference deaths to be useful, the archive infrastructure will provide tools to receive, check, store, and disseminate both the data and the symptom-cause information. Reference deaths will come from a variety of sources and data products will be freely available to the verbal autopsy and minimally-invasive tissue sample communities.
+For the reference deaths to be useful, the archive's infrastructure provides the tools to receive, check, store, and disseminate both the data and the symptom-cause information derived from them. Data arrive clean, de-identified and documented (protocol, ethics approval, instruments, data dictionary); each source gets a re-runnable ingestion package, and every datum stays linked to its source, protocol and ethics approval. Reference deaths come from a growing range of sources, and data products are available to the verbal autopsy and MITS communities under data-use licences.
 
-Operation of the archive will require a robust governance structure and policies/procedures to organize the activities of the operators, data providers, and data users and ensure that data are handled in an ethical manner. These will be jointly defined/created by the WHO and openVA Team.
+The archive's governance is in place: a Participation Agreement for data providers, an optional Microdata Use Agreement through which providers set the terms for downloads of their data, review of every access request, and review of every result released from the trusted research environment.
 
-## Anticipated Impact
+## Impact
 
-WHO standard verbal autopsy tools support the ongoing rapid expansion of verbal autopsy in routine use in national-level vital statistics systems in a growing number of low- and middle-income countries. The pathology-based reference data archive will be a global good built on and augmenting WHO standard verbal autopsy tools. The eventual archive will be hosted and operated by the WHO.
+WHO standard verbal autopsy tools support the ongoing rapid expansion of verbal autopsy in routine use in national-level vital statistics systems in a growing number of low- and middle-income countries. The RDA is a global good built on and augmenting WHO standard verbal autopsy tools. It is hosted at WHO, and the plan is a hand-over to routine operation by WHO, with the openVA Team in a supporting role. Its data model can hold far more than reference deaths, such as WHO cause-specific mortality data, life tables, and mortality data from health and demographic surveillance sites, so its scope is widening.
 
 ## Demonstration of Ingesting and Sharing Data (2025-10)
 
@@ -307,6 +328,8 @@ The 2022 iteration of the UN Population Division's bi-annual World Population Pr
 - [Launch](https://www.un.org/development/desa/pd/content/World-Population-Prospects-2022) site, including lots of information about the WPP.
 - [Summary](https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2022_summary_of_results.pdf) of results document, including acknowledgements.
 - [Data](https://population.un.org/wpp/) in many downloadable forms.
+
+The successor to SVD-Comp is [MDMx](https://samclark.net/site/projects/mdmx.shtml) (Multi-dimensional Mortality), which extends the component model to a tensor decomposition of mortality by sex, age, population and year, and builds model life tables, life table fitting, prediction from summary indicators and forecasting on it.
 
 ## Various probabilisitic methods for population estimation and forecasting
 
@@ -339,6 +362,96 @@ As even a cursory reading of this website reveals, thinking about methods and to
 There is a single paper that describes an idea I had a long time ago while working with the health and demographic surveillance system (HDSS) sites in South Africa. Colleagues [Jon Wakefield](https://jonwake.github.io/website/) and [Tyler McCormick](https://thmccormick.github.io), along with graduate student Michelle Ross, helped convert my vague idea into a realistic approach to combining HDSS and survey research approaches to create a hyper efficient population measurement tool - called '*Hyak*'. I still really like this general idea, and I think there's huge potential to increase temporal/spatial coverage and accuracy without dramatically increasing resources required. I want to get back to this ASAP.
 
 - [HYAK mortality monitoring system: innovative sampling and estimation methods – proof of concept by simulation](http://dx.doi.org/10.1017/gheg.2017.15)
+
+---
+
+# MDMx: Multi-dimensional Mortality
+
+Source: https://samclark.net/site/projects/mdmx.shtml
+
+**MDMx**, for *Multi-dimensional Mortality*, builds model life tables, life table fitting, the prediction of mortality schedules from summary indicators, and mortality forecasting on one decomposition of the [Human Mortality Database](https://www.mortality.org) (HMD). Mortality is treated as a single four-dimensional array, indexed by sex, single year of age, population and calendar year, and a Tucker tensor decomposition of it gives sex and age bases that every population and year share. Each observed mortality schedule of the two sexes then becomes a small matrix of coordinates in one common space, and every tool below works in that space. MDMx is the successor to my [SVD-Comp](https://samclark.net/site/projects/methods.shtml#svd-comp) component model of mortality.
+
+## Status, November 2026
+
+MDMx was first written up in two arXiv working papers in March 2026: the framework paper, [Multi-dimensional Mortality (MDMx): Sex-Age-Specific Model Life Tables, Fitting, Prediction from Summary Mortality Indicators, and Forecasting](https://arxiv.org/abs/2603.20518), and a companion on forecasting, [Mortality Forecasting as a Flow Field in Tucker Decomposition Space](https://arxiv.org/abs/2603.24299). The [MDMx app](https://samclark.shinyapps.io/mdmx) accompanied them, and since 10 November 2026 it implements the revision described below.
+
+I am now finishing a thorough revision of the framework paper. It is estimated throughout from the HMD release of 29 October 2026, includes the flow-field forecaster beside MDMx's own, and evaluates both against established forecasting methods from rolling origins. This page describes that revision, from the draft of 9 November 2026. The revised article will be posted together with its code, a single Python package, and a computational companion, a Quarto book that reproduces every figure, table and number in the article.
+
+*NB:* The results on this page come from a manuscript in preparation, and they can change before it is posted.
+
+## The data
+
+Everything is estimated from one release of the HMD, which computes period life tables from official death counts and population estimates with one documented method. Of its 50 populations, 48 are used, from 41 countries and territories. Their series run from 1751 to 2025 but differ widely in length: Sweden's starts in 1751, while only 12 start before 1900. The quantity modelled is the logit of the probability of dying at each single year of age from 0 to 109, for females and males. Of 4,596 curated country-years, 540 are years of war, epidemic or other crisis. They are kept out of the decomposition, and the wars and epidemics are modelled separately.
+
+## One basis for every task
+
+The sex and age bases are estimated from the observed schedules alone, with no parametric form in age or in time, and each observed country-year keeps its own coordinates in them. With 50 age components those coordinates represent the observed schedules with a root mean squared error of 0.052 on the logit scale, and their life expectancy differs from the observed by 0.021 years on average. The decomposition is used to obtain the shared basis, not to compress the data. Every schedule the framework generates, fits, predicts or forecasts is a combination of the same age patterns for both sexes, apart from the disruption profile of an exceptional year and the detail that a forecast keeps from the last observed schedule.
+
+**Figure 1.** The first six of the 50 age basis functions, after smoothing (green) and before (thin grey). The first is close to the mean observed schedule and carries the level of mortality. Each later one changes sign, so it moves mortality between age groups and leaves the level to the first.
+
+Built on the basis:
+
+- **A typology of mortality age patterns.** Country-years are clustered on how their schedules depart from the schedule that is typical at the same life expectancy. There are five clusters, one of which collects the noisy schedules of small populations. The typology is stable across refits but not when the populations are resampled, so it describes these populations and does not claim types that other populations would reproduce.
+- **Model life tables at any level of mortality.** For a type and a target life expectancy, MDMx generates the schedule of both sexes, calibrated so that its life expectancy is the target exactly.
+- **Exceptional mortality.** A year of war or epidemic is a baseline plus an intensity times a profile over sex and age. One profile per type serves wars and enteric pandemics about as well as one per event; respiratory pandemics differ, because the 1918 influenza struck young adults and COVID-19 the old.
+- **A life table fitter.** Given one life table and nothing else, the fitter estimates its type, its level and whether a disruption is present. On schedules it has not seen, at 5% false positives, it detects 49% of the detectable disruptions, in a median of 2.4 milliseconds. From one schedule alone, a disruption is hard to tell from a change of level.
+- **Prediction from summary indicators.** A neural network predicts the full schedule of both sexes from child mortality (the probability of dying before age 5), or from child and adult mortality (adding the probability of dying between ages 15 and 60), and its predictions reproduce their inputs exactly. This is SVD-Comp rewritten in the Tucker framework; on populations it has not seen, it is as accurate as Log-Quad and SVD-Comp.
+
+## Two forecasters
+
+Both forecasters produce the complete schedule of both sexes, at all 110 ages, for every year ahead. They work in the same space, the leading five principal components of the coordinates, and both keep the detail of the population's last observed schedule.
+
+- **Anchored MDMx** extrapolates each population's own trend, damped and pulled towards the drift of all populations.
+- **The flow field** moves each population along the paths that populations at the same level of mortality followed. Its level moves at the speed observed at that level, pooled over all populations, and, beyond the levels the leading populations have reached, at their recent pace. The rest of the age pattern follows a shape law of the level.
+
+Like bayesLife, the method the United Nations uses to forecast life expectancy, the flow field makes the pace of improvement depend on the level of mortality. Unlike bayesLife, it forecasts the whole schedule of both sexes jointly, with one speed for all populations, estimated without a parametric form.
+
+## How the forecasters compare
+
+Twelve entries are compared from forecast origins every five years from 1900 to 2015: anchored MDMx, the flow field, Lee–Carter, the functional model of Hyndman and Ullah, the coherent functional model of Hyndman, Booth and Yasmeen, bayesLife, and an equally weighted ensemble of anchored MDMx, the flow field and Lee–Carter. All but the flow field and the ensemble are fitted both to all years and to the last 50. Each model is fitted only to data for years up to its origin, with a few exceptions that the article lists. The overall comparison ranks the entries on five families of measures (life expectancy of each sex, the gap between the sexes, the sex differences by age, the age pattern, and the prediction intervals) over 20,000 random draws of the families' weights, each with the populations resampled.
+
+#### The headline
+
+From origins 1955–2000, at horizons of 1–15 years, the flow field ranks first overall in 66% of the draws, ahead of bayesLife fitted to the last 50 years (24%). Against bayesLife, the established method closest to it in idea, the flow field forecasts life expectancy more accurately and with much less bias, with intervals about as well calibrated, in 0.09 seconds per origin against a median of 0.8 hours: four orders of magnitude less computation.
+
+The lead is narrower than those shares suggest:
+
+- It depends on the horizon. bayesLife fitted to the last 50 years is first at 1–5 years ahead (86% of the draws) and at 6–10 years (44%, against 35% for the flow field); the flow field is first at 11–15 years (88%).
+- On the error of life expectancy alone, the flow field cannot be told apart from the ensemble, nor from Lee–Carter started at the observed rates of the jump-off year, and at 1–5 years ahead the leading methods differ by hundredths of a year.
+- Anchored MDMx is in fifth and sixth place of the twelve, and at the shortest horizons it does no better than a random walk with drift.
+- From the early origins, 1900–1950, the comparison is contested between the flow field and the ensemble. From the recent origins, 2005–2015, which reach at most 20 years ahead, the flow field is first in 58% of the draws and bayesLife fitted to all years in 42%.
+- The flow field's form and MDMx's anchor were selected on origins up to 2010, which favours them.
+- At long horizons every structured forecaster under-predicts life expectancy, mainly because old-age mortality fell faster than any of them carried forward.
+
+The [research preview](https://samclark.net/site/news-pages/flow-field.shtml), updated on 26 November 2026, reports interim results from the arXiv update in progress, which adds the World Population Prospects and a third forecaster on each data set; where its numbers differ from those here, the preview's are the later ones. Its [10 November version](https://samclark.net/site/news-pages/flow-field-2026-11-10.shtml) summarises the same results as this page, and its [1 November version](https://samclark.net/site/news-pages/flow-field-2026-11-01.shtml) an earlier state of this evaluation.
+
+## What the flow field says about mortality change
+
+Fitted to all the data, the flow field implies an annual gain in life expectancy at every level of life expectancy, which can be read against what is known about mortality change. The implied gain rises to 0.44 years a year at a life expectancy of 59 and slows once life expectancy passes about 70. A dip near 71 comes mostly from the stagnation of the 14 populations of Central and Eastern Europe, which a speed pooled over all populations reads as a property of the level. Along the same path the gap between female and male life expectancy widens and then narrows: 3.2 years at a life expectancy of 45, 7.2 years at 70 and 5.3 at 80. The sources of the gains rotate from the young to the old, with ages 0–14 giving 68% of a gain at a life expectancy of 45 and 6% at 80, and ages 65 and over 4% and 58%.
+
+**Figure 2.** What the flow field fitted to all the data implies. *Left:* the annual gain in life expectancy against its level, observed (grey points; dots are medians, open squares the medians without Central and Eastern Europe) and implied by the flow field (solid line; dashed, refitted without those populations). The dotted vertical line marks the frontier point, beyond which few populations show how mortality improved. *Right:* female minus male life expectancy against the level, in the same way.
+
+## Limits and next steps
+
+The HMD is not globally representative. Its populations are mostly European, with several other high-income countries, and it includes no country of sub-Saharan Africa, South Asia or South-East Asia and little of Latin America. Other data are needed to apply the bases, the typology, the disruption profiles and the forecasters elsewhere, for example where HIV/AIDS has produced age patterns with no analogue in the HMD.
+
+The next step is a second data set, the single-age life tables of the United Nations' World Population Prospects, which cover every country. For the forecasters, most of the remaining error lies in the pace of improvement at old ages and at the frontier. Beyond forecasting, the framework can supply the mortality input of population projections, and the same decomposition can be applied to fertility, so that the components of population change share one framework.
+
+## Background
+
+MDMx is the latest step in work that began with [my dissertation](https://samclark.net/site/cv/clark-2001_phd_an-investigation-into-the-impact-of-hiv-on-population-dynamics-in-africa.pdf), where I used the singular value decomposition (SVD) to build a component model of mortality and applied it to the mortality of 19 sites of the INDEPTH Network in Africa and Asia, at a time when no model life table system represented sub-Saharan Africa. A later working paper used model-based clustering to find typical age patterns of mortality in the HMD and built a system of model life tables on them ([Clark and Sharrow, 2011](https://samclark.net/site/pages/bibliography.shtml#clarkSharrow2011)). [SVD-Comp](https://samclark.net/site/projects/methods.shtml#svd-comp) then predicted complete single-year-of-age schedules from child mortality, or from child and adult mortality; a version of it has been part of the United Nations' World Population Prospects since the 2022 revision.
+
+Those methods work on mortality flattened into a matrix, which gives each sex, or each population, a basis of its own. MDMx keeps sex, age, population and year apart, so that the sex and age bases are shared while each country-year keeps coordinates of its own. An interactive [tutorial](https://samclark.net/site/tutorials/svd-demography.shtml) explains the SVD, SVD-Comp, and how MDMx extends them.
+
+## Papers and links
+
+- [Multi-dimensional Mortality (MDMx): Sex-Age-Specific Model Life Tables, Fitting, Prediction from Summary Mortality Indicators, and Forecasting](https://arxiv.org/abs/2603.20518), arXiv:2603.20518 (March 2026); the revision described here will update it.
+- [Mortality Forecasting as a Flow Field in Tucker Decomposition Space](https://arxiv.org/abs/2603.24299), arXiv:2603.24299 (March 2026).
+- [MDMx app](https://samclark.shinyapps.io/mdmx) (Shiny), updated on 10 November 2026 to the revision described here.
+- [Flow-field research preview](https://samclark.net/site/news-pages/flow-field.shtml) (updated 26 November 2026).
+- [SVD tutorial](https://samclark.net/site/tutorials/svd-demography.shtml): the SVD, SVD-Comp and MDMx.
+- [SVD-Comp](https://samclark.net/site/projects/methods.shtml#svd-comp), the component model that MDMx extends.
+- [Human Mortality Database](https://www.mortality.org), the source of the data.
 
 ---
 
@@ -494,6 +607,8 @@ Questions and comments: <work@samclark.net> or the [feedback form](https://samcl
 Source: https://samclark.net/site/projects/software.shtml
 
 I aim to provide working software for the methods I develop, and more recently to provide replication material for publications. This is a list of what's available so far. Except for the SUMMER package, I have led the teams creating this software, but in many cases, other individuals are primarily responsible for writing and maintaining it.
+
+Formal citations for these packages, apps, and code are in the [Software section of my bibliography](https://samclark.net/site/pages/bibliography.shtml?type=software).
 
 ## SVD-Comp Mortality Model
 
@@ -823,42 +938,111 @@ In addition to the work in Ohio, I work closely with the NGO [Vital Strategies](
 
 Source: https://samclark.net/site/news-pages/flow-field.shtml
 
-Samuel J. Clark · Research preview, November 2026 (replaces the [April 2026 preview](https://samclark.net/site/news-pages/flow-field-2026-04.shtml))
+Samuel J. Clark · Interim research preview from the arXiv update in progress, 26 November 2026
 
-Modern mortality forecasting follows two main traditions descended from Lee & Carter's seminal 1992 paper \[[1](https://samclark.net/site/news-pages/flow-field.shtml#ref-lee-carter-1992)\]. One decomposes age-by-time mortality into a few summary patterns and projects those patterns forward. The other models how fast life expectancy improves at each level of life expectancy. We argue that both can be viewed as restricted versions of *a single underlying object*: a smooth trajectory through a low-dimensional summary of mortality derived from a multi-way decomposition of the sex × age × country × year mortality array. The unrestricted version of this object is the *flow-field forecaster*. We compare it with the leading existing methods on the Human Mortality Database \[[6](https://samclark.net/site/news-pages/flow-field.shtml#ref-hmd-2024)\], with every forecast made in real time: each method sees only the data up to the year its forecast starts. The results so far are encouraging.
+Modern mortality forecasting follows two main traditions descended from Lee & Carter's seminal 1992 paper \[[1](https://samclark.net/site/news-pages/flow-field.shtml#ref-lee-carter-1992)\]. One decomposes age-by-time mortality into a few summary patterns and projects those patterns forward. The other models how fast life expectancy improves at each level of life expectancy. We argue that both can be viewed as restricted versions of *a single underlying object*: a smooth trajectory through a low-dimensional summary of mortality derived from a multi-way decomposition of the sex × age × country × year mortality array. The unrestricted version of this object is the *flow-field forecaster*. We compare it with the leading existing methods on two data sets, the Human Mortality Database \[[6](https://samclark.net/site/news-pages/flow-field.shtml#ref-hmd-2024)\] and the United Nations' World Population Prospects \[[14](https://samclark.net/site/news-pages/flow-field.shtml#ref-un-wpp-2024-summary)\]: each method sees only the data up to the year its forecast starts. The results so far are encouraging.
 
 ------------------------------------------------------------------------
 
 ## How we compare forecasts
 
-Forecasts start every five years from 1900 to 2015, for 43 populations, and run 50 years ahead. Twelve forecasters compete. The flow-field is one. MDMx, a companion forecaster built on the same decomposition, Lee–Carter \[[1](https://samclark.net/site/news-pages/flow-field.shtml#ref-lee-carter-1992)\], Hyndman & Ullah's functional-data model \[[2](https://samclark.net/site/news-pages/flow-field.shtml#ref-hyndman-ullah-2007)\], Hyndman, Booth & Yasmeen's coherent functional model \[[13](https://samclark.net/site/news-pages/flow-field.shtml#ref-hyndman-booth-yasmeen-2013)\], and the bayesLife/MortCast pipeline \[[3](https://samclark.net/site/news-pages/flow-field.shtml#ref-raftery-chunn-gerland-sevcikova-2013)\], \[[4](https://samclark.net/site/news-pages/flow-field.shtml#ref-sevcikova-li-kantorova-gerland-raftery-2016)\] that the United Nations uses for its mortality forecasts \[[5](https://samclark.net/site/news-pages/flow-field.shtml#ref-un-wpp-2024)\] make ten more, each fitted both to all past years and to the last 50 (bayesLife from its own Bayesian estimation at every start year). An equal-weight average of the flow-field, MDMx and Lee–Carter is the twelfth. A random walk with drift is the yardstick.
+Each forecaster is fitted only to the data for years up to the year its forecast starts, and forecasts up to 50 years ahead, so the forecasts are out of sample (a few inputs, listed in the paper, draw on later years). On the HMD, 43 populations are forecast from start years every five years from 1900 to 2015, with data from the HMD release of 29 October 2026. On WPP, 173 countries and areas with at least 100,000 people are forecast from start years every five years from 1985 to 2015 and scored up to 2023; the 27 countries whose mortality the UN models with the HIV/AIDS epidemic are treated separately (below). The WPP countries are split by subregion into a development half (77 countries), on which the WPP forms of the forecasters were chosen, and a test half (96), set aside to check them. The countries whose age pattern of mortality comes from registered deaths (58 and 57) are primary, because only there can a forecast be scored for accuracy.
 
-A comprehensive comparison scores each forecaster on five aspects that do not overlap: life expectancy for each sex, the gap between the sexes, the age-specific differences between the sexes, the age pattern of mortality (weighted by where deaths occur, with life expectancy at 65), and the calibration of interval forecasts. Every score measures the size of the errors, relative to the yardstick, so over- and under-predictions cannot offset each other. The forecasters are ranked over 20,000 random weightings of the five aspects, each with a resampling of the populations, so that no single choice of weights decides the result. The main test uses the forecasts from 1955–2000 at 1–15 years ahead. The forecasts from 2005–2015 were held out of every modelling choice and scored once, at the end.
+Thirteen entries compete on each data set. The flow-field is one. MDMx, a companion forecaster built on the same decomposition, Lee–Carter \[[1](https://samclark.net/site/news-pages/flow-field.shtml#ref-lee-carter-1992)\], Hyndman & Ullah's functional model \[[2](https://samclark.net/site/news-pages/flow-field.shtml#ref-hyndman-ullah-2007)\], Hyndman, Booth & Yasmeen's coherent model \[[13](https://samclark.net/site/news-pages/flow-field.shtml#ref-hyndman-booth-yasmeen-2013)\] and the bayesLife/MortCast pipeline \[[3](https://samclark.net/site/news-pages/flow-field.shtml#ref-raftery-chunn-gerland-sevcikova-2013), [4](https://samclark.net/site/news-pages/flow-field.shtml#ref-sevcikova-li-kantorova-gerland-raftery-2016)\] that the United Nations uses for its forecasts \[[5](https://samclark.net/site/news-pages/flow-field.shtml#ref-un-wpp-2024)\] make ten more, each fitted both to all past years and to the last 50. An equal-weight average of the flow-field, MDMx and Lee–Carter is the twelfth. The thirteenth is built from the flow-field and MDMx: on the HMD the *flow-field trend*, which adds the trend over the last ten years in each population's departure from the flow-field, carried forward and fading with a half-life of five years; on WPP the *tensor forecast*, which takes each component of the decomposition from whichever of MDMx and the flow-field forecasts it better. A random walk with drift is the baseline.
+
+The overall comparison scores every entry on nine measures in five families (life expectancy of each sex, the gap between the sexes, the age-specific differences between the sexes, the age pattern of mortality, and the interval forecasts), each relative to the baseline, and ranks the entries over 20,000 random weightings of the families, each with a resampling of the populations, so that no single choice of weights decides the result. An entry's share is the fraction of the draws in which it ranks first. The main tests use horizons of 1–15 years: on the HMD the forecasts from 1955–2000, and on WPP the test half. The entries are also ranked at 16–25 years ahead, and beyond 25 years their errors in life expectancy are compared.
 
 ## What we're seeing so far
 
-From 1955–2000, at 1–15 years ahead, the flow-field ranks first in 90% of the 20,000 draws, ahead of the ensemble average (7%) and MDMx. Its error in life expectancy is 0.42 years at 1–5 years ahead and 0.97 years at 11–15, against 0.48 and 1.55 for the yardstick, and it is the only forecaster that beats the yardstick on every one of the nine measures. Its lead is clearest beyond five years ahead; at 1–5 years the ensemble is as accurate. On the held-out forecasts from 2005–2015 the flow-field keeps its lead, with an error of 0.25 years at 1–5 years ahead. Forecasts from the early twentieth century, outside today's regime of mortality decline, are a harder test: there the flow-field still ranks first, but in fewer than half of the draws (47%, ahead of the ensemble's 29%).
+### The overall comparison (Table 1)
 
-| Method | fitted to | first share of draws | rank mean, of 12 | error 1–5 years | error 11–15 years | held out 1–5 years |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | — | ↑ higher better | ↓ lower better | ↓ lower better | ↓ lower better | ↓ lower better |
-| Human Mortality Database — real-time forecasts |  |  |  |  |  |  |
-| Flow-field | — | 90% | 1.15 | 0.42 | 0.97 | 0.25 |
-| Ensemble | — | 7% | 2.73 | 0.41 | 1.09 | 0.34 |
-| MDMx | all years | 1% | 3.25 | 0.49 | 1.38 | 0.29 |
-| bayesLife/MortCast | last 50 | 1% | 5.20 | 0.45 | 1.34 | 0.32 |
-| Coherent model | last 50 | 0% | 7.01 | 0.69 | 1.66 | 0.61 |
-| Hyndman–Ullah | all years | 0% | 8.14 | 0.77 | 1.91 | 0.65 |
-| Lee–Carter | last 50 | 0% | 9.93 | 0.54 | 1.20 | 0.57 |
-| Random walk | all years | — | — | 0.48 | 1.55 | 0.38 |
+Table 1 gives the overall comparison at 1–15 and 16–25 years ahead, with the error in life expectancy at birth over the same horizons. On the HMD the flow-field trend ranks first in 99% of the draws at 1–15 years and in 100% at 16–25 years, and the flow-field has the second-best mean rank at both. A share counts first places only, so the flow-field, which its trend version beats in practically every draw, has a share near 0%. The two also have the smallest errors: 0.70 years at 1–15 years and 1.18 and 1.19 at 16–25, against 0.88 and 2.16 for bayesLife fitted to the last 50 years and 1.01 and 2.30 for the random walk.
 
-First (share of the draws ranked first) and rank (mean rank) come from the comprehensive comparison, for the forecasts from 1955–2000 at 1–15 years ahead. Errors are mean absolute errors in life expectancy at birth (the average of the two sexes), in years, at 1–5 and 11–15 years ahead. The held-out column scores the forecasts from 2005–2015, which no modelling choice used. Each method is shown fitted to the period that serves it better (all past years, or the last 50); the ensemble averages the flow-field, MDMx and Lee–Carter; the random walk with drift is the yardstick, not a competitor.
+On WPP's test half the tensor forecast ranks first in 60% of the draws at 1–15 years and bayesLife fitted to all years in 36%. At 16–25 years bayesLife ranks first more often (51%, against 25% for the tensor forecast) and has the better mean rank. The tensor forecast has the smallest error over both ranges of horizons: 0.83 years at 1–15 years and 1.91 at 16–25, against 0.87 and 1.92 for bayesLife fitted to all years.
 
-## What this looks like as a paper
+| Method | fitted to | first 1–15 years | rank 1–15 years | error 1–15 years | first 16–25 years | rank 16–25 years | error 16–25 years |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | — | ↑ higher better | ↓ lower better | ↓ lower better | ↑ higher better | ↓ lower better | ↓ lower better |
+| Human Mortality Database, forecasts from 1955–2000 |  |  |  |  |  |  |  |
+| Flow-field trend | — | 99% | 1.03 | 0.70 | 100% | 1.00 | 1.18 |
+| Flow-field | — | 0% | 2.26 | 0.70 | 0% | 2.00 | 1.19 |
+| bayesLife/MortCast | last 50 | 1% | 4.56 | 0.88 | 0% | 8.27 | 2.16 |
+| MDMx | all years | 0% | 4.66 | 0.92 | 0% | 4.02 | 1.90 |
+| Ensemble | — | 0% | 4.88 | 0.74 | 0% | 3.74 | 1.48 |
+| bayesLife/MortCast | all years | 0% | 5.99 | 0.97 | 0% | 8.78 | 2.39 |
+| Coherent model | last 50 | 0% | 8.40 | 1.12 | 0% | 6.67 | 2.20 |
+| Hyndman–Ullah | all years | 0% | 9.78 | 1.29 | 0% | 9.71 | 2.53 |
+| Lee–Carter | last 50 | 0% | 11.20 | 0.85 | 0% | 11.19 | 1.69 |
+| Random walk | all years | — | — | 1.01 | — | — | 2.30 |
+| World Population Prospects, test half, countries with registered deaths |  |  |  |  |  |  |  |
+| Tensor forecast | — | 60% | 1.75 | 0.83 | 25% | 2.69 | 1.91 |
+| bayesLife/MortCast | all years | 36% | 1.96 | 0.87 | 51% | 1.73 | 1.92 |
+| bayesLife/MortCast | last 50 | 0% | 3.05 | 0.87 | 11% | 2.39 | 1.93 |
+| MDMx | all years | 1% | 4.44 | 0.87 | 0% | 5.90 | 2.08 |
+| Flow-field | — | 2% | 4.69 | 0.90 | 13% | 3.74 | 1.95 |
+| Ensemble | — | 0% | 6.83 | 0.90 | 0% | 5.57 | 1.98 |
+| Coherent model | all years | 0% | 8.20 | 1.17 | 0% | 9.00 | 2.84 |
+| Hyndman–Ullah | all years | 0% | 10.56 | 1.21 | 0% | 11.81 | 2.90 |
+| Lee–Carter | last 50 | 0% | 11.80 | 1.18 | 0% | 10.08 | 2.40 |
+| Random walk | all years | — | — | 1.47 | — | — | 3.82 |
 
-The full manuscript introduces the array-normal noise model \[[11](https://samclark.net/site/news-pages/flow-field.shtml#ref-fosdick-hoff-2014)\] and the Tucker decomposition \[[7](https://samclark.net/site/news-pages/flow-field.shtml#ref-tucker-1966)\] as its canonical estimator from first principles, develops the score-representation isometry that motivates a flow-on-subspace forecaster, and offers Lee–Carter, Hyndman–Ullah, and bayesLife/MortCast readings as constrained or marginal cases of the same framework — three established and successful approaches that the framework helps to relate to one another (for a recent review of Lee–Carter and its extensions, see \[[12](https://samclark.net/site/news-pages/flow-field.shtml#ref-basellini-camarda-booth-2023)\]). It then reports the real-time evaluation sketched above. The manuscript is in preparation.
+**Table 1.** The overall comparison: *first* is the share of the 20,000 draws in which an entry ranks first, and *rank* its mean rank among the thirteen entries, at 1–15 and 16–25 years ahead. Errors are mean absolute errors in life expectancy at birth (the average of the two sexes), in years, over the same horizons. Bold, underlined, italic: the best, second and third value in each column for each data set (the random walk is not ranked). On the HMD the forecasts start in 1955–2000; on WPP the rows are the test half's countries with registered deaths. Each method is shown fitted to the period that serves it better at 1–15 years (all past years, or the last 50), and bayesLife to both; on WPP the flow-field, MDMx and the ensemble take their WPP forms. The ensemble averages the flow-field, MDMx and Lee–Carter; the random walk with drift is the baseline, not a competitor.
 
-*NB:* The numerical results presented here are preliminary, drawn from a manuscript in preparation. They can shift as the evaluation is refined and as the comparisons receive external scrutiny; we expect to learn a great deal from the review process. Treat what's reported here as a research preview rather than a settled comparison.
+### Error and bias at longer horizons (Table 2)
+
+Table 2 gives the error and the bias of life expectancy at birth at 16–25, 26–35 and 36–50 years ahead. On the HMD the flow-field trend and the flow-field have the two smallest errors in every band, and beyond 25 years less than half of bayesLife's (2.27 years at 36–50 years, against 5.99 and 6.45 for bayesLife's two fitting periods). Every entry except the random walk forecasts life expectancy too low, more so the further ahead, and the random walk forecasts it too high. The flow-field trend and the flow-field are the least biased (−1.77 and −1.83 years at 36–50 years, against −5.97 for bayesLife fitted to the last 50 years and +4.47 for the random walk).
+
+On WPP's test half the tensor forecast has the smallest error and the smallest bias in every band, with bayesLife's errors within 0.04 years of it. Here too every entry except the random walk forecasts life expectancy too low. Few WPP forecasts reach beyond 25 years, so those bands are descriptive.
+
+| Method | fitted to | error 16–25 years | error 26–35 years | error 36–50 years | bias 16–25 years | bias 26–35 years | bias 36–50 years |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | — | ↓ lower better | ↓ lower better | ↓ lower better | ↔ nearer 0 better | ↔ nearer 0 better | ↔ nearer 0 better |
+| Human Mortality Database, forecasts from 1955–2000 |  |  |  |  |  |  |  |
+| Flow-field trend | — | 1.18 | 1.52 | 2.27 | −0.39 | −0.73 | −1.77 |
+| Flow-field | — | 1.19 | 1.52 | 2.27 | −0.45 | −0.79 | −1.83 |
+| bayesLife/MortCast | last 50 | 2.16 | 3.55 | 5.99 | −2.07 | −3.52 | −5.97 |
+| MDMx | all years | 1.90 | 2.62 | 3.27 | −1.55 | −2.36 | −3.06 |
+| Ensemble | — | 1.48 | 1.97 | 2.70 | −1.15 | −1.71 | −2.53 |
+| bayesLife/MortCast | all years | 2.39 | 3.92 | 6.45 | −2.28 | −3.89 | −6.44 |
+| Coherent model | last 50 | 2.20 | 2.84 | 3.21 | −1.77 | −2.34 | −2.61 |
+| Hyndman–Ullah | all years | 2.53 | 3.20 | 3.65 | −2.22 | −2.83 | −3.19 |
+| Lee–Carter | last 50 | 1.69 | 2.18 | 2.82 | −1.45 | −1.99 | −2.69 |
+| Random walk | all years | 2.30 | 3.39 | 4.69 | +1.45 | +2.84 | +4.47 |
+| World Population Prospects, test half, countries with registered deaths (last band 36–38 years) |  |  |  |  |  |  |  |
+| Tensor forecast | — | 1.91 | 2.21 | 2.25 | −0.97 | −1.21 | −0.99 |
+| bayesLife/MortCast | all years | 1.92 | 2.23 | 2.29 | −1.30 | −1.65 | −1.52 |
+| bayesLife/MortCast | last 50 | 1.93 | 2.23 | 2.29 | −1.31 | −1.65 | −1.52 |
+| MDMx | all years | 2.08 | 2.46 | 2.42 | −1.36 | −1.74 | −1.42 |
+| Flow-field | — | 1.95 | 2.28 | 2.26 | −1.01 | −1.36 | −1.25 |
+| Ensemble | — | 1.98 | 2.29 | 2.39 | −1.28 | −1.59 | −1.48 |
+| Coherent model | all years | 2.84 | 3.68 | 3.87 | −1.83 | −2.22 | −1.68 |
+| Hyndman–Ullah | all years | 2.90 | 3.71 | 4.07 | −2.02 | −2.47 | −2.22 |
+| Lee–Carter | last 50 | 2.40 | 2.79 | 3.27 | −1.48 | −1.68 | −1.76 |
+| Random walk | all years | 3.82 | 5.91 | 8.22 | +3.01 | +5.16 | +7.61 |
+
+**Table 2.** Error and bias at longer horizons: the mean absolute error and the mean error (forecast minus observed; negative means too low) of life expectancy at birth (the average of the two sexes), in years, by horizon band, for the same forecasts and rows as Table 1; bold, underlined, italic: the best, second and third value in each column for each data set (the random walk is not ranked). On WPP the longest band holds 36–38 years ahead, reached only from the 1985 start year.
+
+### Computation
+
+Each run forecasts every horizon up to 50 years at once. On the HMD the flow-field takes a median of 0.11 seconds per start year for all its populations, MDMx 7–19 seconds, Lee–Carter, Hyndman–Ullah and the coherent model together 19–26 seconds, and bayesLife a median of 0.8 hours per run. On WPP's 173 countries the flow-field takes a median of 10 seconds per start year and bayesLife 33 hours per run. The third forecasters add a fraction of a second to their parents' time.
+
+### Countries with HIV/AIDS epidemics
+
+The 27 countries whose mortality the UN models with HIV/AIDS are not in the tables. They are forecast separately, as an advanced pilot, by the flow-field with an HIV term driven by UNAIDS' estimates of HIV prevalence and of treatment coverage, so these forecasts are conditional on the course of the epidemic and of treatment as UNAIDS now estimates it. On the test half's countries the term cuts the error on the point measures from 0.904 of the random walk's to 0.695, and the error in life expectancy is 0.657 of the random walk's, against 0.947 for bayesLife. Part of the form was chosen on these countries, so this is not a blind test.
+
+### Caveats
+
+The forms of the forecasters, and the two third forecasters, were chosen by their errors on part of each data set (on the HMD, start years up to 2010; on WPP, the development half), which favours them there. The HMD's start years 2005–2015 and WPP's test half were set aside as checks, but both were scored more than once while the forecasters were developed, so neither is untouched by selection.
+
+## Also in the paper
+
+**No types of mortality age pattern.** Sorting country-years by how their schedules depart from the schedule typical at the same life expectancy, a mixture search with four gates finds one type on the HMD: beyond the level and the shape that goes with it, the departures form no groups that recur when other populations are drawn, although mclust's BIC keeps adding clusters up to the largest number tried (15). On WPP it finds two, but 93% of the second cluster's country-years come from tables based on registered deaths, so the split largely follows how the tables are made, and the registration-based countries alone give one type. Both data sets are described instead by the typical schedule at each level and a continuum of departures along three stable signatures (on the HMD: child against adult mortality, the oldest old, and young adults; the oldest-old signature may reflect how the data at the oldest ages are modelled).
+
+**Eras of change.** Each population's path through this space of level, signatures and sex differential turns many times, and the turns are real: on the HMD 33 survive every robustness check, where simulated histories without real turns give at most 8 in 95% of cases. But their timing is particular to each population. The turns are not concentrated at any level of life expectancy, documented episodes such as the post-communist mortality crisis and the smoking epidemic match them no better than placebo dates, and whether populations share kinds of change cannot be decided with these data.
+
+**Wars, epidemics and HIV.** A year of war or epidemic is modelled as the population's baseline plus an intensity times a profile over sex and age, with a profile for each type of event and for each event with enough country-years. A fitter reads the level, the signature scores and any disruption from a single life table; with false positives held to 5%, it detects 62% of detectable disruptions on the HMD and 49% on WPP. On WPP, HIV/AIDS is a disruption type of its own, a profile of excess mortality driven by the untreated prevalence of HIV: it cuts the error of reconstructing held-out HIV-affected life tables to 0.54 of an HIV-blind baseline's on the development half (0.61 on the test half). Offered HIV as a hypothesis, the fitter finds it in 98% of the test half's life tables where untreated prevalence is 10% or more, and estimates life expectancy without HIV with a mean absolute error of 2.3 years (3.3 on the test half).
+
+*NB:* The numerical results presented here are interim results from an update of the MDMx working paper on arXiv that is in progress; the update includes the flow-field forecaster and adds the World Population Prospects. They can still shift before it is posted and as the comparisons receive external scrutiny. Treat what's reported here as a research preview rather than a settled comparison.
 
 ## References & further reading
 
@@ -866,7 +1050,7 @@ The full manuscript introduces the array-normal noise model \[[11](https://samcl
 2.  Hyndman, R. J. & Ullah, M. S. (2007). Robust forecasting of mortality and fertility rates: A functional data approach. *Computational Statistics & Data Analysis* 51(10): 4942–4956. [doi:10.1016/j.csda.2006.07.028](https://doi.org/10.1016/j.csda.2006.07.028)
 3.  Raftery, A. E., Chunn, J. L., Gerland, P. & Ševčíková, H. (2013). Bayesian probabilistic projections of life expectancy for all countries. *Demography* 50(3): 777–801. [doi:10.1007/s13524-012-0193-x](https://doi.org/10.1007/s13524-012-0193-x)
 4.  Ševčíková, H., Li, N., Kantorová, V., Gerland, P. & Raftery, A. E. (2016). Age-specific mortality and fertility rates for probabilistic population projections. In R. Schoen (Ed.), *Dynamic Demographic Analysis*, pp. 285–310. Springer. [doi:10.1007/978-3-319-26603-9_15](https://doi.org/10.1007/978-3-319-26603-9_15)
-5.  United Nations, Department of Economic and Social Affairs, Population Division (2024). *World Population Prospects 2024: Methodology of the United Nations population estimates and projections*. UN DESA/POP/2024/DC/NO.10. [population.un.org/wpp/.../WPP2024_Methodology-Report_Final.pdf](https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf)
+5.  United Nations, Department of Economic and Social Affairs, Population Division (2024). *World Population Prospects 2024: Methodology of the United Nations population estimates and projections*. UN DESA/POP/2024/DC/NO. 10, July 2024 \[Advance unedited version\]. [population.un.org/wpp/.../WPP2024_Methodology-Report_Final.pdf](https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf)
 6.  Human Mortality Database (2026). Max Planck Institute for Demographic Research (Germany), University of California, Berkeley (USA), and French Institute for Demographic Studies (France). [www.mortality.org](https://www.mortality.org)
 7.  Tucker, L. R. (1966). Some mathematical notes on three-mode factor analysis. *Psychometrika* 31(3): 279–311. [doi:10.1007/BF02289464](https://doi.org/10.1007/BF02289464)
 8.  Li, N. & Lee, R. (2005). Coherent mortality forecasts for a group of populations: An extension of the Lee–Carter method. *Demography* 42(3): 575–594. [doi:10.1353/dem.2005.0021](https://doi.org/10.1353/dem.2005.0021)
@@ -875,8 +1059,9 @@ The full manuscript introduces the array-normal noise model \[[11](https://samcl
 11. Fosdick, B. K. & Hoff, P. D. (2014). Separable factor analysis with applications to mortality data. *Annals of Applied Statistics* 8(1): 120–147. [doi:10.1214/13-AOAS694](https://doi.org/10.1214/13-AOAS694)
 12. Basellini, U., Camarda, C. G. & Booth, H. (2023). Thirty years on: A review of the Lee–Carter method for forecasting mortality. *International Journal of Forecasting* 39(3): 1033–1049. [doi:10.1016/j.ijforecast.2022.11.002](https://doi.org/10.1016/j.ijforecast.2022.11.002)
 13. Hyndman, R. J., Booth, H. & Yasmeen, F. (2013). Coherent mortality forecasting: The product-ratio method with functional time series models. *Demography* 50(1): 261–283. [doi:10.1007/s13524-012-0145-5](https://doi.org/10.1007/s13524-012-0145-5)
+14. United Nations, Department of Economic and Social Affairs, Population Division (2024). *World Population Prospects 2024: Summary of Results*. UN DESA/POP/2024/TR/NO. 9. Used with its interim update of 19 January 2026, which revised only Togo's population counts and left every mortality rate unchanged. [population.un.org/wpp/.../WPP2024_Summary-of-Results.pdf](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf)
 
-Code, the underlying Quarto computational book, and reproducibility materials will be released with the published paper. Updates and contact: <work@samclark.net>. Updated 2026-11-01
+Code, the computational companions that reproduce every result, and reproducibility materials will be released with the paper. Updates and contact: <work@samclark.net>. Updated 2026-11-26
 
 ---
 
@@ -888,13 +1073,13 @@ Source: https://samclark.net/site/pages/talks.shtml
 
 [**Presentation**](https://samclark.net/site/talks/Sam-Clark_Reference-Data-Archive-Launch.pptx) with full RDA Team to launch the [**completed first version of the Reference Data Archive (RDA)**](https://samclark.net/site/projects/rda.shtml). \[The linked .pptx file is password protected - push the 'Read Only' button when Powerpoint asks for a password.\]
 
-Over the past three years, I have led the creation of the [RDA](https://samclark.net/site/projects/rda.shtml) at WHO headquarter in Geneva. The RDA is a linked *trusted researcher environment* and *data catalogue/repository* designed to host sensitive data in any form, allow vetted researchers to access and analyze the data, and provide an easy-to-use and fully functional way to share both data and analytical results created with the data. Data and results shared using the RDA require acknowledgement of data providers and analysts and come with a permanent WHO-linked DOI so that they can always be located and cited.
+Over the past three years, I have led the creation of the [RDA](https://samclark.net/site/projects/rda.shtml) at WHO headquarters in Geneva. The RDA is a linked *trusted research environment* and *data catalogue/repository* designed to host sensitive data in any form, allow vetted researchers to access and analyze the data, and provide an easy-to-use and fully functional way to share both data and analytical results created with the data. Data and results shared using the RDA require acknowledgement of data providers and analysts and come with a permanent WHO-linked DOI so that they can always be located and cited.
 
 The motivating idea behind the RDA is to provide meaningful reference datasets for training and validating methods to improve cause of death ascertainment. However, the scope is widening to include a variety of cause of death and mortality data managed and shared by WHO. Consequently, the RDA is likely to support a range of mortality-related work at WHO.
 
 ## 2025-10-15
 
-[**Talk**](https://samclark.net/site/talks/Sam-Clark_Reference-Data-Archive-Update.pptx) at the [MITS Alliance](https://mitsalliance.org/) annual meeting in Kampala Uganda describing progress on the almost-complete [**Reference Data Archive (RDA)**](https://samclark.net/site/projects/rda.shtml). \[The linked .pptx file is password protected - push the 'Read Only' button when Powerpoint asks for a password.\]
+[**Talk**](https://samclark.net/site/talks/Sam-Clark_Reference-Data-Archive-Update.pptx) at the [MITS Alliance](https://mitsalliance.org/) annual meeting in Kampala, Uganda, describing progress on the almost-complete [**Reference Data Archive (RDA)**](https://samclark.net/site/projects/rda.shtml). \[The linked .pptx file is password protected - push the 'Read Only' button when Powerpoint asks for a password.\]
 
 ## 2025-02-10
 
@@ -983,6 +1168,32 @@ See [CV](https://samclark.net/site/cv/Samuel-Clark_CV.pdf?ver=15) for a selected
 
 Source: https://samclark.net/site/pages/bibliography.shtml
 
+### Impact
+
+A citation analysis of 110 of my publications indexed in [OpenAlex](https://openalex.org), October 2026. OpenAlex citation counts are lower than Google Scholar's and closer to Clarivate's (Web of Science).
+
+- **Reach.** 3,239 works cite my publications (4,881 citations in all), and 65% of them have no author in common with me or any of my coauthors. A further 82,601 works cite those works.
+- **Standing in the field.** Of the 96 publications that OpenAlex ranks against works of the same field and year, 16 are in the most-cited 1% and 60 in the most-cited 10%. The median publication is cited about four times as often as comparable works (median field-weighted citation impact 4.1).
+- **Use.** 65% of citing works draw on my publications for background, 15% use the Agincourt data or study site, and 12% use a method or software. Medicine accounts for 43% of citing works, and 48% have an author based in Africa.
+- **Software.** 429 publications use, evaluate or cite the openVA family of verbal autopsy software, 243 of them by running it. 160 of the 429 cite none of my publications, so the software reaches users that citation counts miss.
+
+#### Most-cited publications
+
+The ten publications cited by the most works, with each one's field-weighted citation impact (FWCI: its citations relative to works of the same field, type and year; 1 = average).
+
+| Publication | Citing works | FWCI |
+| --- | --- | --- |
+| [Profile: Agincourt Health and Socio-Demographic Surveillance System](https://samclark.net/site/pages/bibliography.shtml#kahnEtAl2012) (2012) | 506 | 42.1 |
+| [Probabilistic Projections of the Total Fertility Rate for All Countries](https://samclark.net/site/pages/bibliography.shtml#alkemaEtAl2011) (2011) | 249 | 41.5 |
+| [Strengthening Standardised Interpretation of Verbal Autopsy Data: The New InterVA-4 Tool](https://samclark.net/site/pages/bibliography.shtml#byassEtAl2012) (2012) | 222 | 61.9 |
+| [Implications of Mortality Transition for Primary Health Care in Rural South Africa: A Population-based Surveillance Study](https://samclark.net/site/pages/bibliography.shtml#tollmanEtAl2008) (2008) | 219 | 41.9 |
+| [Prevalence of HIV among Those 15 and Older in Rural South Africa](https://samclark.net/site/pages/bibliography.shtml#gomezoliveEtAl2013) (2013) | 216 | 15.8 |
+| [Returning Home to Die: Circular Labour Migration and Mortality in South Africa](https://samclark.net/site/pages/bibliography.shtml#clarkEtAl2007) (2007) | 210 | 42.7 |
+| [Research into Health, Population, and Social Transitions in Rural South Africa: Data and Methods of the Agincourt Health and Demographic Surveillance System](https://samclark.net/site/pages/bibliography.shtml#kahnEtAl2007) (2007) | 192 | 29.5 |
+| [The WHO 2016 Verbal Autopsy Instrument: An International Standard Suitable for Automated Analysis by InterVA, InSilicoVA, and Tariff 2.0](https://samclark.net/site/pages/bibliography.shtml#nicholsWhoVa2016) (2018) | 162 | 37.8 |
+| [Assessing Changes in Household Socioeconomic Status in Rural South Africa, 2001-2013: A Distributional Analysis Using Household Asset Indicators](https://samclark.net/site/pages/bibliography.shtml#kabudulaassessing2016) (2017) | 127 | 20.0 |
+| [Probabilistic Cause-of-Death Assignment Using Verbal Autopsies](https://samclark.net/site/pages/bibliography.shtml#mccormickEtAl2015) (2016) | 118 | 23.4 |
+
 ### 2026
 
 #### Peer-reviewed Conference Contribution
@@ -991,404 +1202,602 @@ Yang, J., S. Pan, H.S. Lim, Y. Chu, Y. Guo, N. Agarwal, V. Babbar, G.R. 
 
 #### Working Papers
 
-Chu, Y., Z. Wu, T.H. McCormick, Z.R. Li, S.J. CLARK. (2026). **Multimodal Artificial Intelligence for Cause-of-Death Assignment from Verbal Autopsy Records: A National Benchmark Study in South Africa**. *medRxiv Preprint* *doi:10.64898/2026.10.15.26364476*. \[ [PDF](https://www.medrxiv.org/content/10.64898/2026.10.15.26364476v1) \]
+Chu, Y., Z. Wu, T.H. McCormick, Z.R. Li, S.J. CLARK. (2026). **Multimodal Artificial Intelligence for Cause-of-Death Assignment from Verbal Autopsy Records: A National Benchmark Study in South Africa**. *medRxiv Preprint* *doi:10.64898/2026.10.15.26364476*. \[ [DOI](https://doi.org/10.64898/2026.10.15.26364476) \]
 
-CLARK, S.J. (2026a). **Mortality Forecasting as a Flow Field in Tucker Decomposition Space**. *arXiv Preprint* *arXiv:2603.24299v2*. \[ [PDF](https://arxiv.org/abs/2603.24299) \]
+CLARK, S.J. (2026a). **Mortality Forecasting as a Flow Field in Tucker Decomposition Space**. *arXiv Preprint* *arXiv:2603.24299*. \[ [PDF](https://arxiv.org/abs/2603.24299) \]
 
-CLARK, S.J. (2026b). **Multi-dimensional Mortality (MDMx): Sex-Age-Specific Model Life Tables, Fitting, Prediction from Summary Mortality Indicators, and Forecasting**. *arXiv Preprint* *arXiv:2603.20518v2*. \[ [PDF](https://arxiv.org/abs/2603.20518) \]
+CLARK, S.J. (2026b). **Multi-dimensional Mortality (MDMx): Sex-Age-Specific Model Life Tables, Fitting, Prediction from Summary Mortality Indicators, and Forecasting**. *arXiv Preprint* *arXiv:2603.20518*. \[ [PDF](https://arxiv.org/abs/2603.20518) \]
 
 Yang, J., S. Pan, H.S. Lim, Y. Chu, Y. Guo, N. Agarwal, V. Babbar, G.R. Parikh, Y.T. Chen, C.A. Rees, Z. Dangor, S.G. Lala, Z.R. Li, S.J. CLARK, Z. Wu, A. Datta, L. Liu, C. Rudin, S.V. Scarpino, B.M. Gyori, T.H. McCormick. (2026). **A Multimodal Benchmark for Evaluating Cause-of-Death Inference Using Child Health and Mortality Data**. *medRxiv Preprint* *doi:10.64898/2026.07.13.26357980*. \[ [PDF](https://www.medrxiv.org/content/10.64898/2026.07.13.26357980v1) \]
 
+#### Grants
+
+NIH: NIA, PF5: ∼\$2,500,000 per year. 2026 *in preparation*. **Adaptive Cause-of-Death Determination Framework (ACODD): Pathology-Calibrated Adaptive Measurement of Dementia and Cause of Death**. CLARK, SAMUEL J. (PI). Period: 2027 – 2032. **Role: Principal Investigator.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
+
+NIH: NIA, R01: ∼\$1,500,000 per year (total costs). 2026 *submitted & in review*. **Multi-Dimensional Mortality (MDMx): A Unified Tensor Framework for Coherent Modeling and Forecasting of Mortality across Sex, Age, Place, and Time**. CLARK, SAMUEL J. (PI). Period: 2027 – 2032. **Role: Principal Investigator.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
+
 ### 2025
-
-#### Project Milestones
-
-CLARK, S.J., D.M. Fat, K. Herbst, Y. Chu, B. Gilbert, P. Boucher, J. Thomas, D-G. Vasilache, D. Plotner, N. Goco, M. Sharan, J. Larin. (2025). *WHO Reference Data Archive.* \[ [Web portal: https://data.who.int/rda](https://data.who.int/rda) \]
 
 #### Articles Published
 
-Marston, M., A. Chung, A. Dube, E. McLean, S.J. CLARK, A. Crampin, C. Calvert. (2025). **Evaluating the Performance of Verbal Autopsy for Assigning Cause of Death in Older Adults: A Population-Based Cohort Study in Karonga, Malawi.** *Tropical Medicine & International Health* *30* (7), 652–661. \[ [DOI](https://doi.org/10.1111/tmi.14120) \]
+Kunihama, T., Z.R. Li, S.J. CLARK, T.H. McCormick. (2025). **Bayesian Analysis of Verbal Autopsy Data Using Factor Models with Age- and Sex-Dependent Associations between Symptoms**. *Annals of Applied Statistics* *19* (3), 2237–2253. \[ [DOI](https://doi.org/10.1214/25-AOAS2049) \]
 
-Li, Z.R, B.D. Martin, T.Q. Dong, G-A. Fuglstad, J. Godwin, J. Paige, A. Riebler, S.J. CLARK, J. Wakefield. (2025). **Space-Time Smoothing of Survey Outcomes Using the R Package SUMMER.** *The R Journal* *17* (1), 88–107. \[ [DOI](https://doi.org/10.32614/RJ-2025-005) \]
+Li, Z.R., B.D. Martin, T.Q. Dong, G-A. Fuglstad, J. Godwin, J. Paige, A. Riebler, S.J. CLARK, J. Wakefield. (2025). **Space-Time Smoothing of Survey Outcomes Using the R Package SUMMER**. *The R Journal* *17* (1), 88–107. \[ [DOI](https://doi.org/10.32614/RJ-2025-005) \]
 
-Kunihama, T., Z.R. Li, S.J. CLARK, T.H. McCormick. (2025). **Bayesian Analysis of Verbal Autopsy Data Using Factor Models With Age- and Sex-Dependent Associations Between Symptoms.** *The Annals of Applied Statistics* *19* (3), 2237-2253. \[ [DOI](https://doi.org/10.1214/25-AOAS2049) \]
+Marston, M., A. Chung, A. Dube, E. McLean, S.J. CLARK, A. Crampin, C. Calvert. (2025). **Evaluating the Performance of Verbal Autopsy for Assigning Cause of Death in Older Adults: A Population-based Cohort Study in Karonga, Malawi**. *Tropical Medicine & International Health* *30* (7), 652–661. \[ [DOI](https://doi.org/10.1111/tmi.14120) \]
 
 #### Working Papers/Theses/Etc.
 
-*Committee Chair for:* Chu, Y. (2025). **Leveraging Language Models and Machine Learning in Verbal Autopsy Analysis**. *arXiv Thesis* *arXiv:2508.19274v1*. \[ [PDF](https://doi.org/10.48550/arXiv.2508.19274) \]
+*Committee Chair for:* Chu, Y. (2025). **Leveraging Language Models and Machine Learning in Verbal Autopsy Analysis**. *arXiv Thesis* *arXiv:2508.19274*. \[ [PDF](https://arxiv.org/pdf/2508.19274) \]
+
+#### Data
+
+CLARK, S.J., D. Ma Fat, K. Herbst, Y. Chu, B. Gilbert, P. Boucher, J. Thomas, D-G. Vasilache, D. Plotner, N. Goco, M. Sharan, J. Larin. (2025). **WHO Reference Data Archive**. *World Health Organization*. The archive's data: reference deaths for training and validating cause-of-death methods; launched December 2025; four datasets, 3,178 deaths. \[ [Web portal: https://data.who.int/rda](https://data.who.int/rda) \]
 
 ### 2024
 
 #### Official Reports
 
-Groenewald, P., N. Nannan, J.D. Joubert, T. Glass, M. Cheyip, M. Maqungo, N. Funani, N. Zinyakatira, O. Awotiwon, B. Nojilana, N. Kallis, R. Laubscher, F. Bezuidenhout, S.J. CLARK, C. Kabudula, L. Martin, K. Kahn, J. Price, C. Lombard, D. Morof, E. Nichols, C. Rao, D. Bradshaw (2024). **South African National Cause-of-Death Validation Project: Agreement and corrected cause specific profiles based on data linkage**. Cape Town. South African Medical Research Council. ISBN 978-1-928340-78-2. \[ [Link](https://www.samrc.ac.za/sites/default/files/attachments/2025-03/NCDOVReport3.pdf) \]
+Groenewald, P., N. Nannan, J.D. Joubert, T. Glass, M. Cheyip, M. Maqungo, N. Funani, N. Zinyakatira, O. Awotiwon, B. Nojilana, N. Kallis, R. Laubscher, F. Bezuidenhout, S.J. CLARK, C. Kabudula, L. Martin, K. Kahn, J. Price, C. Lombard, D. Morof, E. Nichols, C. Rao, D. Bradshaw. (2024). **South African National Cause-of-Death Validation Project: Agreement and Corrected Cause-Specific Profiles Based on Data Linkage (Report 3)**. Cape Town, South African Medical Research Council. ISBN 978-1-928340-78-2. \[ [Link](https://www.samrc.ac.za/sites/default/files/attachments/2025-03/NCDOVReport3.pdf) \]
 
-National Academies of Sciences, Engineering, and Medicine. (2024). **Developing an Agenda for Population Aging and Social Research in Low- and Middle-Income Countries (LMICs), Proceedings of a Workshop**. Washington, DC. The National Academies Press. \[ [DOI](https://doi.org/10.17226/27415) \]
+National Academies of Sciences, Engineering, and Medicine. (2024). **Developing an Agenda for Population Aging and Social Research in Low- and Middle-Income Countries (LMICs): Proceedings of a Workshop**. Washington, D.C., The National Academies Press. \[ [DOI](https://doi.org/10.17226/27415) \]
 
 #### Articles Published
 
-Chu, Y., M. Marston, A. Dube, C. Festo, E. Geubbels, S. Gregson, K. Herbst, C. Kabudula, K. Kahn, T. Lutalo, L. Moorhouse, R. Newton, C. Nyamukapa, R. Makanga, E. Slaymaker, M. Urassa, A. Ziraba, C. Calvert, S.J. CLARK (2024). **Temporal Changes in Cause of Death Among Adolescents and Adults in Six Countries in Eastern and Southern Africa in 1995-2019: A Multi-Country Surveillance Study of Verbal Autopsy Data.** *Lancet Global Health* *12* (8), e1278–e1287. \[ [DOI](https://doi.org/10.1016/S2214-109X(24)00171-2) \]
+Chu, Y., M. Marston, A. Dube, C. Festo, E. Geubbels, S. Gregson, K. Herbst, C. Kabudula, K. Kahn, T. Lutalo, L. Moorhouse, R. Newton, C. Nyamukapa, R. Makanga, E. Slaymaker, M. Urassa, A. Ziraba, C. Calvert, S.J. CLARK. (2024). **Temporal Changes in Cause of Death among Adolescents and Adults in Six Countries in Eastern and Southern Africa in 1995-2019: A Multi-Country Surveillance Study of Verbal Autopsy Data**. *The Lancet Global Health* *12* (8), e1278–e1287. \[ [DOI](https://doi.org/10.1016/S2214-109X(24)00171-2) \]
 
-Houle, B., C.W. Kabudula, S.A. Mojola, N. Angotti, F.X. Gómez-Olivé, D. Gareta, K. Herbst, S.J. CLARK, J. Menken, and V. Canudas-Romo (2024). **Mortality Variability and Differentials By Age and Causes of Death in Rural South Africa, 1994–2018.** *BMJ Global Health* *9* (4), e013539. \[ [DOI](https://doi.org/10.1136/bmjgh-2023-013539) \]
+Houle, B., C.W. Kabudula, S.A. Mojola, N. Angotti, F.X. Gómez-Olivé, D. Gareta, K. Herbst, S.J. CLARK, J. Menken, V. Canudas-Romo. (2024). **Mortality Variability and Differentials by Age and Causes of Death in Rural South Africa, 1994-2018**. *BMJ Global Health* *9* (4), e013539. \[ [DOI](https://doi.org/10.1136/bmjgh-2023-013539) \]
 
-Yu, S-T., B. Houle, E. Schatz, N. Angotti, C.W. Kabudula, F.X. Gómez-Olivé, S.J. CLARK, J. Menken, and S.A. Mojola (2024). **Understanding Household Dynamics from the Ground Up: A Longitudinal Study from a Rural South African Setting.** *Demography* *61* (1), 31-57. \[ [DOI](https://doi.org/10.1215/00703370-11146140) \]
+Li, Z.R., Z. Wu, I. Chen, S.J. CLARK. (2024). **Bayesian Nested Latent Class Models for Cause-of-Death Assignment Using Verbal Autopsies Across Multiple Domains**. *Annals of Applied Statistics* *18* (2), 1137–1159. \[ [DOI](https://doi.org/10.1214/23-AOAS1826) \]
 
-Li, Z.R., Z. Wu, I. Chen, and S.J. CLARK. (2024). **Bayesian Nested Latent Class Models For Cause-of-death Assignment Using Verbal Autopsies Across Multiple Domains.** *The Annals of Applied Statistics* *18* (2), 1137-1159. \[ [DOI](https://doi.org/10.1214/23-AOAS1826) \]
+Yu, S-T., B. Houle, E. Schatz, N. Angotti, C.W. Kabudula, F.X. Gómez-Olivé, S.J. CLARK, J. Menken, S. Mojola. (2024). **Understanding Household Dynamics from the Ground Up: A Longitudinal Study from a Rural South African Setting**. *Demography* *61* (1), 31–57. \[ [DOI](https://doi.org/10.1215/00703370-11146140) \]
 
 #### Working Papers
 
-Kunihama, T., Z.R. Li, S.J. CLARK, and T.H. McCormick (2024). **Bayesian Analysis of Verbal Autopsy Data Using Factor Models With Age- And Sex-Dependent Associations Between Symptoms**. *arXiv Preprint* *arXiv:2403.12288v1*. \[ [PDF](https://arxiv.org/abs/2403.12288) \]
+Kunihama, T., Z.R. Li, S.J. CLARK, T.H. McCormick. (2024). **Bayesian Analysis of Verbal Autopsy Data Using Factor Models with Age- and Sex-Dependent Associations between Symptoms**. *arXiv Preprint* *arXiv:2403.12288*. \[ [PDF](https://arxiv.org/pdf/2403.12288) \]
+
+#### Contracts
+
+CDC Foundation contract: \$90,671. 2024. **Bloomberg Data for Health Initiative – Probbase Update**. CLARK, SAMUEL J. (PI). Period: 2024 – 2025. **Role: Project Leader.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
 
 ### 2023
 
 #### Articles Published
 
-Groenewald, P., J. Thomas, S.J. CLARK, D. Morof, J. Joubert, C. Kabudula, Z. Li, and D. Bradshaw (2023). **Agreement Between Cause Of Death Assignment By Computer-coded Verbal Autopsy Methods And Physician Coding Of Verbal Autopsy Interviews In South Africa.** *Global Health Action* *16* (1). \[ [DOI](https://doi.org/10.1080/16549716.2023.2285105) \]
+Groenewald, P., J. Thomas, S.J. CLARK, D. Morof, J. Joubert, C.W. Kabudula, Z. Li, D. Bradshaw on behalf of the South African National Cause-of-Death Validation Project Team. (2023). **Agreement between Cause of Death Assignment by Computer-coded Verbal Autopsy Methods and Physician Coding of Verbal Autopsy Interviews in South Africa**. *Global Health Action* *16* (1). \[ [DOI](https://doi.org/10.1080/16549716.2023.2285105) \]
 
-Houle, B., C.W. Kabudula, D. Gareta, K. Herbst, and S.J. CLARK (2023). **Household Structure, Composition and Child Mortality in the Unfolding Antiretroviral Therapy Era in Rural South Africa: Comparative Evidence from Population Surveillance, 2000-2015.** *BMJ Open* *13* (3), e070388. \[ [DOI](http://dx.doi.org/10.1136/bmjopen-2022-070388) \]
+Houle, B., S.J. CLARK, C.W. Kabudula, F.X. Gómez-Olivé, N. Angotti, E. Schatz, A.M. Tilstra, S.A. Mojola, J. Menken. (2023). **The Effects of HIV and Systolic Blood Pressure on Mortality Risk in Rural South Africa, 2010-2019: A Data Note**. *BMC Research Notes* *16* (1), 213. \[ [DOI](https://doi.org/10.1186/s13104-023-06478-w) \]
 
-Li, Z., J. Thomas, E. Choi, T.H. McCormick, and S.J. CLARK (2023). **The openVA Toolkit for Verbal Autopsies.** *The R Journal*. \[ [Link](https://journal.r-project.org/articles/RJ-2023-020/) \]
+Houle, B., C.W. Kabudula, D. Gareta, K. Herbst, S.J. CLARK. (2023). **Household Structure, Composition and Child Mortality in the Unfolding Antiretroviral Therapy Era in Rural South Africa: Comparative Evidence from Population Surveillance, 2000-2015**. *BMJ Open* *13* (3), e070388. \[ [DOI](https://doi.org/10.1136/bmjopen-2022-070388) \]
+
+Li, Z.R., J. Thomas, E. Choi, T.H. McCormick, S.J. CLARK. (2023). **The openVA Toolkit for Verbal Autopsies**. *The R Journal* *14* (4), 316–334. \[ [DOI](https://doi.org/10.32614/RJ-2023-020) \]
+
+#### Grants
+
+The Ohio State University, Office of Academic Affairs, Good-to-Great Grant: \$400,000 per year. 2023. **[HEALMOD](https://healmod.osu.edu): Health and Environment Modeling Co-laboratory**. Rempala, Grzegorz; Downey, Sean; Piperata, Barbara and CLARK, SAMUEL J. (Co-PIs). Period: 2023 – 2025. **Role: Co-Principal Investigator.** Principal Authors: G. Rempala, S. Downey, B. Piperata and S. J. CLARK. Hosting Institution: The Ohio State University.
 
 ### 2022
 
 #### Articles Published
 
-Houle, B., C.W. Kabudula, A.M. Tilstra, S.A. Mojola, E. Schatz, S.J. CLARK, N. Angotti, F.X. Gómez-Olivé, and J. Menken (2022). **Twin Epidemics: The Effects of HIV and Systolic Blood Pressure on Mortality Risk in Rural South Africa, 2010-2019**. *BMC Public Health* *22* (387). \[ [DOI](https://doi.org/10.1186/s12889-022-12791-z) \]
+Houle, B., C.W. Kabudula, A.M. Tilstra, S.A. Mojola, E. Schatz, S.J. CLARK, N. Angotti, F.X. Gómez-Olivé, J. Menken. (2022). **Twin Epidemics: The Effects of HIV and Systolic Blood Pressure on Mortality Risk in Rural South Africa, 2010-2019**. *BMC Public Health* *22* (1), 387. \[ [DOI](https://doi.org/10.1186/s12889-022-12791-z) \]
 
-Houle, B., C.W. Kabudula, A.M. Tilstra, S.A. Mojola, E. Schatz, S.J. CLARK, N. Angotti, F.X. Gómez-Olivé, and J. Menken (2022). ***Data to Support*: Twin Epidemics: The Effects of HIV and Systolic Blood Pressure on Mortality Risk in Rural South Africa, 2010-2019**. *DataFirst* (African Research Replication and Reproducibility Data). \[ [Download Data](https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/911) \]
+Norris Turner, A., D. Kline, A. Norris, W.G. Phillips, E. Root, J. Wakefield, Z.R. Li, S. Lemeshow, M. Spahnie, A. Luff, Y. Chu, M.K. Francis, M. Gallo, P. Chakraborty, M. Lindstrom, G. Lozanski, W. Miller, S.J. CLARK. (2022). **Prevalence of Current and Past COVID-19 in Ohio Adults**. *Annals of Epidemiology* *67*, 50–60. \[ [DOI](https://doi.org/10.1016/j.annepidem.2021.11.009) \]
+
+#### Data
+
+Angotti, N., S.J. CLARK, F.X. Gómez-Olivé, B. Houle, C.W. Kabudula, J. Menken, S.A. Mojola, E. Schatz, A. Tilstra, J. Williams, V. Dlamini, E. Ice. (2022). **HIV After 40 2010-2019**. *DataFirst*, African Research Replication and Reproducibility Data, version 1 *doi:10.25828/vr0p-ch08*. Data for [Houle et al. (2022)](https://samclark.net/site/pages/bibliography.shtml#openVAToolkit). \[ [DOI](https://doi.org/10.25828/vr0p-ch08) \]
+
+#### Grants
+
+Gates Foundation, INV-034019: \$460,000 per year (\$2.04 million in total). 2022 *current*. **Global Pathology-informed Reference Death Archive for Verbal Autopsy**. CLARK, SAMUEL J. (PI). Period: 2022 – 2027. **Role: Principal Investigator.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
+
+#### Contracts
+
+Vital Strategies and CDC Foundation contract: \$326,000. 2022. **Verbal Autopsy Tripartite – CDC Foundation**. CLARK, SAMUEL J. (PI). Period: 2022 – 2023. **Role: Project Leader.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
+
+Vital Strategies contract: \$169,000. 2022. **Verbal Autopsy *Global***. CLARK, SAMUEL J. (PI). Period: 2022 – 2023. **Role: Project Leader.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
 
 ### 2021
 
 #### Articles Published
 
-Herbst, K., S. Juvekar, M. Jasseh, Y. Berhane, N.T.K. Chuc, J. Seeley, O. Sankoh, S.J. CLARK and M. Collinson (2021). **Health and Demographic Surveillance Systems in Low- and Middle-income Countries: History, State of the Art and Future Prospects**. *Global Health Action* *14* (sup1). \[ [DOI](http://doi.org/10.1080/16549716.2021.1974676) \]
+Chandramohan, D., E. Fottrell, J. Leitao, E. Nichols, S.J. CLARK, C. Alsokhn, D.C. Munoz, C. AbouZahr, A. Di Pasquale, R. Mswia, E. Choi, F. Baiden, J. Thomas, I. Lyatuu, Z. Li, P. Larbi-Debrah, Y. Chu, S. Cheburet, O. Sankoh, A. Mohamed Badr, D. Ma Fat, P. Setel, R. Jakob, D. de Savigny. (2021). **Estimating Causes of Death Where There Is No Medical Certification: Evolution and State of the Art of Verbal Autopsy**. *Global Health Action* *14* (sup1), 1982486. \[ [DOI](https://doi.org/10.1080/16549716.2021.1982486) \]
 
-Chandramohan, D., E. Fottrell, J. Leitao, E. Nichols, S.J. CLARK, C. Alsokhn, D. C. Munoz, C. AbouZahr, A. Di Pasquale, R. Mswia, E. Choi, F. Baiden, J. Thomas, I. Lyatuu, Z. Li, P. Larbi-Debrah, Y. Chu, S. Cheburet, O. Sankoh, A. M. Badr, D. M. Fat, P. Setel, R. Jakob, D. de Savigny (2021). **Estimating Causes of Death Where There Is No Medical Certification: Evolution and State of the Art of Verbal Autopsy**. *Global Health Action* *14* (sup1). \[ [DOI](http://doi.org/10.1080/16549716.2021.1982486) \]
+CLARK, S.J., A. Norris Turner. (2021). ***Invited Commentary*: Monitoring Epidemics: Lessons from Measuring Population Prevalence of the Coronavirus**. *Proceedings of the National Academy of Sciences* *118* (9), e2026412118. \[ [DOI](https://doi.org/10.1073/pnas.2026412118) \]
 
-Norris Turner, A., D. Kline, A. Norris, W.G. Phillips, E. Root, J. Wakefield, Z. Li, S. Lemeshow, M. Spahnie, A. Luff, Y. Chu, M.K. Francis, M. Gallo, P. Chakraborty, M. Lindstrom, G. Lozanski, W. Miller, S.J. CLARK (2021). **Prevalence of Current and Past COVID-19 in Ohio Adults**. *Annals of Epidemiology* *67*, 50-60. \[ [DOI](http://doi.org/10.1016/j.annepidem.2021.11.009) \]
+Herbst, K., S. Juvekar, M. Jasseh, Y. Berhane, N.T.K. Chuc, J. Seeley, O. Sankoh, S.J. CLARK, M.A. Collinson. (2021). **Health and Demographic Surveillance Systems in Low- and Middle-income Countries: History, State of the Art and Future Prospects**. *Global Health Action* *14* (sup1), 1974676. \[ [DOI](https://doi.org/10.1080/16549716.2021.1974676) \]
 
-Kline, D., Z. Li, Y. Chu, J. Wakefield, W.C. Miller, A. Norris Turner, and S.J. CLARK (2021). **Estimating Seroprevalence of SARS-CoV-2 in Ohio: A Bayesian Multilevel Poststratiﬁcation Approach with Multiple Diagnostic Tests**. *Proceedings of the National Academy of Sciences* *118* (26), e2023947118. \[ [DOI](https://doi.org/10.1073/pnas.2023947118) \]
+Houle, B., C.W. Kabudula, A. Stein, D. Gareta, K. Herbst, S.J. CLARK. (2021). **Linking the Timing of a Mother's and Child's Death: Comparative Evidence from Two Rural South African Population-based Surveillance Studies, 2000-2015**. *PLoS ONE* *16* (2), e0246671. \[ [DOI](https://doi.org/10.1371/journal.pone.0246671) \]
 
-CLARK, S.J., and A. Norris Turner (2021). ***Invited Commentary*: Monitoring Epidemics: Lessons from Measuring Population Prevalence of the Coronavirus**. *Proceedings of the National Academy of Sciences* *118* (9), e2026412118. \[ [DOI](http://dx.doi.org/10.1073/pnas.2026412118) \]
-
-Houle, B., C. Kabudula, A. Stein, D. Gareta, K. Herbst, and S.J. CLARK (2021). **Linking the timing of a mother's and child's death: Comparative evidence from two rural South African population-based surveillance studies, 2000–2015**. *PLoS ONE* *16* (2), e0246671. \[ [DOI](https://doi.org/10.1371/journal.pone.0246671) \]
+Kline, D., Z. Li, Y. Chu, J. Wakefield, W.C. Miller, A. Norris Turner, S.J. CLARK. (2021). **Estimating Seroprevalence of SARS-CoV-2 in Ohio: A Bayesian Multilevel Poststratification Approach with Multiple Diagnostic Tests**. *Proceedings of the National Academy of Sciences* *118* (26), e2023947118. \[ [DOI](https://doi.org/10.1073/pnas.2023947118) \]
 
 #### Working Papers
 
-Li, Z. R., Z. Wu, I. Chen, and S.J. CLARK (2021). **Bayesian Nested Latent Class Models for Cause-of-Death Assignment using Verbal Autopsies Across Multiple Domains**. *arXiv Preprint* *arXiv:2112.12186v3*. \[ [PDF](https://arxiv.org/abs/2112.12186) \]
+CLARK, S.J. (2021). **Health and Demographic Surveillance Systems and the 2030 Agenda: Sustainable Development Goals**. *arXiv Preprint* *arXiv:2103.03910*. \[ [PDF](https://arxiv.org/abs/2103.03910) \]
 
-CLARK, S.J. (2021). **Health and demographic surveillance systems and the 2030 agenda: Sustainable development goals**. *arXiv Preprint* *arXiv:2103.03910v1*. \[ [PDF](https://arxiv.org/abs/2103.03910) \]
+Li, Z.R., J. Thomas, E. Choi, T.H. McCormick, S.J. CLARK. (2021). **The openVA Toolkit for Verbal Autopsies**. *arXiv Preprint* *arXiv:2109.08244*. \[ [PDF](https://arxiv.org/abs/2109.08244) \]
 
-Li, Z.R., J. Thomas, E. Choi, T.H. McCormick, and S.J. CLARK (2021). **The openva toolkit for verbal autopsies**. *arXiv Preprint* *arXiv:2109.08244v2*. \[ [PDF](https://arxiv.org/abs/2109.08244) \]
+Li, Z.R., Z. Wu, I. Chen, S.J. CLARK. (2021). **Bayesian Nested Latent Class Models for Cause-of-Death Assignment Using Verbal Autopsies Across Multiple Domains**. *arXiv Preprint* *arXiv:2112.12186*. \[ [PDF](https://arxiv.org/abs/2112.12186) \]
+
+#### Contracts
+
+Vital Strategies contract: \$25,000. 2021. **COVID Rapid Mortality Surveillance**. CLARK, SAMUEL J. (PI). Period: 2021. **Role: Project Leader.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
 
 ### 2020
 
 #### Articles Published
 
-Calvert, C., M. Marston, E. Slaymaker, A.C. Crampin, A. Price, N. Klein, K. Herbst, D. Michael, M. Urassa, S.J. CLARK, C. Ronsmans, and G. Reniers (2020). **Direct Maternal Deaths Attributable to HIV in the Era of ART: Evidence from Three Population-based HIV Cohorts with Verbal Autopsy**. *AIDS* *34* (9), 1397-1405. \[ [DOI](http://dx.doi.org/10.1097/QAD.0000000000002552) \]
+Calvert, C., M. Marston, E. Slaymaker, A.C. Crampin, A. Price, N. Klein, K. Herbst, D. Michael, M. Urassa, S.J. CLARK, C. Ronsmans, G. Reniers. (2020). **Direct Maternal Deaths Attributable to HIV in the Era of Antiretroviral Therapy: Evidence from Three Population-based HIV Cohorts with Verbal Autopsy**. *AIDS* *34* (9), 1397–1405. \[ [DOI](https://doi.org/10.1097/QAD.0000000000002552) \]
 
-Gómez-Olivé, F.X., B. Houle, M.S. Rosenberg, C.W. Kabudula, S. Mojola, J.K. Rohr, S.J. CLARK, N. Angotti, E.J. Schatz, K. Kahn, T. Bärnighausen, and J. Menken (2020). **HIV incidence among older adults in a rural South African setting: 2010-2015**. *Journal of Acquired Immune Deficiency Syndromes* *85* (1), 18-22. \[ [DOI](http://dx.doi.org/10.1097/QAI.0000000000002404) \]
+Gómez-Olivé, F.X., B. Houle, M.S. Rosenberg, C.W. Kabudula, S. Mojola, J.K. Rohr, S.J. CLARK, N. Angotti, E.J. Schatz, K. Kahn, T. Bärnighausen, J. Menken. (2020). **HIV Incidence among Older Adults in a Rural South African Setting: 2010-2015**. *Journal of Acquired Immune Deficiency Syndromes* *85* (1), 18–22. \[ [DOI](https://doi.org/10.1097/QAI.0000000000002404) \]
 
-Houle, B., S.T. Yu, N. Angotti, E. Schatz, C. Kabudula, F.X. Gómez-Olivé, J. Menken, S. Mojola, and S.J. CLARK (2020). **Clusters of HIV Risk and Protective Sexual Behaviors in Agincourt, Rural South Africa: Findings from the Ha Nakekela Population-Based Study of Ages 15 and Older**. *Archives of Sexual Behavior* *49* (6), 2057-2068. \[ [DOI](http://dx.doi.org/10.1007/s10508-020-01663-5) \]
+Houle, B., S-T. Yu, N. Angotti, E. Schatz, C.W. Kabudula, F.X. Gómez-Olivé, S.J. CLARK, J. Menken, S.A. Mojola. (2020). **Clusters of HIV Risk and Protective Sexual Behaviors in Agincourt, Rural South Africa: Findings from the Ha Nakekela Population-Based Study of Ages 15 and Older**. *Archives of Sexual Behavior* *49* (6), 2057–2068. \[ [DOI](https://doi.org/10.1007/s10508-020-01663-5) \]
 
-Kunihama, T., Z.R. Li, S.J. CLARK, and T.H. McCormick (2020). **Bayesian Factor Models for Probabilistic Cause of Death Assessment with Verbal Autopsies**. *The Annals of Applied Statistics ([Preprint: arXiv:1803.01327v2](https://arxiv.org/abs/1803.01327))* *14* (1), 241-256. \[ [DOI](http://dx.doi.org/10.1214/19-AOAS1253) \]
+Kunihama, T., Z.R. Li, S.J. CLARK, T.H. McCormick. (2020). **Bayesian Factor Models for Probabilistic Cause of Death Assessment with Verbal Autopsies**. *Annals of Applied Statistics* *14* (1), 241–256. \[ [DOI](https://doi.org/10.1214/19-AOAS1253) \]
 
-Li, Z.R., T.H. McCormick, and S.J. CLARK (2020a). **Using Bayesian Latent Gaussian Graphical Models to Infer Symptom Associations in Verbal Autopsies**. *Bayesian Analysis* *15* (3), 781-807. \[ [DOI](http://dx.doi.org/10.1214/19-BA1172) \]
+Li, Z.R., T.H. McCormick, S.J. CLARK. (2020a). **Using Bayesian Latent Gaussian Graphical Models to Infer Symptom Associations in Verbal Autopsies**. *Bayesian Analysis* *15* (3), 781–807. \[ [DOI](https://doi.org/10.1214/19-BA1172) \]
 
-Li, Z.R., T.H. McCormick, and S.J. CLARK (2020b). **Non-confirming Replication of \`Performance of InSilicoVA for Assigning Causes of Death to Verbal Autopsies: Multisite Validation Study using Clinical Diagnostic Gold Standards', BMC Medicine 2018; 16:56**. *BMC Medicine* *18* (1), 69. \[ [DOI](http://dx.doi.org/10.1186/s12916-020-01518-9) \]
+Li, Z.R., T.H. McCormick, S.J. CLARK. (2020b). **Non-confirming Replication of 'Performance of InSilicoVA for Assigning Causes of Death to Verbal Autopsies: Multisite Validation Study Using Clinical Diagnostic Gold Standards,' by Flaxman et al.**. *BMC Medicine* *18* (1), 69. \[ [DOI](https://doi.org/10.1186/s12916-020-01518-9) \]
 
-Setel, P., C. AbouZahr, E. B. Atuheire, M. Bratschi, E. Cercone, O. Chinganya, B. Clapham, S.J. CLARK, C. Congdon, D. de Savigny, A. Karpati, E. Nichols, R. Jakob, J. Mwanza, W. Muhwava, P. Nahmias, E.M. Ortiz, and A. Tshangela (2020). **Mortality Surveillance during the COVID-19 Pandemic**. *Bulletin of the World Health Organization* *98* (6), 374. \[ [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC7265935/) \]
+Setel, P., C. AbouZahr, E.B. Atuheire, M. Bratschi, E. Cercone, O. Chinganya, B. Clapham, S.J. CLARK, C. Congdon, D. de Savigny, A. Karpati, E. Nichols, R. Jakob, J. Mwanza, W. Muhwava, P. Nahmias, E.M. Ortiz, A. Tshangela. (2020). **Mortality Surveillance During the COVID-19 Pandemic**. *Bulletin of the World Health Organization* *98* (6), 374. \[ [DOI](https://doi.org/10.2471/BLT.20.263194) \]
 
 #### Working Papers
 
-Kline, D., Z. Li, Y. Chu, J. Wakefield, and S.J. CLARK (2020). **Estimating Seroprevalence of SARS-CoV-2 Coronavirus in Ohio: A Bayesian Multilevel Regression and Poststratification Approach with Multiple Imperfect Diagnostic Tests**. *arXiv Preprint* *arXiv:2011.09033v2*. \[ [PDF](https://arxiv.org/abs/2011.09033) \]
+Kline, D., Z. Li, Y. Chu, J. Wakefield, S.J. CLARK. (2020). **Estimating Seroprevalence of SARS-CoV-2 Coronavirus in Ohio: A Bayesian Multilevel Regression and Poststratification Approach with Multiple Imperfect Diagnostic Tests**. *arXiv Preprint* *arXiv:2011.09033v2*. \[ [PDF](https://arxiv.org/abs/2011.09033v2) \]
 
-Li, Z.R., B.D. Martin, T.Q. Dong, G.A. Fuglstad, J. Paige, A. Riebler, S.J. CLARK, and J. Wakefield (2020). **Space-Time Smoothing of Demographic and Health Indicators using the R Package SUMMER**. *arXiv Preprint* *arXiv:2007.05117v2*. \[ [PDF](https://arxiv.org/abs/2007.05117) \]
+Li, Z.R., B.D. Martin, T.Q. Dong, G-A. Fuglstad, J. Paige, A. Riebler, S.J. CLARK, J. Wakefield. (2020). **Space-Time Smoothing of Demographic and Health Indicators Using the R Package SUMMER**. *arXiv Preprint* *arXiv:2007.05117*. \[ [PDF](https://arxiv.org/abs/2007.05117) \]
+
+#### Contracts
+
+Ohio Department of Health contract: \$619,450. 2020. **State of Ohio's COVID-19 Recovery Response Management Activities**. Seiber, Eric (PI). Period: 2020 – 2021. **Role: Co-Investigator.** Hosting Institution: The Ohio State University.
+
+Vital Strategies contract: \$41,000. 2020. **WHO 2016 Standard VA Item Reduction**. CLARK, SAMUEL J. (PI). Period: 2020. **Role: Project Leader.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
 
 ### 2019
 
 #### Articles Published
 
-Byass, P., L. Hussain-Alkhateeb, L. D'Ambruoso, S.J. CLARK, J. Davies, E. Fottrell, J. Bird, C. Kabudula, S. Tollman, K. Kahn, L. Schiöler, and M. Petzold (2019). **An Integrated Approach to Processing WHO-2016 Verbal Autopsy Data: the InterVA-5 Model**. *BMC Medicine* *17* (102). \[ [DOI](http://dx.doi.org/10.1186/s12916-019-1333-6) \]
+Byass, P., L. Hussain-Alkhateeb, L. D'Ambruoso, S.J. CLARK, J. Davies, E. Fottrell, J. Bird, C. Kabudula, S. Tollman, K. Kahn, L. Schiöler, M. Petzold. (2019). **An Integrated Approach to Processing WHO-2016 Verbal Autopsy Data: The InterVA-5 Model**. *BMC Medicine* *17* (1), 102. \[ [DOI](https://doi.org/10.1186/s12916-019-1333-6) \]
 
-CLARK, S.J. (2019). **A General Age-Specific Mortality Model with An Example Indexed by Child or Child/Adult Mortality**. *Demography* *56* (3), 1131-1159. \[ [DOI](http://dx.doi.org/10.1007/s13524-019-00785-3) \] \[ [Reproducibility Code](https://github.com/sinafala/svd-comp) \]
+CLARK, S.J. (2019). **A General Age-Specific Mortality Model with an Example Indexed by Child Mortality or Both Child and Adult Mortality**. *Demography* *56* (3), 1131-1159. \[ [DOI](https://doi.org/10.1007/s13524-019-00785-3) \] \[ [Replication Code](https://github.com/sinafala/svd-comp) \]
 
-Jha, P., D. Kumar, R. Dikshit, A. Budukh, R. Begum, P. Sati, P. Kolpak, R. Wen, S.J. Raithatha, U. Shah, Z.R. Li, L. Aleksandrowicz, P. Shah, K. Piyasena, T.H. McCormick, H. Gelband, and S.J. CLARK (2019). **Automated Versus Physician Assignment of Cause of Death For Verbal Autopsies: Randomized Trial of 9374 Deaths In 117 Villages In India**. *BMC Medicine* *17* (116). \[ [DOI](http://dx.doi.org/10.1186/s12916-019-1353-2) \]
+Jha, P., D. Kumar, R. Dikshit, A. Budukh, R. Begum, P. Sati, P. Kolpak, R. Wen, S.J. Raithatha, U. Shah, Z.R. Li, L. Aleksandrowicz, P. Shah, K. Piyasena, T.H. McCormick, H. Gelband, S.J. CLARK. (2019). **Automated Versus Physician Assignment of Cause of Death for Verbal Autopsies: Randomized Trial of 9374 Deaths in 117 Villages in India**. *BMC Medicine* *17* (1), 116. \[ [DOI](https://doi.org/10.1186/s12916-019-1353-2) \]
 
-Li, Z.R., T.H. McCormick, and S.J. CLARK (2019, June). **Bayesian Joint Spike-and-Slab Graphical Lasso**. In *Proceedings of the 36th International Conference on Machine Learning*, Volume 97 of *Proceedings of Machine Learning Research*, pp. 3877-3885. International Conference on Machine Learning, Long Beach, California, USA. \[ [li19h.pdf](http://proceedings.mlr.press/v97/li19h/li19h.pdf) \]
+Li, Z., Y. Hsiao, J. Godwin, B. Martin, J. Wakefield, S.J. CLARK. (2019). **Changes in the Spatial Distribution of the Under-Five Mortality Rate: Small-area Analysis of 122 DHS Surveys in 262 Subregions of 35 Countries in Africa**. *PLoS ONE* *14* (1), e0210645. \[ [DOI](https://doi.org/10.1371/journal.pone.0210645) \]
 
-Li, Z., Y. Hsiao, J. Godwin, B. Martin, J. Wakefield, and S.J. CLARK (2019). **Changes in the Spatial Distribution of the Under-Five Mortality Rate: Small-area Analysis of 122 DHS Surveys in 262 Subregions of 35 Countries in Africa**. *PLoS ONE* *14* (1), e0210645. \[ [DOI](http://dx.doi.org/10.1371/journal.pone.0210645) \]
+Wakefield, J., G-A. Fuglstad, A. Riebler, J. Godwin, K. Wilson, S.J. CLARK. (2019). **Estimating Under-Five Mortality in Space and Time in a Developing World Context**. *Statistical Methods in Medical Research* *28* (9), 2614–2634. \[ [DOI](https://doi.org/10.1177/0962280218767988) \]
+
+#### Peer-reviewed Conference Contribution
+
+Li, Z.R., T.H. McCormick, S.J. CLARK. (2019). **Bayesian Joint Spike-and-Slab Graphical Lasso**. In *Proceedings of the 36th International Conference on Machine Learning (ICML 2019)*, Volume 97 of *Proceedings of Machine Learning Research*, pp. 3877–3885. \[ [Link](https://proceedings.mlr.press/v97/li19h/li19h.pdf) \]
 
 #### Working Papers
 
-CLARK, S.J., M. Bratschi, P. Setel, C. Abouzahr, D. d. Savigny, Z.R. Li, T.H. McCormick, P. Byass, and D. Chandramohan (2019). **Verbal Autopsy in Civil Registration and Vital Statistics: The Symptom-Cause Information Archive**. *arXiv Preprint* *arXiv:1910.00405v2*. \[ [PDF](https://arxiv.org/abs/1910.00405) \]
+CLARK, S.J., M. Bratschi, P. Setel, C. Abouzahr, D. de Savigny, Z.R. Li, T.H. McCormick, P. Byass, D. Chandramohan. (2019). **Verbal Autopsy in Civil Registration and Vital Statistics: The Symptom-Cause Information Archive**. *arXiv Preprint* *arXiv:1910.00405*. \[ [PDF](https://arxiv.org/abs/1910.00405) \]
+
+Li, Z.R., T.H. McCormick, S.J. CLARK. (2019). **Bayesian Joint Spike-and-Slab Graphical Lasso**. *arXiv Preprint* *arXiv:1805.07051*. \[ [PDF](https://arxiv.org/abs/1805.07051) \]
+
+#### Contracts
+
+Vital Strategies contract: \$33,000. 2019. **The openVA Pipeline Phase III**. CLARK, SAMUEL J. (PI). Period: 2019 – 2020. **Role: Project Leader.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
 
 ### 2018
 
 #### Articles Published
 
-CLARK, S.J., J. Wakefield, T.H. McCormick, and M. Ross (2018). **Hyak Mortality Monitoring System: Innovative Sampling and Estimation Methods - Proof of Concept by Simulation**. *Global Health, Epidemiology and Genomics* *3* (e3). \[ [DOI](http://dx.doi.org/10.1017/gheg.2017.15) \]
+CLARK, S.J., J. Wakefield, T.H. McCormick, M. Ross. (2018). **Hyak Mortality Monitoring System: Innovative Sampling and Estimation Methods – Proof of Concept by Simulation**. *Global Health, Epidemiology and Genomics* *3*, e3. \[ [DOI](https://doi.org/10.1017/gheg.2017.15) \]
 
-Houle, B., F.X. Gómez-Olivé, N. Angotti, J. Menken, and S.J. CLARK (2018). **Fieldworker Effects on Substance Use Reporting in a Rural South African Setting**. *Journal of Alcohol and Drug Research* *7* (1), 29-39. \[ [DOI](http://dx.doi.org/10.7895/ijadr.246) \]
+Houle, B., N. Angotti, F.X. Gómez-Olivé, S.J. CLARK. (2018). **Fieldworker Effects on Substance Use Reporting in a Rural South African Setting**. *International Journal of Alcohol and Drug Research* *7* (1), 29-39. \[ [DOI](https://doi.org/10.7895/ijadr.246) \]
 
-Houle, B., S. Mojola, N. Angotti, E. Schatz, F.X. Gómez-Olivé, S.J. CLARK, J. Williams, C. Kabudula, S. Tollman, and J. Menken (2018). **Sexual Behavior and HIV Risk across the Life Course in Rural South Africa: Trends and Comparisons**. *AIDS Care* *30* (11), 1435-1443. \[ [DOI](http://dx.doi.org/10.1080/09540121.2018.1468008) \]
+Houle, B., S. Mojola, N. Angotti, E. Schatz, F.X. Gómez-Olivé, S.J. CLARK, J. Williams, C. Kabudula, S. Tollman, J. Menken. (2018). **Sexual Behavior and HIV Risk Across the Life Course in Rural South Africa: Trends and Comparisons**. *AIDS Care* *30* (11), 1435-1443. \[ [DOI](https://doi.org/10.1080/09540121.2018.1468008) \]
 
-Nichols, E. K., P. Byass, D. Chandramohan, S.J. CLARK, A. D. Flaxman, R. Jakob, J. Leitao, N. Maire, C. Rao, I. Riley, and P. Setel (2018). **The WHO 2016 Verbal Autopsy Instrument: An International Standard Suitable for Automated Analysis by InterVA, InsilicoVA, and Tariff 2.0**. *PLoS Medicine* *15* (1), e1002486. \[ [DOI](http://dx.doi.org/10.1371/journal.pmed.1002486) \]
+Nichols, E.K., P. Byass, D. Chandramohan, S.J. CLARK, A.D. Flaxman, R. Jakob, J. Leitao, N. Maire, C. Rao, I. Riley, P. Setel. (2018). **The WHO 2016 Verbal Autopsy Instrument: An International Standard Suitable for Automated Analysis by InterVA, InSilicoVA, and Tariff 2.0**. *PLoS Medicine* *15* (1), e1002486. \[ [DOI](https://doi.org/10.1371/journal.pmed.1002486) \]
 
-Pantazis, A. and S.J. CLARK (2018). **A Parsimonious Characterization of Change in Global Age-Specific and Total Fertility Rates**. *PLoS ONE* *13* (e0190574). \[ [DOI](http://dx.doi.org/10.1371/journal.pone.0190574) \]
+Pantazis, A., S.J. CLARK. (2018). **A Parsimonious Characterization of Change in Global Age-Specific and Total Fertility Rates**. *PLoS ONE* *13* (1), e0190574. \[ [DOI](https://doi.org/10.1371/journal.pone.0190574) \]
 
-Sharrow, D.J., J. Godwin, Y. He, S.J. CLARK, and A.E. Raftery (2018). **Probabilistic Population Projections for Countries with Generalized HIV/AIDS Epidemics**. *Population Studies* *72* (1), 1-15. \[ [DOI](http://dx.doi.org/10.1080/00324728.2017.1401654) \]
-
-Wakefield, J., G.A. Fuglstad, A. Riebler, J. Godwin, K. Wilson, and S.J. CLARK (2018). **Estimating Under-Five Mortality in Space and Time in a Developing World Context**. *Statistical Methods in Medical Research* *28* (9), 2614-2634. \[ [DOI](http://dx.doi.org/10.1177/0962280218767988) \]
+Sharrow, D.J., J. Godwin, Y. He, S.J. CLARK, A.E. Raftery. (2018). **Probabilistic Population Projections for Countries with Generalized HIV/AIDS Epidemics**. *Population Studies* *72* (1), 1–15. \[ [DOI](https://doi.org/10.1080/00324728.2017.1401654) \]
 
 #### Working Papers
 
-Li, Z.R., T.H. McCormick, and S.J. CLARK (2019). **Bayesian Joint Spike-and-Slab Graphical Lasso**. *arXiv Preprint* *arXiv:1805.07051v2*. \[ [PDF](https://arxiv.org/abs/1805.07051) \]
+CLARK, S.J. (2018). **A Guide to Comparing the Performance of VA Algorithms**. *arXiv Preprint* *arXiv:1802.07807*. \[ [PDF](https://arxiv.org/abs/1802.07807) \]
 
-CLARK, S.J. (2018). **A Guide to Comparing the Performance of VA Algorithms**. *arXiv Preprint* *arXiv:1802.07807v1*. \[ [PDF](https://arxiv.org/abs/1802.07807) \]
+CLARK, S.J., Z.R. Li, T.H. McCormick. (2018). **Quantifying the Contributions of Training Data and Algorithm Logic to the Performance of Automated Cause-Assignment Algorithms for Verbal Autopsy**. *arXiv Preprint* *arXiv:1803.07141*. \[ [PDF](https://arxiv.org/abs/1803.07141) \]
 
-CLARK, S.J., Z.R. Li, and T.H. McCormick (2018). **Quantifying the Contributions of Training Data and Algorithm Logic to the Performance of Automated Cause-Assignment Algorithms for Verbal Autopsy**. *arXiv Preprint* *arXiv:1803.07141v4*. \[ [PDF](https://arxiv.org/abs/1803.07141) \]
+Kunihama, T., Z.R. Li, S.J. CLARK, T.H. McCormick. (2018). **Bayesian Factor Models for Probabilistic Cause of Death Assessment with Verbal Autopsies**. *arXiv Preprint* *arXiv:1803.01327*. \[ [PDF](https://arxiv.org/abs/1803.01327) \]
 
-Kunihama, T., Z.R. Li, S.J. CLARK, and T.H. McCormick (2018). **Bayesian factor models for probabilistic cause of death assessment with verbal autopsies**. *arXiv Preprint* *arXiv:1803.01327v2*. \[ [PDF](https://arxiv.org/abs/1803.01327) \]
+Li, Z.R., T.H. McCormick, S.J. CLARK. (2018). **Using Bayesian Latent Gaussian Graphical Models to Infer Symptom Associations in Verbal Autopsies**. *arXiv Preprint* *arXiv:1711.00877*. \[ [PDF](https://arxiv.org/abs/1711.00877) \]
 
-Li, Z.R., T.H. McCormick, T. Kunihama, and S.J. CLARK (2018). **Using Bayesian Latent Gaussian Graphical Models to Infer Symptom Associations in Verbal Autopsies**. *arXiv Preprint* *arXiv:1711.00877v4*. \[ [PDF](https://arxiv.org/abs/1711.00877) \]
+Wakefield, J., G-A. Fuglstad, A. Riebler, J. Godwin, K. Wilson, S.J. CLARK. (2018). **Estimating Under-Five Mortality in Space and Time in a Developing World Context**. *arXiv Preprint* *arXiv:1711.00800*. \[ [PDF](https://arxiv.org/abs/1711.00800) \]
 
-Wakefield, J., G.A. Fuglstad, A. Riebler, J. Godwin, K. Wilson, and S.J. CLARK (2018). **Estimating Under-Five Mortality in Space and Time in a Developing World Context**. *arXiv Preprint* *arXiv:1711.00800v1*. \[ [PDF](https://arxiv.org/abs/1711.00800) \]
+#### Grants
+
+Gates Foundation, INV-007809: \$300,000 per year. 2018. **Demand for Modern Contraception in sub-Saharan Africa: New Methods, New Evidence**. Casterline, John and CLARK, SAMUEL J. (Co-PIs). Period: 2018 – 2023. **Role: Co-Principal Investigator.** Principal Authors: J. Casterline and S. J. CLARK. Hosting Institution: Institute for Population Research, The Ohio State University.
 
 ### 2017
 
 #### Articles Published
 
-Kabudula, C. W., B. Houle, M.A. Collinson, K. Kahn, S.J. CLARK, and S. Tollman (2017). **Progression of the Epidemiological Transition in a Rural South African Setting: Findings from Population Surveillance in Agincourt, 1993-2013**. *BMC Public Health* *17* (1), 424. \[ [DOI](http://dx.doi.org/10.1186/s12889-017-4312-x) \]
+Kabudula, C.W., B. Houle, M.A. Collinson, K. Kahn, F.X. Gómez-Olivé, S.J. CLARK, S. Tollman. (2017). **Progression of the Epidemiological Transition in a Rural South African Setting: Findings from Population Surveillance in Agincourt, 1993-2013**. *BMC Public Health* *17* (1), 424. \[ [DOI](https://doi.org/10.1186/s12889-017-4312-x) \]
 
-Kabudula, C.W., B. Houle, M.A. Collinson, K. Kahn, F.X. Gómez-Olivé, S. Tollman, and S.J. CLARK (2017). **Socioeconomic Differences in Mortality in the Antiretroviral Therapy Era in Agincourt, Rural South Africa, 2001-13: A Population Surveillance Analysis**. *Lancet Global Health* *5* (9), e924-e935. \[ [DOI](http://dx.doi.org/10.1016/S2214-109X(17)30297-8) \]
+Kabudula, C.W., B. Houle, M.A. Collinson, K. Kahn, F.X. Gómez-Olivé, S. Tollman, S.J. CLARK. (2017). **Socioeconomic Differences in Mortality in the Antiretroviral Therapy Era in Agincourt, Rural South Africa, 2001 – 13: A Population Surveillance Analysis**. *The Lancet Global Health* *5* (9), e924-e935. \[ [DOI](https://doi.org/10.1016/S2214-109X(17)30297-8) \]
 
-Reniers, G., S. Blom, J. Lieber, A.J. Herbst, C. Calvert, J. Bor, T. Barnighausen, B. Zaba, Z.R. Li, S.J. CLARK, A. Grant, R. Lessells, J.W. Eaton, and V. Hosegood (2017). **Tuberculosis Mortality and the Male Survival Deficit in Rural South Africa: An Observational Community Cohort Study**. *PLoS ONE* *12* (10), e0185692. \[ [DOI](http://dx.doi.org/10.1371/journal.pone.0185692) \]
+Kabudula, C.W., B. Houle, M.A. Collinson, K. Kahn, S. Tollman, S.J. CLARK. (2017). **Assessing Changes in Household Socioeconomic Status in Rural South Africa, 2001-2013: A Distributional Analysis Using Household Asset Indicators**. *Social Indicators Research* *133* (3), 1047–1073. \[ [DOI](https://doi.org/10.1007/s11205-016-1397-z) \]
 
-Sankoh, O., P. Byass, S.J. CLARK, P. Bocquier, A. Lopez, D. de Savigny, A. Gage, A. Ekstrom, B. McPake, C. Abouzahr, C. Moyer, H. Campbell, J. Clark, and H. Mwenesi (2017). **Why Population-based Data are Crucial to Achieving the Sustainable Development Goals**. *International Journal of Epidemiology*, 4-7. \[ [DOI](http://dx.doi.org/10.1093/ije/dyx010) \]
+Reniers, G., S. Blom, C. Calvert, A. Martin-Onraet, A.J. Herbst, J.W. Eaton, J. Bor, E. Slaymaker, Z.R. Li, S.J. CLARK, T. Bärnighausen, B. Zaba, V. Hosegood. (2017). **Trends in the Burden of HIV Mortality After Roll-out of Antiretroviral Therapy in KwaZulu-Natal, South Africa: An Observational Community Cohort Study**. *The Lancet HIV* *4* (3), e113–e121. \[ [DOI](https://doi.org/10.1016/S2352-3018(16)30225-9) \]
 
-Sankoh, O., P. Byass, M. Kamanda, S.S. Arthur, M. Bangha, D. Mbulumi, S. Apaliyah, A. Soura, A. Chowdhury, A. Oduro, A. Lopez, A. Diallo, A. Worku, A.A. Gebru, A. Ezeh, A. Sie, A. Crampin, A. Gage, A.M. Ekstrom, A. Scott, B.P. Nguyen, B. McPake, B. Bonfoh, B. Tariku, C. Abouzahr, C. Moyer, Da. Kajungu, G.A. Bikes, H. Tinto, H. Mwenesi, H. Campbell, H.V. Minh, S.J. CLARK, J. Odera, K. Herbst, K. Baku, M. Eusebio, M. Gyapong, M. Alberts, M. Meremikwu, M. Molla, M. Jasseh, N. Assefa, N. Alam, O.M. Oche, P. Lehohla, P. Aaby, P. Bocquier, R. Thompson, R. Newton, S. Juvekar, S. Kouanda, S. Owusu-Agyei, S. Kant, S. Sodiomon, S. Wilopo, S.M. Manzoor, A. Hanifi, S. Tollman, T.K.C. Nguyen, T. Lutalo, T. Williams, T.K. Toan, T. Corrah, V. Delaunay, W. Otieno, W. Khan, W.M. Abera, M. Tanner. (2017). **New INDEPTH strategy for the SDGs using robust population data**. *Lancet Global Health* *5* (7), e647-e648. \[ [DOI](http://dx.doi.org/10.1016/S2214-109X(17)30206-1) \]
+Reniers, G., S. Blom, J. Lieber, A.J. Herbst, C. Calvert, J. Bor, T. Barnighausen, B. Zaba, Z.R. Li, S.J. CLARK, A. Grant, R. Lessells, J.W. Eaton, V. Hosegood. (2017). **Tuberculosis Mortality and the Male Survival Deficit in Rural South Africa: An Observational Community Cohort Study**. *PLoS ONE* *12* (10), e0185692. \[ [DOI](https://doi.org/10.1371/journal.pone.0185692) \]
+
+Sankoh, O., INDEPTH Network and partners. (2017). **Why Population-based Data Are Crucial to Achieving the Sustainable Development Goals**. *International Journal of Epidemiology* *46* (1), 4–7. Editorial; S.J. CLARK is a member of the INDEPTH Network and partners author group. \[ [DOI](https://doi.org/10.1093/ije/dyx010) \]
+
+Sankoh, O., P. Byass, INDEPTH Network and Partners. (2017). **New INDEPTH Strategy for the SDGs Using Robust Population Data**. *The Lancet Global Health* *5* (7), e647–e648. S.J. CLARK is a member of the INDEPTH Network and Partners author group. \[ [DOI](https://doi.org/10.1016/S2214-109X(17)30206-1) \]
+
+#### Grants
+
+The Ohio State University Institute for Population Research, Seed Grant: \$60,000. 2017. **A General Mortality Modeling Framework in the Era of the SDGs**. CLARK, SAMUEL J. (PI). Period: 2017. **Role: Principal Investigator.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University Institute for Population Research (IPR).
+
+#### Contracts
+
+Vital Strategies contract: \$69,000. 2017. **The openVA Pipeline Phase II**. CLARK, SAMUEL J. (PI). Period: 2017 – 2019. **Role: Project Leader.** Principal Author: S. J. CLARK. Hosting Institution: The Ohio State University.
 
 ### 2016
 
 #### Articles Published
 
-Bawah, A., B. Houle, N. Alam, A. Razzaque, P. K. Streatfield, C. Debpuur, P. Welaga, A. Oduro, A. Hodgson, S. Tollman, M. Collinson, K. Kahn, T.H. Dang, N.T.I. Chuc, O. Sankoh, and S.J. CLARK (2016). **The Evolving Demographic and Health Transition in Four Low-and Middle-Income Countries: Evidence from Four Sites in the INDEPTH Network of Longitudinal Health and Demographic Surveillance Systems**. *PLoS ONE* *11* (6), e0157281. \[ [DOI](http://dx.doi.org/10.1371/journal.pone.0157281) \]
+Bawah, A., B. Houle, N. Alam, A. Razzaque, P.K. Streatfield, C. Debpuur, P. Welaga, A. Oduro, A. Hodgson, S. Tollman, M. Collinson, K. Kahn, T.H. Dang, N.T.I. Chuc, O. Sankoh, S.J. CLARK. (2016). **The Evolving Demographic and Health Transition in Four Low- and Middle-Income Countries: Evidence from Four Sites in the INDEPTH Network of Longitudinal Health and Demographic Surveillance Systems**. *PLoS ONE* *11* (6), e0157281. \[ [DOI](https://doi.org/10.1371/journal.pone.0157281) \]
 
-Houle, B., N. Angotti, S.J. CLARK, J. Williams, F.X. Gómez-Olivé, J. Menken, C. Kabudula, K. Klipstein-Grobusch, and S.M. Tollman (2016). **Let's Talk about Sex, Maybe? Interviewers, Respondents, and Sexual Behavior Reporting in Rural South Africa**. *Field Methods* *28* (2), 112-132. \[ [DOI](http://dx.doi.org/10.1177/1525822X15595343) \]
+Houle, B., A. Pantazis, C. Kabudula, S. Tollman, S.J. CLARK. (2016). **Social Patterns and Differentials in the Fertility Transition in the Context of HIV/AIDS: Evidence from Population Surveillance, Rural South Africa, 1993-2013**. *Population Health Metrics* *14* (1), 10. \[ [DOI](https://doi.org/10.1186/s12963-016-0079-z) \]
 
-Houle, B., A. Pantazis, C. Kabudula, S. Tollman, and S.J. CLARK (2016). **Social Patterns and Differentials in the Fertility Transition Based on Population Surveillance: Rural South Africa, 1993 - 2013**. *Population Health Metrics* *14* (10). \[ [DOI](http://dx.doi.org/10.1186/s12963-016-0079-z) \]
+Houle, B., N. Angotti, S.J. CLARK, J. Williams, F.X. Gómez-Olivé, J. Menken, C. Kabudula, K. Klipstein-Grobusch, S.M. Tollman. (2016). **Let's Talk about Sex, Maybe? Interviewers, Respondents, and Sexual Behavior Reporting in Rural South Africa**. *Field Methods* *28* (2), 112-132. \[ [DOI](https://doi.org/10.1177/1525822X15595343) \]
 
-Kabudula, C. W., B. Houle, M.A. Collinson, K. Kahn, S. Tollman, and S.J. CLARK (2016). **Assessing Changes in Household Socioeconomic Status in Rural South Africa, 2001-2013: A Distributional Analysis Using Household Asset Indicators**. *Social Indicators Research* *133*, 1047-1073. \[ [DOI](http://dx.doi.org/10.1007/s11205-016-1397-z) \]
+McCormick, T.H., Z.R. Li, C. Calvert, A.C. Crampin, K. Kahn, S.J. CLARK. (2016). **Probabilistic Cause-of-Death Assignment Using Verbal Autopsies**. *Journal of the American Statistical Association* *111* (515), 1036–1049. \[ [DOI](https://doi.org/10.1080/01621459.2016.1152191) \]
 
-McCormick, T.H., Z.R. Li, C. Calvert, A.C. Crampin, K. Kahn, and S.J. CLARK (2016). **Probabilistic Cause-of-Death Assignment using Verbal Autopsies**. *Journal of the American Statistical Association* *111* (515), 1036-1049. \[ [DOI](http://dx.doi.org/10.1080/01621459.2016.1152191) \]
+Reniers, G., M. Wamukoya, M. Urassa, A. Nyaguara, J. Nakiyingi-Miiro, T. Lutalo, V. Hosegood, S. Gregson, F.X. Gómez-Olivé, E. Geubbels, A.C. Crampin, A. Wringe, L. Waswa, S. Tollman, J. Todd, E. Slaymaker, D. Serwadda, A. Price, S. Oti, M.J. Nyirenda, D. Nabukalu, C. Nyamukapa, F. Nalugoda, O. Mugurungi, B. Mtenga, L. Mills, D. Michael, E. McLean, N. McGrath, E. Martin, M. Marston, S. Maquins, F. Levira, C. Kyobutungi, D. Kwaro, I. Kasamba, C. Kanjala, K. Kahn, C. Kabudula, K. Herbst, D. Gareta, J.W. Eaton, S.J. CLARK, K. Church, M. Chihana, C. Calvert, D. Beguy, G. Asiki, S. Amri, R. Abdul, B. Zaba. (2016). **Data Resource Profile: Network for Analysing Longitudinal Population-based HIV/AIDS Data on Africa (ALPHA Network)**. *International Journal of Epidemiology* *45* (1), 83–93. \[ [DOI](https://doi.org/10.1093/ije/dyv343) \]
 
-Reniers, G., S. Blom, C. Calvert, A. Martin-Onraet, A.J. Herbst, J.W. Eaton, J. Bor, E. Slaymaker, Z.R. Li, S.J. CLARK, T. Barnighausen, B. Zaba, and V. Hosegood (2016). **Trends in the Burden of HIV Mortality after Roll-out of Antiretroviral Therapy in KwaZulu-Natal, South Africa: an Observational Community Cohort Study**. *Lancet HIV* *4* (3), e113-e121. \[ [DOI](http://dx.doi.org/10.1016/S2352-3018(16)30225-9) \]
-
-Reniers, G., M. Wamukoya, M. Urassa, A. Nyaguara, J. Nakiyingi-Miiro, T. Lutalo, V. Hosegood, S. Gregson, F.X. Gómez-Olivé, E. Geubbels, A.C. Crampin, A. Wringe, L. Waswa, S. Tollman, J. Todd, E. Slaymaker, D. Serwadda, A. Price, S. Oti, M. J. Nyirenda, D. Nabukalu, C. Nyamukapa, F. Nalugoda, O. Mugurungi, B. Mtenga, L. Mills, D. Michael, E. McLean, N. McGrath, E. Martin, M. Marston, S. Maquins, F. Levira, C. Kyobutungi, D. Kwaro, I. Kasamba, C. Kanjala, K. Kahn, C. Kabudula, K. Herbst, D. Gareta, J.W. Eaton, S.J. CLARK, K. Church, M. Chihana, C. Calvert, D. Beguy, G. Asiki, S. Amri, R. Abdul, and B. Zaba (2016). **Data Resource Profile: Network for Analysing Longitudinal Population-based HIV/AIDS data on Africa (ALPHA Network)**. *International Journal of Epidemiology* *45* (1), 83-93. \[ [DOI](http://dx.doi.org/10.1093/ije/dyv343) \]
-
-Wheldon, M., A.E. Raftery, S.J. CLARK, and P. Gerland (2016). **Bayesian Population Reconstruction of Female Populations for Less Developed and Developed Countries**. *Population Studies* *70* (1), 21-37. \[ [DOI](http://dx.doi.org/10.1080/00324728.2016.1139164) \]
+Wheldon, M., A.E. Raftery, S.J. CLARK, P. Gerland. (2016). **Bayesian Population Reconstruction of Female Populations for Less Developed and More Developed Countries**. *Population Studies* *70* (1), 21–37. \[ [DOI](https://doi.org/10.1080/00324728.2016.1139164) \]
 
 #### Working Papers
 
-CLARK, S.J. (2016). **A General Age-Specific Mortality Model with An Example Indexed by Child or Child/Adult Mortality**. *arXiv Preprint* *arXiv:1612.01408v1*. \[ [PDF](https://arxiv.org/abs/1612.01408) \]
+CLARK, S.J. (2016). **A General Age-Specific Mortality Model with an Example Indexed by Child or Child/Adult Mortality**. *arXiv Preprint* *arXiv:1612.01408v1*. \[ [PDF](https://arxiv.org/abs/1612.01408) \]
 
-Sharrow, D.J., J. Godwin, Y. He, S.J. CLARK, and A.E. Raftery (2016). **Probabilistic population projections for countries with generalized hiv/aids epidemics**. *arXiv Preprint* *arXiv:1609.04383v1*. \[ [PDF](https://arxiv.org/abs/1609.04383) \]
+Sharrow, D.J., J. Godwin, Y. He, S.J. CLARK, A.E. Raftery. (2016). **Probabilistic Population Projections for Countries with Generalized HIV/AIDS Epidemics**. *arXiv Preprint* *arXiv:1609.04383*. \[ [PDF](https://arxiv.org/abs/1609.04383) \]
+
+#### Grants
+
+NIH: NICHD, R01HD086227: \$490,000 per year. 2016. **Verbal Autopsy: Reimagining Data & Automated Cause Assignment (Using ALPHA Network Data)**. CLARK, SAMUEL J. (PI). Period: 2016 – 2023. **Role: Principal Investigator.** Principal Authors: S. J. CLARK, T. H. McCormick. Hosting Institution: The Ohio State University.
 
 ### 2015
 
 #### Articles Published
 
-CLARK, S.J., F.X. Gómez-Olivé, B. Houle, M. Thorogood, K. Klipstein-Grobusch, N. Angotti, C. Kabudula, J. Williams, J. Menken, and S. Tollman (2015). **Cardiometabolic Disease Risk and HIV Status in Rural South Africa: Establishing a Baseline**. *BMC Public Health* *15* (135). \[ [DOI](http://dx.doi.org/10.1186/s12889-015-1467-1) \]
+CLARK, S.J., F.X. Gómez-Olivé, B. Houle, M. Thorogood, K. Klipstein-Grobusch, N. Angotti, C. Kabudula, J. Williams, J. Menken, S. Tollman. (2015). **Cardiometabolic Disease Risk and HIV Status in Rural South Africa: Establishing a Baseline**. *BMC Public Health* *15* (1), 135. \[ [DOI](https://doi.org/10.1186/s12889-015-1467-1) \]
 
-Helleringer, S., A. Noymer, S.J. CLARK, and T.H. McCormick (2015). **Did Ebola Relatively 'Spare' Children?**. *Lancet* *386* (10002), 1442-1443. \[ [DOI](http://dx.doi.org/10.1016/S0140-6736(15)00415-8) \]
+Helleringer, S., A. Noymer, S.J. CLARK, T.H. McCormick. (2015). **Did Ebola Relatively 'Spare' Children?**. *The Lancet* *386* (10002), 1442-1443. \[ [DOI](https://doi.org/10.1016/S0140-6736(15)00415-8) \]
 
-Houle, B., S.J. CLARK, and A. E. Yamin (2015). **The Impacts of Maternal Mortality and Cause of Death on Children's Risk of Dying in Rural South Africa: Evidence from a Population based Surveillance Study (1992 - 2013)**. *BMC Reproductive Health* *12* (Suppl 1:S7). \[ [DOI](http://dx.doi.org/10.1186/1742-4755-12-S1-S7) \]
+Houle, B., S.J. CLARK, K. Kahn, S. Tollman, A.E. Yamin. (2015). **The Impacts of Maternal Mortality and Cause of Death on Children's Risk of Dying in Rural South Africa: Evidence from a Population-Based Surveillance Study (1992-2013)**. *Reproductive Health* *12* (Suppl 1), S7. \[ [DOI](https://doi.org/10.1186/1742-4755-12-S1-S7) \]
 
-Mercer, L. D., J. Wakefield, A. Pantazis, A. M. Lutambi, H. Masanja, and S.J. CLARK (2015). **Space-time Smoothing of Complex Survey Data: Small Area Estimation for Child Mortality**. *The Annals of Applied Statistics* *9* (4), 1889-1905. \[ [DOI](http://dx.doi.org/10.1214/15-AOAS872) \]
+Mercer, L.D., J. Wakefield, A. Pantazis, A.M. Lutambi, H. Masanja, S.J. CLARK. (2015). **Space-time Smoothing of Complex Survey Data: Small Area Estimation for Child Mortality**. *Annals of Applied Statistics* *9* (4), 1889-1905. \[ [DOI](https://doi.org/10.1214/15-AOAS872) \]
 
-Sankoh, Osman, M. Bangha, J.B.O. Emina, A.J. Herbst, S. Tollman, S. Kant, P. Aaby, A. Chowdhury, V. Delaunay, A. Diallo, W. Khan, K. Streatfield, N. Alam, A. Bhuiya, B.T.T. Ha, M Molla, Y Kebede, M Alberts, T.K. Toan, N.T.K. Chuc, M Gyapong, M Jasseh, F. Tessema, R. Nathan, A. Salim, H. Masanja, S. Punpuing, A. Crampin, M. Nyirenda, S. Kouanda, R.W. Mangen, T. Lutalo, N. Sewankambo, T.N. Williams, J.A. Scott, N. Assefa, Y. Adama, A.A. Gebru, S. Owusu-Agyei, F. Odhiambo, W. Otieno, P. Sifuna, E. Macete, M. Urassa, P. Larson, A. Ezeh, D. Beguy, C. Kyobutungi, H. Tinto, O.M. Oche, A. Oduro, A. Sie, A. Soura, S. Wilopo, S. Sirima, B. Bonfoh, S. Juvekar, B. Sonko, B.P. Nguyen, M. Meremikwu, G. Asiki, R. Thompson, T. Evans, P. Byass, H.O. Adami, H. Campbell, A.M. Ekstrom, H. Mwenesi, D. Ross, C. Mbacké, C. Moyer, I. Asangansi, P. Bocquier, S.J. CLARK, A.J. Gage, B. McPake, J. Clark, M. Sturkenboom, D. Weibel, J. Bonhoeffer, D. Dolinger, C. Boehme, Y. Ye, F. Binka, D. de Savigny, K.Z. Long, M. Kaser, A. Karim, D. Mausezahl, and Marcel Tanner (2015). **CHESS: An Innovative Concept for a New Generation of Population Surveillance**. *Lancet Global Health* *3* (12), e742. \[ [DOI](http://dx.doi.org/10.1016/S2214-109X(15)00180-1) \]
+Sankoh, O., INDEPTH Network. (2015). **CHESS: An Innovative Concept for a New Generation of Population Surveillance**. *The Lancet Global Health* *3* (12), e742. Correspondence; S.J. CLARK is listed among the INDEPTH Network investigators. \[ [DOI](https://doi.org/10.1016/S2214-109X(15)00180-1) \]
 
-Wheldon, M., A. E. Raftery, S.J. CLARK, and P. Gerland (2015). **Bayesian Reconstruction of Two-Sex Populations by Age: Estimating Sex Ratios at Birth and Sex Ratios of Mortality**. *Journal of the Royal Statistical Society, Series A* *178* (4), 977-1007. \[ [DOI](http://dx.doi.org/10.1111/rssa.12104) \]
+Wheldon, M., A.E. Raftery, S.J. CLARK, P. Gerland. (2015). **Bayesian Reconstruction of Two-Sex Populations by Age: Estimating Sex Ratios at Birth and Sex Ratios of Mortality**. *Journal of the Royal Statistical Society, Series A* *178* (4), 977–1007. \[ [DOI](https://doi.org/10.1111/rssa.12104) \]
 
-Zaba, B., G. Reniers, E. Slaymaker, J. Todd, J. Glynn, A. Crampin, M. Urassa, T. Lutalo, M.-L. Newell, V. Hosegood, S.J. CLARK, and S. Gregson (2015). **Understanding Why People Participate in HIV Surveillance**. *Bulletin of the World Health Organization* *93* (5), 356-358. \[ [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC4431510/) \]
+Zaba, B., G. Reniers, E. Slaymaker, J. Todd, J. Glynn, A. Crampin, M. Urassa, T. Lutalo, M-L. Newell, V. Hosegood, S.J. CLARK, S. Gregson. (2015). **Understanding Why People Participate in HIV Surveillance**. *Bulletin of the World Health Organization* *93* (5), 356–357. \[ [DOI](https://doi.org/10.2471/BLT.14.135756) \]
 
 #### Working Papers
 
-CLARK, S.J. (2015). **A Singular Value Decomposition-based Factorization and Parsimonious Component Model of Demographic Quantities Correlated by Age: Predicting Complete Demographic Age Schedules with Few Parameters**. *arXiv Preprint* *arXiv:1504.02057v1*. \[ [PDF](https://arxiv.org/abs/1504.02057) \]
+CLARK, S.J. (2015). **A Singular Value Decomposition-based Factorization and Parsimonious Component Model of Demographic Quantities Correlated by Age: Predicting Complete Demographic Age Schedules with Few Parameters**. *arXiv Preprint* *arXiv:1504.02057*. \[ [PDF](https://arxiv.org/abs/1504.02057) \]
 
-McCormick, T.H., Z.R. Li, C. Calvert, A.C. Crampin, K. Kahn, and S.J. CLARK (2015). **Probabilistic cause-of-death assignment using verbal autopsies**. *arXiv Preprint* *arXiv:1411.3042v3*. \[ [PDF](https://arxiv.org/abs/1411.3042) \]
+McCormick, T.H., Z.R. Li, C. Calvert, A.C. Crampin, K. Kahn, S.J. CLARK. (2015). **Probabilistic Cause-of-Death Assignment Using Verbal Autopsies**. *arXiv Preprint* *arXiv:1411.3042*. \[ [PDF](https://arxiv.org/abs/1411.3042) \]
 
 ### 2014
 
 #### Articles Published
 
-Bocquier, P., M.A. Collinson, S.J. CLARK, K. Kahn, and S.M. Tollman (2014). **Ubiquitous Burden: Quantifying the Contribution of Migration to AIDS and Tuberculosis Mortality in Rural South Africa. A Population-Based Surveillance Study**. *African Population Studies* *28* (1), 691-701. \[ [DOI](https://doi.org/10.11564/28-0-525) \]
+Bocquier, P., M.A. Collinson, S.J. CLARK, A.A.M. Gerritsen, K. Kahn, S.M. Tollman. (2014). **Ubiquitous Burden: The Contribution of Migration to AIDS and Tuberculosis Mortality in Rural South Africa**. *African Population Studies* *28* (1), 691-701. \[ [DOI](https://doi.org/10.11564/28-0-525) \]
 
-CLARK, S.J. and B. Houle (2014). **Validation, Replication, and Sensitivity Testing of Heckman-type Selection Models to Adjust Estimates of HIV Prevalence**. *PLoS ONE* *9* (11), e112563. \[ [DOI](http://dx.doi.org/10.1371/journal.pone.0112563) \]
+CLARK, S.J., B. Houle. (2014). **Validation, Replication, and Sensitivity Testing of Heckman-type Selection Models to Adjust Estimates of HIV Prevalence**. *PLoS ONE* *9* (11), e112563. \[ [DOI](https://doi.org/10.1371/journal.pone.0112563) \]
 
-Collinson, M. A., M. J. White, P. Bocquier, S. McGarvey, S. Afolabi, S.J. CLARK, K. Kahn, and S.M. Tollman (2014). **Migration and the Epidemiological Transition: Insights from the Agincourt Sub-District of Northeast South Africa**. *Global Health Action* *7* (23514). \[ [DOI](http://dx.doi.org/10.3402/gha.v7.23514) \]
+Collinson, M.A., M.J. White, P. Bocquier, S. McGarvey, S. Afolabi, S.J. CLARK, K. Kahn, S.M. Tollman. (2014). **Migration and the Epidemiological Transition: Insights from the Agincourt Sub-District of Northeast South Africa**. *Global Health Action* *7* (1), 23514. \[ [DOI](https://doi.org/10.3402/gha.v7.23514) \]
 
-Houle, B., S.J. CLARK, F.X. Gómez-Olivé, K. Kahn, and S.M. Tollman (2014). **The Unfolding Counter-Transition in Rural South Africa: Mortality and Cause of Death, 1994-2009**. *PLoS ONE* *9* (6), e100420. \[ [DOI](https://dx.doi.org/10.1371/journal.pone.0100420) \]
+Houle, B., S.J. CLARK, F.X. Gómez-Olivé, K. Kahn, S.M. Tollman. (2014). **The Unfolding Counter-Transition in Rural South Africa: Mortality and Cause of Death, 1994-2009**. *PLoS ONE* *9* (6), e100420. \[ [DOI](https://doi.org/10.1371/journal.pone.0100420) \]
 
-McParland, D., I.C. Gormley, S.J. CLARK, T.H. McCormick, C.W. Kabudula, and M.A. Collinson (2014). **Clustering South African Households Based on their Asset Status Using Latent Variable Models**. *The Annals of Applied Statistics* *8* (2), 747-776. \[ [DOI](https://dx.doi.org/10.1214/14-AOAS726) \]
+McParland, D., I.C. Gormley, T.H. McCormick, S.J. CLARK, C.W. Kabudula, M.A. Collinson. (2014). **Clustering South African Households Based on Their Asset Status Using Latent Variable Models**. *Annals of Applied Statistics* *8* (2), 747-776. \[ [DOI](https://doi.org/10.1214/14-AOAS726) \]
 
-Pantazis, A. and S.J. CLARK (2014). **Male and Female Sterility in Zambia**. *Demographic Research* *30* (14), 413-428. \[ [DOI](http://dx.doi.org/10.4054/DemRes.2014.30.14) \]
+Pantazis, A., S.J. CLARK. (2014). **Male and Female Sterility in Zambia**. *Demographic Research* *30* (14), 413-428. \[ [DOI](https://doi.org/10.4054/DemRes.2014.30.14) \]
 
-Sankoh, O., D. Sharrow, K. Herbst, C.W. Kabudula, N. Alam, S. Kant, H. Ravn, A. Bhuiya, L. T. Vui, T. Darikwa, M. Gyapong, M. Jasseh, N. C. T. Kim, S. Abdullah, A. Crampin, J. Ojal, S. Owusu-Agyei, F. Odhiambo, M. Urassa, K. Streatfield, M. Shimada, C. Sacoor, D. Beguy, K. Derra, G. Wak, V. Delaunay, A. Sie, A. Soura, D. Diallo, S. Wilopo, H. Masanja, B. Bonfoh, S. Phuanukoonnon, and S.J. CLARK (2014). **The INDEPTH Standard Population for Low- and Middle-Income Countries, 2013**. *Global Health Action* *7* (23286). \[ [DOI](http://dx.doi.org/10.3402/gha.v7.23286) \]
+Sankoh, O., D. Sharrow, K. Herbst, C.W. Kabudula, N. Alam, S. Kant, H. Ravn, A. Bhuiya, L.T. Vui, T. Darikwa, M. Gyapong, M. Jasseh, N.T.K. Chuc, S. Abdullah, A. Crampin, J. Ojal, S. Owusu-Agyei, F. Odhiambo, M. Urassa, K. Streatfield, M. Shimada, C. Sacoor, D. Beguy, K. Derra, G. Wak, V. Delaunay, A. Sie, A. Soura, D. Diallo, S. Wilopo, H. Masanja, B. Bonfoh, S. Phuanukoonnon, S.J. CLARK. (2014). **The INDEPTH Standard Population for Low- and Middle-Income Countries, 2013**. *Global Health Action* *7* (1), 23286. \[ [DOI](https://doi.org/10.3402/gha.v7.23286) \]
 
-Sharrow, D.J., S.J. CLARK, and A.E. Raftery (2014). **Modeling Age-Specific Mortality for Countries with Generalized HIV Epidemics**. *PLoS ONE* *9* (5), e96447. \[ [DOI](https://dx.doi.org/10.1371/journal.pone.0096447) \]
+Sharrow, D.J., S.J. CLARK, A.E. Raftery. (2014). **Modeling Age-Specific Mortality for Countries with Generalized HIV Epidemics**. *PLoS ONE* *9* (5), e96447. \[ [DOI](https://doi.org/10.1371/journal.pone.0096447) \]
 
 #### Working Papers
 
-CLARK, S.J. (2014). **A singular value decomposition-based factorization and parsimonious component model of demographic quantities correlated by age: Predicting complete demographic age schedules with few parameters**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (143). \[ [PDF](https://csss.uw.edu/files/working-papers/2014/wp143.pdf) \]
+CLARK, S.J. (2014). **A Singular Value Decomposition-based Factorization and Parsimonious Component Model of Demographic Quantities Correlated by Age: Predicting Complete Demographic Age Schedules with Few Parameters**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (143). \[ [PDF](https://csss.uw.edu/files/working-papers/2014/wp143.pdf) \]
 
-Li, Z., T. McCormick, and S.J. CLARK (2014). **Interva4: An r package to analyze verbal autopsy data**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (146). \[ [PDF](https://csss.uw.edu/files/working-papers/2014/wp146.pdf) \]
+Li, Z., T. McCormick, S.J. CLARK. (2014). **InterVA4: An R Package to Analyze Verbal Autopsy Data**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (146). \[ [PDF](https://csss.uw.edu/files/working-papers/2014/wp146.pdf) \]
 
-McCormick, T., Z. Li, C. Calvert, A. Crampin, K. Kahn, and S.J. CLARK (2014). **Probabilistic cause-of-death assignment using verbal autopsies**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (147). \[ [PDF](https://csss.uw.edu/files/working-papers/2014/wp147.pdf) \]
+McCormick, T., Z. Li, C. Calvert, A. Crampin, K. Kahn, S.J. CLARK. (2014). **Probabilistic Cause-of-death Assignment Using Verbal Autopsies**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (147). \[ [PDF](https://csss.uw.edu/files/working-papers/2014/wp147.pdf) \]
 
-Mercer, L., J. Wakefield, A. Pantazis, A. Lutambi, H. Masanja, and S.J. CLARK (2014). **Small area estimation of child mortality in the absence of vital registration**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (148). \[ [PDF](https://csss.uw.edu/files/working-papers/2014/wp148.pdf) \]
+Mercer, L., J. Wakefield, A. Pantazis, A. Lutambi, H. Masanja, S.J. CLARK. (2014). **Small Area Estimation of Child Mortality in the Absence of Vital Registration**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (148). \[ [PDF](https://csss.uw.edu/files/working-papers/2014/wp148.pdf) \]
+
+#### Grants
+
+Center for Studies in Demography and Ecology (CSDE), University of Washington, Seed Grant: \$20,000. 2014. **Survey-based Cause of Death Assignment**. McCormick, Tyler and CLARK, SAMUEL J. (Co-PIs). Period: 2014. **Role: Co-Principal Investigator.** Principal Authors: T. McCormick and S. J. CLARK. Hosting Institution: University of Washington.
+
+Gates Foundation, Invited Project: \$750,000 per year. 2014. **Supplement to 'Deaths among HIV Infected Adults in African Populations Since the Introduction of Antiretroviral Treatment'**. Zaba, Basia (PI). Period: 2014 – 2016 (extended). **Role: Co-Applicant.** Principal Authors: B. Zaba, J. Todd, G. Reniers and S. J. CLARK. Hosting Institution: London School of Hygiene and Tropical Medicine.
+
+London School of Hygiene and Tropical Medicine, Subaward: \$120,000 per year. 2014. **Supplement to 'Deaths among HIV Infected Adults in African Populations Since the Introduction of Antiretroviral Treatment'**. CLARK, SAMUEL J. (PI). Period: 2014 – 2016. **Role: Principal Investigator.** Principal Authors: S. J. CLARK, T. McCormick and B. Zaba. Hosting Institution: University of Washington.
+
+Wellcome Trust, Strategic Award: \$425,000 per year. 2014. **Preventing Cardiometabolic Diseases in Africa: Life-Course and Multi-sector Approaches**. Tollman, Stephen M. (PI). Period: 2014 – 2016. **Role: Co-Applicant.** Principal Authors: S. M. Tollman, K. Kahn, S. J. CLARK, S. Norris. Hosting Institution: University of the Witwatersrand.
 
 ### 2013
 
 #### Articles Published
 
-CLARK, S.J., K. Kahn, B. Houle, A. Arteche, M.A. Collinson, S.M. Tollman, and A. Stein (2013). **Young Children's Probability of Dying Before and After Their Mother's Death: A Rural South African Population-Based Surveillance Study**. *PLoS Medicine* *10* (3), e1001409. \[ [DOI](https://dx.doi.org/10.1371/journal.pmed.1001409) \]
+CLARK, S.J., K. Kahn, B. Houle, A. Arteche, M.A. Collinson, S.M. Tollman, A. Stein. (2013). **Young Children's Probability of Dying Before and After Their Mother's Death: A Rural South African Population-Based Surveillance Study**. *PLoS Medicine* *10* (3), e1001409. \[ [DOI](https://doi.org/10.1371/journal.pmed.1001409) \]
 
-Gómez-Olivé, F. X., N. Angotti, B. Houle, K. Klipstein-Grobusch, C. Kabudula, J. Menken, J. Williams, S. Tollman, and S.J. CLARK (2013). **Prevalence of HIV among Those 15 and Older in Rural South Africa**. *AIDS Care* *25* (9), 1122-1128. \[ [DOI](https://dx.doi.org/10.1080/09540121.2012.750710) \]
+Gómez-Olivé, F.X., N. Angotti, B. Houle, K. Klipstein-Grobusch, C. Kabudula, J. Menken, J. Williams, S. Tollman, S.J. CLARK. (2013). **Prevalence of HIV among Those 15 and Older in Rural South Africa**. *AIDS Care* *25* (9), 1122-1128. \[ [DOI](https://doi.org/10.1080/09540121.2012.750710) \]
 
-Houle, B., A. Stein, K. Kahn, S. Madhavan, M.A. Collinson, S.M. Tollman, and S.J. CLARK (2013). **Household Context and Child Mortality in Rural South Africa: The Effects of Birth Spacing, Shared Mortality, Household Composition, and Socio-Economic Status**. *International Journal of Epidemiology* *42* (5), 1444-1454. \[ [DOI](https://dx.doi.org/10.1093/ije/dyt149) \]
+Houle, B., A. Stein, K. Kahn, S. Madhavan, M.A. Collinson, S.M. Tollman, S.J. CLARK. (2013). **Household Context and Child Mortality in Rural South Africa: The Effects of Birth Spacing, Shared Mortality, Household Composition, and Socio-Economic Status**. *International Journal of Epidemiology* *42* (5), 1444-1454. \[ [DOI](https://doi.org/10.1093/ije/dyt149) \]
 
-Sharrow, D., S.J. CLARK, M.A. Collinson, K. Kahn, and S.M. Tollman (2013). **The Age-Pattern of Increases in Mortality Affected by HIV: Bayesian Fit of the Heligman-Pollard Model to Data from the Agincourt Health and Demographic Surveillance System Field Site in Rural Northeast South Africa**. *Demographic Research* *29* (39), 1039-1096. \[ [DOI](https://dx.doi.org/10.4054/DemRes.2013.29.39) \]
+Sharrow, D., S.J. CLARK, M.A. Collinson, K. Kahn, S.M. Tollman. (2013). **The Age-Pattern of Increases in Mortality Affected by HIV: Bayesian Fit of the Heligman-Pollard Model to Data from the Agincourt Health and Demographic Surveillance System Field Site in Rural Northeast South Africa**. *Demographic Research* *29* (39), 1039-1096. \[ [DOI](https://doi.org/10.4054/DemRes.2013.29.39) \]
 
-Wheldon, M.C., A.E. Raftery, S.J. CLARK, and P. Gerland (2013). **Reconstructing Past Populations with Uncertainty from Fragmentary Data**. *Journal of the American Statistical Association* *108* (501), 96-110. \[ [DOI](http://dx.doi.org/10.1080/01621459.2012.737729) \]
+Wheldon, M.C., A.E. Raftery, S.J. CLARK, P. Gerland. (2013). **Reconstructing Past Populations with Uncertainty from Fragmentary Data**. *Journal of the American Statistical Association* *108* (501), 96-110. \[ [DOI](https://doi.org/10.1080/01621459.2012.737729) \]
 
 #### Working Papers
 
-CLARK, S.J., T. McCormick, Z. Li, and J. Wakefield (2013). **Insilicova: A method to automate cause of death assignment for verbal autopsy**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (133). \[ [PDF](https://csss.uw.edu/files/working-papers/2013/wp133.pdf) \]
+CLARK, S.J., T. McCormick, Z. Li, J. Wakefield. (2013). **InSilicoVA: A Method to Automate Cause of Death Assignment for Verbal Autopsy**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (133). \[ [PDF](https://csss.uw.edu/files/working-papers/2013/wp133.pdf) \]
 
-Wheldon, M., A. Raftery, S.J. CLARK, and P. Gerland (2013). **Bayesian reconstruction of two-sex populations by age: Estimating sex ratios at birth and sex ratios of mortality**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (138). \[ [PDF](https://csss.uw.edu/files/working-papers/2013/wp138.pdf) \]
+Wheldon, M., A. Raftery, S.J. CLARK, P. Gerland. (2013). **Bayesian Reconstruction of Two-Sex Populations by Age: Estimating Sex Ratios at Birth and Sex Ratios of Mortality**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (138). \[ [PDF](https://csss.uw.edu/files/working-papers/2013/wp138.pdf) \]
+
+#### Grants
+
+Gates Foundation, Invited Project: \$1,398,000 per year. 2013. **Deaths among HIV Infected Adults in African Populations Since the Introduction of Antiretroviral Treatment**. Zaba, Basia (PI). Period: 2013 – 2016 (extended). **Role: Co-Applicant.** Principal Authors: B. Zaba, J. Todd, G. Reniers and S. J. CLARK. Hosting Institution: London School of Hygiene and Tropical Medicine.
+
+London School of Hygiene and Tropical Medicine, Subaward: \$73,000 per year. 2013. **Deaths among HIV Infected Adults in African Populations Since the Introduction of Antiretroviral Treatment**. CLARK, SAMUEL J. (PI). Period: 2013 – 2016 (extended). **Role: Principal Investigator.** Principal Authors: S. J. CLARK, T. McCormick and B. Zaba. Hosting Institution: University of Washington.
+
+#### Contracts
+
+ICF & US Agency for International Development (USAID) contract: \$114,000. 2013. **Exploring the Hyak Real-time Health and Population Measurement Platform in Tanzania Using DHS Surveys and Health and Demographic Surveillance System Data**. CLARK, SAMUEL J. (PI). Period: 2013. **Role: Principal Investigator.** Principal Authors: S. J. CLARK, J. Wakefield and T. McCormick. Hosting Institution: University of Washington.
 
 ### 2012
 
 #### Articles Published
 
-Alkema, L., A.E. Raftery, P. Gerland, S.J. CLARK, and F. Pelletier (2012). **Estimating Trends in the Total Fertility Rate with Uncertainty Using Imperfect Data: Examples from West Africa**. *Demographic Research* *26* (15), 331-362. \[ [DOI](https://dx.doi.org/10.4054/DemRes.2012.26.15) \]
+Alkema, L., A.E. Raftery, P. Gerland, S.J. CLARK, F. Pelletier. (2012). **Estimating Trends in the Total Fertility Rate with Uncertainty Using Imperfect Data: Examples from West Africa**. *Demographic Research* *26* (15), 331-362. \[ [DOI](https://doi.org/10.4054/DemRes.2012.26.15) \]
 
-Byass, P., D. Chandramohan, S.J. CLARK, L. D'Ambruoso, E. Fottrell, W. J. Graham, A.J. Herbst, A. Hodgson, S. Hounton, K. Kahn, A. Krishnan, J. Leita, F. Odhiambo, O.A. Sankoh, S.M. Tollman. (2012). **Strengthening Standardised Interpretation of Verbal Autopsy Data: the New InterVA-4 Tool**. *Global Health Action* *5* (1), 19281. \[ [DOI](http://dx.doi.org/10.3402/gha.v5i0.19281) \]
+Byass, P., D. Chandramohan, S.J. CLARK, L. D'Ambruoso, E. Fottrell, W.J. Graham, A.J. Herbst, A. Hodgson, S. Hounton, K. Kahn, A. Krishnan, J. Leita, F. Odhiambo, O.A. Sankoh, S.M. Tollman. (2012). **Strengthening Standardised Interpretation of Verbal Autopsy Data: The New InterVA-4 Tool**. *Global Health Action* *5* (1), 19281. \[ [DOI](https://doi.org/10.3402/gha.v5i0.19281) \]
 
-CLARK, S.J., J. Thomas, and L. Bao (2012). **Estimates of Age-Specific Reductions in HIV Prevalence in Uganda: Bayesian Melding Estimation and Probabilistic Population Forecast with an HIV-enabled Cohort Component Projection Model**. *Demographic Research* *27* (26), 743-774. \[ [DOI](https://dx.doi.org/10.4054/DemRes.2012.27.26) \]
+CLARK, S.J., J. Thomas, L. Bao. (2012). **Estimates of Age-Specific Reductions in HIV Prevalence in Uganda: Bayesian Melding Estimation and Probabilistic Population Forecast with an HIV-enabled Cohort Component Projection Model**. *Demographic Research* *27* (26), 743-774. \[ [DOI](https://doi.org/10.4054/DemRes.2012.27.26) \]
 
-Kahn, K., M.A. Collinson, F.X. Gómez-Olivé, O. Mokoena, R. Twine, P. Mee, S. A. Afolabi, B. D. Clark, C.W. Kabudula, A. Khosa, S. Khoza, M. Shabangu, B. Silaule, J. B. Tibane, R. G. Wagner, M.L. Garenne, S.J. CLARK, and S.M. Tollman (2012). **Profile: Agincourt Health and Socio-Demographic Surveillance System**. *International Journal of Epidemiology* *41* (4), 988-1001. \[ [DOI](https://dx.doi.org/10.1093/ije/dys115) \]
+Kahn, K., M.A. Collinson, F.X. Gómez-Olivé, O. Mokoena, R. Twine, P. Mee, S.A. Afolabi, B.D. Clark, C.W. Kabudula, A. Khosa, S. Khoza, M. Shabangu, B. Silaule, J.B. Tibane, R.G. Wagner, M.L. Garenne, S.J. CLARK, S.M. Tollman. (2012). **Profile: Agincourt Health and Socio-Demographic Surveillance System**. *International Journal of Epidemiology* *41* (4), 988–1001. \[ [DOI](https://doi.org/10.1093/ije/dys115) \]
 
-Madhavan, S., E. Shatz, S.J. CLARK, and M.A. Collinson (2012). **Child Mobility, Maternal Status and Household Composition in Rural South Africa**. *Demography* *49* (2), 699-718. \[ [DOI](https://dx.doi.org/10.1007/s13524-011-0087-3) \]
+Madhavan, S., E. Schatz, S.J. CLARK, M.A. Collinson. (2012). **Child Mobility, Maternal Status and Household Composition in Rural South Africa**. *Demography* *49* (2), 699-718. \[ [DOI](https://doi.org/10.1007/s13524-011-0087-3) \]
 
 #### Working Papers
 
-CLARK, S.J. and B. Houle (2012a). **An application of the biprobit heckman selection model to correct estimates of hiv prevalence from sample surveys**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (119), 32. \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp119.pdf) \]
+CLARK, S.J., B. Houle. (2012a). **An Application of the Biprobit Heckman Selection Model to Correct Estimates of HIV Prevalence from Sample Surveys**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (119), 32. \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp119.pdf) \]
 
-CLARK, S.J. and B. Houle (2012b). **Evaluation of heckman selection model method for correcting estimates of hiv prevalence from sample surveys**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (120), 18. \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp120.pdf) \]
+CLARK, S.J., B. Houle. (2012b). **Evaluation of Heckman Selection Model Method for Correcting Estimates of HIV Prevalence from Sample Surveys**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (120), 18. \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp120.pdf) \]
 
-CLARK, S.J., J. Wakefield, T. McCormick, and M. Ross (2012). **Hyak mortality monitoring system: Innovative sampling and estimation methods**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (118), 23. \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp118.pdf) \]
+CLARK, S.J., J. Wakefield, T. McCormick, M. Ross. (2012). **Hyak Mortality Monitoring System: Innovative Sampling and Estimation Methods**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (118), 23. \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp118.pdf) \]
 
-McParland, D., I. Gormley, S.J. CLARK, T. McCormick, C. Kabudula, and M. Collinson (2012). **Clustering south african households based on their asset status using latent variable models**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (121), 28. \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp121.pdf) \]
+McParland, D., I. Gormley, S.J. CLARK, T. McCormick, C. Kabudula, M. Collinson. (2012). **Clustering South African Households Based on Their Asset Status Using Latent Variable Models**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (121), 28. \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp121.pdf) \]
 
-Wheldon, M.C., A.E. Raftery, and S.J. CLARK (2012). **Bayesian reconstruction of past populations and vital rates by age for developing and developed countries**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (117). \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp117.pdf) \]
+Wheldon, M.C., A.E. Raftery, S.J. CLARK. (2012). **Bayesian Reconstruction of Past Populations and Vital Rates by Age for Developing and Developed Countries**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (117). \[ [PDF](https://csss.uw.edu/files/working-papers/2012/wp117.pdf) \]
+
+#### Grants
+
+NIH: NICHD, R01HD070936: \$295,000 per year. 2012. **Probabilistic Population Projections for All Countries**. Raftery, A. E. (PI). Period: 2012 – 2017. **Role: Investigator.** Principal Author: A. E. Raftery. Hosting Institution: University of Washington.
 
 ### 2011
 
 #### Articles Published
 
-Alkema, L., A.E. Raftery, P. Gerland, S.J. CLARK, F. Pelletier, and T. Buettner (2011). **Probabilistic Projections of the Total Fertility Rate for All Countries**. *Demography* *48* (3), 815-839. \[ [DOI](https://doi.org/10.1007/s13524-011-0040-5) \]
+Alkema, L., A.E. Raftery, P. Gerland, S.J. CLARK, F. Pelletier, T. Buettner, G.K. Heilig. (2011). **Probabilistic Projections of the Total Fertility Rate for All Countries**. *Demography* *48* (3), 815-839. \[ [DOI](https://doi.org/10.1007/s13524-011-0040-5) \]
 
-Thomas, J. and S.J. CLARK (2011). **More on the Cohort-Component Model of Population Projection in the Context of HIV/AIDS: A Leslie Matrix Representation and New Estimation Methods**. *Demographic Research* *25* (2), 39-102. \[ [DOI](https://dx.doi.org/10.4054/DemRes.2011.25.2) \]
+Thomas, J., S.J. CLARK. (2011). **More on the Cohort-Component Model of Population Projection in the Context of HIV/AIDS: A Leslie Matrix Representation and New Estimates**. *Demographic Research* *25* (2), 39-102. \[ [DOI](https://doi.org/10.4054/DemRes.2011.25.2) \]
+
+#### Book Chapters
+
+Heuveline, P., S.J. CLARK. (2011). **Model Schedules of Mortality**. In R. Rogers and E. Crimmins (Eds.), *International Handbook of Adult Mortality*, pp. 511-532. Dordrecht: Springer. \[ [DOI](https://doi.org/10.1007/978-90-481-9996-9_24) \]
 
 #### Working Papers
 
-CLARK, S.J. and D. J. Sharrow (2011). **Contemporary model life tables for developed countries: An application of model-based clustering**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (107), 38. \[ [PDF](https://csss.uw.edu/files/working-papers/2011/wp107.pdf) \]
+CLARK, S.J., D.J. Sharrow. (2011). **Contemporary Model Life Tables for Developed Countries: An Application of Model-based Clustering**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (107). \[ [PDF](https://csss.uw.edu/files/working-papers/2011/wp107.pdf) \]
 
-Wheldon, M.C., A. Raftery, S.J. CLARK, and P. Gerland (2011). **Estimating demographic parameters with uncertainty from fragmentary data**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (108), 39. \[ [PDF](https://csss.uw.edu/files/working-papers/2011/wp108.pdf) \]
+Wheldon, M.C., A. Raftery, S.J. CLARK, P. Gerland. (2011). **Estimating Demographic Parameters with Uncertainty from Fragmentary Data**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (108), 39. \[ [PDF](https://csss.uw.edu/files/working-papers/2011/wp108.pdf) \]
 
 ### 2010
 
 #### Articles Published
 
-Williams, J.R., E.J. Schatz, B.D. Clark, M.A. Collinson, S.J. CLARK, J. Menken, K. Kahn, and S.M. Tollman (2010). **Improving Public Health Training and Research Capacity in Africa: A Replicable Model for Linking Training to Health and Socio-Demographic Surveillance Data**. *Global Health Action* *3* (5287). \[ [DOI](http://dx.doi.org/10.3402/gha.v3i0.5287) \]
+Williams, J.R., E.J. Schatz, B.D. Clark, M.A. Collinson, S.J. CLARK, J. Menken, K. Kahn, S.M. Tollman. (2010). **Improving Public Health Training and Research Capacity in Africa: A Replicable Model for Linking Training to Health and Socio-Demographic Surveillance Data**. *Global Health Action* *3* (1), 5287. \[ [DOI](https://doi.org/10.3402/gha.v3i0.5287) \]
 
 #### Working Papers
 
-Alkema, L., A.E. Raftery, P. Gerland, S.J. CLARK, F. Pelletier, and T. Buettner (2010). **Probabilistic projections of the total fertility rate for all countries**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (97), 62. \[ [PDF](https://csss.uw.edu/files/working-papers/2010/wp97.pdf) \]
+Alkema, L., A.E. Raftery, P. Gerland, S.J. CLARK, F. Pelletier, T. Buettner. (2010). **Probabilistic Projections of the Total Fertility Rate for All Countries**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (97), 62. \[ [PDF](https://csss.uw.edu/files/working-papers/2010/wp97.pdf) \]
 
-CLARK, S.J., J. Thomas, and L. Bao (2010). **Estimates of age-specific reductions in hiv prevalence in uganda: Bayesian melding estimation and probabilistic population forecast with an hiv-enabled cohort component projection model"**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (106), 49. \[ [PDF](https://csss.uw.edu/files/working-papers/2010/wp106.pdf) \]
+CLARK, S.J., J. Thomas, L. Bao. (2010). **Estimates of Age-Specific Reductions in HIV Prevalence in Uganda: Bayesian Melding Estimation and Probabilistic Population Forecast with an HIV-enabled Cohort Component Projection Model**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (106). \[ [PDF](https://csss.uw.edu/files/working-papers/2010/wp106.pdf) \]
 
-Sharrow, D., S.J. CLARK, M.A. Collinson, K. Kahn, and S.M. Tollman (2010). **The age-pattern of increases in mortality affected by hiv: Bayesian fit of the heligman-pollard model to data from the agincourt health and demographic surveillance system field site in rural northeast south africa**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (102), 54. \[ [PDF](https://csss.uw.edu/files/working-papers/2010/wp102.pdf) \]
+Sharrow, D., S.J. CLARK, M.A. Collinson, K. Kahn, S.M. Tollman. (2010). **The Age-Pattern of Increases in Mortality Affected by HIV: Bayesian Fit of the Heligman-Pollard Model to Data from the Agincourt Health and Demographic Surveillance System Field Site in Rural Northeast South Africa**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (102), 54. \[ [PDF](https://csss.uw.edu/files/working-papers/2010/wp102.pdf) \]
 
 ### 2009
 
+#### Book Chapters
+
+Collinson, M., A.A.M. Gerritsen, S.J. CLARK, K. Kahn, S. Tollman. (2009). **Migration and Socio-Economic Change in Rural South Africa, 2000-2007**. In M. Collinson, K. Adazu, M. White and S. Findley (Eds.), *The Dynamics of Migration, Health and Livelihoods: INDEPTH Network Perspectives*, pp. 81-108. Farnham: Ashgate. \[ [DOI](https://doi.org/10.4324/9781351147040-6) \]
+
 #### Working Papers
 
-Collinson, M. A., S.J. CLARK, A. A. Gerritsen, P. Byass, K. Kahn, and S. M. Tollman (2009). **The dynamics of poverty and migration in a rural south african community, 2001-2005**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (92), 38. \[ [PDF](https://csss.uw.edu/files/working-papers/2009/wp92.pdf) \]
+Collinson, M.A., S.J. CLARK, A.A.M. Gerritsen, P. Byass, K. Kahn, S.M. Tollman. (2009). **The Dynamics of Poverty and Migration in a Rural South African Community, 2001-2005**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (92). \[ [PDF](https://csss.uw.edu/files/working-papers/2009/wp92.pdf) \]
+
+#### Grants
+
+Center for Studies in Demography and Ecology (CSDE), University of Washington, Seed Grant: \$15,000. 2009. **A New Look at Indirect Methods for Estimating Demographic Indicators: Evaluation, Validation and Reformulation**. CLARK, SAMUEL J. (PI). Period: 2009. **Role: Principal Investigator.** Principal Author: S. J. CLARK. Hosting Institution: University of Washington.
+
+Wellcome Trust, Programme Grant 090959/Z/09/Z: £200,000 per year (about \$314,000 at the 2009 average rate, \$1.57/£). 2009. **Collaborative Network for Data Analysis in African Community-Based, Longitudinal HIV Studies**. Zaba, Basia (PI). Period: 2010 – 2016 (extended). **Role: Co-Applicant.** Principal Authors: B. Zaba, V. Hosegood, S. J. CLARK, D. Mayer and J. Kagaayi. Hosting Institution: London School of Hygiene and Tropical Medicine.
 
 ### 2008
 
 #### Articles Published
 
-Cassels, S., S.J. CLARK, and M. Morris (2008). **Mathematical Models for HIV Transmission Dynamics: Tools for Social and Behavioral Science Research**. *Journal of Acquired Immune Deficiency Syndromes (JAIDS)* *47* (Supplement 1), S34-S39. \[ [DOI](https://dx.doi.org/10.1097/QAI.0b013e3181605da3) \]
+Cassels, S., S.J. CLARK, M. Morris. (2008). **Mathematical Models for HIV Transmission Dynamics: Tools for Social and Behavioral Science Research**. *Journal of Acquired Immune Deficiency Syndromes* *47* (Suppl 1), S34-S39. \[ [DOI](https://doi.org/10.1097/QAI.0b013e3181605da3) \]
 
-Tollman, S.M., K. Kahn, B. K. Sartorius, M.A. Collinson, S.J. CLARK, and M.L. Garenne (2008). **Implications of Mortality Transition for Primary Health Care in Rural South Africa: A Population-based Surveillance Study**. *Lancet* *372*, 893-901. \[ [DOI](https://dx.doi.org/10.1016/S0140-6736(08)61399-9) \]
+Tollman, S.M., K. Kahn, B.K. Sartorius, M.A. Collinson, S.J. CLARK, M.L. Garenne. (2008). **Implications of Mortality Transition for Primary Health Care in Rural South Africa: A Population-based Surveillance Study**. *The Lancet* *372* (9642), 893-901. \[ [DOI](https://doi.org/10.1016/S0140-6736(08)61399-9) \]
 
 #### Working Papers
 
-Alkema, L., A.E. Raftery, P. Gerland, S.J. CLARK, and F. Pelletier (2008). **Estimating the total fertility rate from multiple imperfect data sources and assessing its uncertainty**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (89), 21. \[ [PDF](https://csss.uw.edu/files/working-papers/2008/wp89.pdf) \]
+Alkema, L., A.E. Raftery, P. Gerland, S.J. CLARK, F. Pelletier. (2008). **Estimating the Total Fertility Rate from Multiple Imperfect Data Sources and Assessing Its Uncertainty**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (89), 21. \[ [PDF](https://csss.uw.edu/files/working-papers/2008/wp89.pdf) \]
 
-CLARK, S.J., J. Eaton, M. M. Elmquist, N. R. Ottenweiller, and J. K. Snavely (2008). **Demographic consequences of hiv epidemics and effects of different male circumcision intervention designs: Suggestive findings from microsimulation**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (85), 49. \[ [PDF](https://csss.uw.edu/files/working-papers/2008/wp85.pdf) \]
+CLARK, S.J., J. Eaton, M.M. Elmquist, N.R. Ottenweiller, J.K. Snavely. (2008). **Demographic Consequences of HIV Epidemics and Effects of Different Male Circumcision Intervention Designs: Suggestive Findings from Microsimulation**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (85). \[ [PDF](https://csss.uw.edu/files/working-papers/2008/wp85.pdf) \]
 
-Thomas, J. and S.J. CLARK (2008). **More on the cohort-component model of population projection in the context of hiv/aids: A leslie matrix representation and new estimation methods**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (88), 38. \[ [PDF](https://csss.uw.edu/files/working-papers/2008/wp88.pdf) \]
+Thomas, J., S.J. CLARK. (2008). **More on the Cohort-Component Model of Population Projection in the Context of HIV/AIDS: A Leslie Matrix Representation and New Estimation Methods**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (88), 38. \[ [PDF](https://csss.uw.edu/files/working-papers/2008/wp88.pdf) \]
+
+#### Grants
+
+NIH: NICHD, K01HD057246: \$115,000 per year. 2008. **Predicting Impacts of Infectious Disease on Structure and Dynamics of Populations**. CLARK, SAMUEL J. (PI). Period: 2008 – 2013. **Role: Principal Investigator.** Principal Author: S. J. CLARK. Hosting Institution: University of Washington.
+
+Wellcome Trust, Programme Grant 085477/Z/08/Z: £575,000 per year (about \$1,064,000 at the 2008 average rate, \$1.85/£). 2008. **Health, Population and Social Transitions in Rural South Africa: Elucidating Pathways and Testing Interventions**. Tollman, Stephen M. (PI). Period: 2008 – 2012. **Role: Co-Applicant.** Principal Authors: S. M. Tollman, K. Kahn, M. A. Collinson and S. J. CLARK. Hosting Institution: University of the Witwatersrand.
 
 ### 2007
 
 #### Articles Published
 
-Alkema, L., A.E. Raftery, and S.J. CLARK (2007). **Probabilistic Projections of HIV Prevalence Using Bayesian Melding**. *The Annals of Applied Statistics* *1* (1), 229-248. \[ [DOI](https://dx.doi.org/10.1214/07-AOAS111) \]
+Alkema, L., A.E. Raftery, S.J. CLARK. (2007). **Probabilistic Projections of HIV Prevalence Using Bayesian Melding**. *Annals of Applied Statistics* *1* (1), 229-248. \[ [DOI](https://doi.org/10.1214/07-AOAS111) \]
 
-CLARK, S.J. (2007). **An Introduction to the General Temporal Data Model and the Structured Population Event History Register**. *Scandinavian Journal of Public Health* *35* (Suppl 69), 21-25. \[ [DOI](https://dx.doi.org/10.1080/14034950701355452) \]
+CLARK, S.J. (2007). **An Introduction to the General Temporal Data Model and the Structured Population Event History Register**. *Scandinavian Journal of Public Health* *35* (Suppl 69), 21-25. \[ [DOI](https://doi.org/10.1080/14034950701355452) \]
 
-CLARK, S.J., M. Collinson, K. Kahn, S. Tollman, and K. Drullinger (2007). **Returning Home to Die: Circular Labour Migration and Mortality in South Africa**. *Scandinavian Journal of Public Health* *35* (Suppl 69), 35-44. \[ [DOI](https://doi.org/10.1080/14034950701355619) \]
+CLARK, S.J., M.A. Collinson, K. Kahn, K. Drullinger, S.M. Tollman. (2007). **Returning Home to Die: Circular Labour Migration and Mortality in South Africa**. *Scandinavian Journal of Public Health* *35* (Suppl 69), 35-44. \[ [DOI](https://doi.org/10.1080/14034950701355619) \]
 
-Kahn, K., S. Tollman, M.A. Collinson, S.J. CLARK, R. Twine, B. D. Clark, M. Shabangu, F.X. Gómez-Olivé, O. Mokoena, and M. Garenne (2007). **Research into Health, Population, and Social Transitions in Rural South Africa: Data and Methods of the Agincourt Health and Demographic Surveillance System**. *Scandinavian Journal of Public Health* *35* (Suppl 69), 8-20. \[ [DOI](https://doi.org/10.1080/14034950701505031) \]
+Kahn, K., S. Tollman, M.A. Collinson, S.J. CLARK, R. Twine, B.D. Clark, M. Shabangu, F.X. Gómez-Olivé, O. Mokoena, M. Garenne. (2007). **Research into Health, Population, and Social Transitions in Rural South Africa: Data and Methods of the Agincourt Health and Demographic Surveillance System**. *Scandinavian Journal of Public Health* *35* (Suppl 69), 8-20. \[ [DOI](https://doi.org/10.1080/14034950701505031) \]
 
 #### Working Papers
 
-Alkema, L., A.E. Raftery, and S.J. CLARK (2007). **Probabilistic projections of hiv prevalence using bayesian melding**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (69), 19. \[ [PDF](https://csss.uw.edu/files/working-papers/2007/wp69.pdf) \]
+Alkema, L., A.E. Raftery, S.J. CLARK. (2007). **Probabilistic Projections of HIV Prevalence Using Bayesian Melding**. *Center for Statistics and the Social Sciences (CSSS) Working Paper Series* (69), 19. \[ [PDF](https://csss.uw.edu/files/working-papers/2007/wp69.pdf) \]
+
+#### Grants
+
+Center for Statistics and the Social Sciences (CSSS), University of Washington, Seed Grant: \$20,000. 2007. **Estimating HIV Prevalence in Africa by Applying Bayesian Melding to a Cohort Component Projection Model**. CLARK, SAMUEL J. (PI). Period: 2007. **Role: Principal Investigator.** Principal Author: S. J. CLARK. Hosting Institution: University of Washington.
+
+NIH: NIA, R24AG032112: \$300,000 per year. 2007. **Partnership for Social Science AIDS Research in South Africa's Era of ART Rollout**. Menken, Jane (PI). Period: 2007 – 2014. **Role: Co-Investigator (effectively co-PI).** Principal Authors: S. J. CLARK, J. Menken and S. M. Tollman. Hosting Institution: University of Colorado Boulder.
+
+NIH: NICHD, R01HD054511: \$320,000 per year. 2007. **Sexually Transmitted Infection Epidemics: Bayesian Prevalence and Size Estimates**. Raftery, A. E. (PI). Period: 2007 – 2011. **Role: Investigator.** Principal Author: A. E. Raftery. Hosting Institution: University of Washington.
+
+University of California, Los Angeles, Subaward of NIH: NICHD, R01HD054618: \$50,000 per year. 2007. **Design and Implementation of MIPopLab Demographic Surveillance System Data Management System**. CLARK, SAMUEL J. (PI). Period: 2007 – 2014. **Role: Principal Investigator.** Principal Authors: S. J. CLARK and P. Heuveline. Hosting Institution: University of Washington.
 
 ### 2006
 
 #### Articles Published
 
-Adjuik, M., T. Smith, S.J. CLARK, J. Todd, A. Garrib, Y. Kinfu, K. Kahn, M. Mola, A. Ashraf, H. Masanja, U. Adazu, J. Sacarlal, N. Alam, A. Marra, A. Gbangou, E. Mwageni, and F. Binka (2006). **Cause-Specific Mortality Rates in Sub-Saharan Africa and Bangladesh**. *Bulletin of the World Health Organization* *84* (3), 181-188. \[ [Link](https://pmc.ncbi.nlm.nih.gov/articles/PMC2627285/) \]
+Adjuik, M., T. Smith, S.J. CLARK, J. Todd, A. Garrib, Y. Kinfu, K. Kahn, M. Mola, A. Ashraf, H. Masanja, K. Adazu, J. Sacarlal, N. Alam, A. Marra, A. Gbangou, E. Mwageni, F. Binka. (2006). **Cause-Specific Mortality Rates in Sub-Saharan Africa and Bangladesh**. *Bulletin of the World Health Organization* *84* (3), 181–188. \[ [DOI](https://doi.org/10.2471/BLT.05.026492) \]
 
-CLARK, S.J. (2006). **A General Temporal Data Model and the Structured Population Event History Register**. *Demographic Research* *15* (7), 181-252. \[ [DOI](https://dx.doi.org/10.4054/DemRes.2006.15.7) \]
+CLARK, S.J. (2006). **A General Temporal Data Model and the Structured Population Event History Register**. *Demographic Research* *15* (7), 181-252. \[ [DOI](https://doi.org/10.4054/DemRes.2006.15.7) \]
+
+#### Book Chapters
+
+CLARK, S.J. (2006). **Demographic Impacts of the HIV Epidemic and Consequences of Population-wide Treatment of HIV for the Elderly: Results from Microsimulation**. In B. Cohen and J. Menken (Eds.), *Aging in Sub-Saharan Africa: Recommendations for Furthering Research*, pp. 92-116. Washington, D.C.: The National Academies Press. \[ [Link](https://www.nationalacademies.org/read/11708/chapter/6) \]
+
+Collinson, M.A., S.M. Tollman, K. Kahn, S.J. CLARK, M. Garenne. (2006). **Highly Prevalent Circular Migration: Households, Mobility and Economic Status in Rural South Africa**. In M. Tienda, S.M. Tollman, E. Preston-Whyte and S.E. Findley (Eds.), *Africa on the Move: African Migration and Urbanisation in Comparative Perspective*, pp. 194-216. Johannesburg: Wits University Press.
+
+Sankoh, O.A., P. Ngom, S.J. CLARK, D. de Savigny, F. Binka. (2006). **Levels and Patterns of Mortality at INDEPTH Demographic Surveillance Systems**. In D.T. Jamison, R.G. Feachem, M.W. Makgoba, E.R. Bos, F.K. Baingana, K.J. Hofman and K.O. Rogo (Eds.), *Disease and Mortality in Sub-Saharan Africa*, pp. 75-86. Washington, D.C.: The World Bank. \[ [PDF](https://documents1.worldbank.org/curated/en/431831468211449561/pdf/363050Disease0101OFFICIAL0USE0ONLY1.pdf) \] \[ [Link](https://www.ncbi.nlm.nih.gov/books/NBK2300/) \]
+
+#### Grants
+
+NIH: NIA, R03AG028640: \$45,000 per year. 2006. **Extending Access to Data from Demographic Surveillance System Sites in Africa**. CLARK, SAMUEL J. (PI). Period: 2006 – 2009 (extended). **Role: Principal Investigator.** Principal Author: S. J. CLARK. Hosting Institution: University of Colorado Boulder.
 
 ### 2005
 
 #### Articles Published
 
-Benzler, J. and S.J. CLARK (2005). **Toward a Unified Timestamp with Explicit Precision**. *Demographic Research* *12* (6), 107-140. \[ [DOI](https://dx.doi.org/10.4054/DemRes.2005.12.6) \]
+Benzler, J., S.J. CLARK. (2005). **Toward a Unified Timestamp with Explicit Precision**. *Demographic Research* *12* (6), 107-140. \[ [DOI](https://doi.org/10.4054/DemRes.2005.12.6) \]
+
+#### Book Chapters
+
+Kahn, K., M.A. Collinson, J. Hargreaves, S.J. CLARK, S.M. Tollman. (2005). **Socio-economic Status and Child Mortality in a Rural Sub-District of South Africa**. In INDEPTH Network (Ed.), *Measuring Health Equity in Small Areas: Findings from Demographic Surveillance Systems*, pp. 67-85. Aldershot: Ashgate. \[ [DOI](https://doi.org/10.4324/9781351126595-5) \]
+
+#### Grants
+
+NIH: Fogarty International Center, R25TW007491: \$125,000 per year. 2005. **Framework in Global Health: Local to Global Health**. Kimball, Ann-Marie (PI). Period: 2005 – 2006. **Role: Instructor.** Principal Authors: A-M. Kimball and M. Morris. Hosting Institution: University of Washington.
 
 ### 2004
 
 #### Articles Published
 
-Hargreaves, J. R., M.A. Collinson, K. Kahn, S.J. CLARK, and S.M. Tollman (2004). **Childhood Mortality among Former Mozambican Refugees and Their Hosts in Rural South Africa**. *International Journal of Epidemiology* *33*, 1271-1278. \[ [DOI](https://doi.org/10.1093/ije/dyh257) \]
+Hargreaves, J.R., M.A. Collinson, K. Kahn, S.J. CLARK, S.M. Tollman. (2004). **Childhood Mortality among Former Mozambican Refugees and Their Hosts in Rural South Africa**. *International Journal of Epidemiology* *33* (6), 1271-1278. \[ [DOI](https://doi.org/10.1093/ije/dyh257) \]
+
+### 2002
+
+#### Book Chapters
+
+Gwembe Tonga Research Project \[Prepared by S.J. CLARK\]. (2002). **Gwembe Demographic Surveillance System, Zambia**. In INDEPTH Network (Ed.), *Population, Health, and Survival at INDEPTH Sites*, pp. 183-188. Ottawa: IDRC Press. \[ [PDF](https://idl-bnc-idrc.dspacedirect.org/bitstream/handle/10625/29621/IDL-29621.pdf?sequence=1&isAllowed=y) \]
+
+INDEPTH Network \[Prepared by S.J. CLARK and Pierre Ngom\]. (2002). **Comparing Mortality Patterns in INDEPTH Sites**. In INDEPTH Network (Ed.), *Population, Health, and Survival at INDEPTH Sites*, pp. 51-82. Ottawa: IDRC Press. \[ [PDF](https://idl-bnc-idrc.dspacedirect.org/bitstream/handle/10625/29621/IDL-29621.pdf?sequence=1&isAllowed=y) \]
+
+INDEPTH Network \[Prepared by S.J. CLARK\]. (2002). **INDEPTH Mortality Patterns for Africa**. In INDEPTH Network (Ed.), *Population, Health, and Survival at INDEPTH Sites*, pp. 83-128. Ottawa: IDRC Press. \[ [PDF](https://idl-bnc-idrc.dspacedirect.org/bitstream/handle/10625/29621/IDL-29621.pdf?sequence=1&isAllowed=y) \]
+
+#### Grants
+
+NIH: NICHD, R03HD041537: \$76,000 per year. 2002. **Cambodia: Between the Khmers Rouges and the Red Plague?** Heuveline, P. (PI). Period: 2002 – 2005. **Role: Consultant.** Principal Author: P. Heuveline. Hosting Institution: NORC at the University of Chicago.
 
 ### 2001
 
 #### PhD
 
-CLARK, SAMUEL J. (2001). **An Investigation into the Impact of HIV on Population Dynamics in Africa**. Ph.D. Dissertation. *University of Pennsylvania*. \[ [PDF](https://samclark.net/site/cv/clark-2001_phd_an-investigation-into-the-impact-of-hiv-on-population-dynamics-in-africa.pdf) \] \[ [PDF with Color Figures](https://samclark.net/site/cv/clark-2001_phd_an-investigation-into-the-impact-of-hiv-on-population-dynamics-in-africa-color-figures.pdf) \]
+CLARK, S.J. (2001). **An Investigation into the Impact of HIV on Population Dynamics in Africa**. Ph.D. Dissertation. *University of Pennsylvania*. \[ [PDF](https://samclark.net/site/cv/clark-2001_phd_an-investigation-into-the-impact-of-hiv-on-population-dynamics-in-africa.pdf) \] \[ [PDF with Color Figures](https://samclark.net/site/cv/clark-2001_phd_an-investigation-into-the-impact-of-hiv-on-population-dynamics-in-africa-color-figures.pdf) \]
+
+### 2000
+
+#### Grants
+
+NIH: NIA, Supplements 09S1 and 09S2 to R37AG010168: \$57,448. 2000. **Racial and Ethnic Mortality Differences at Older Ages**. Preston, Samuel H. (PI). Period: 2000 – 2001. **Role: Author/Principal Investigator of Supplement.** Principal Author: S. J. CLARK. Hosting Institution: University of Pennsylvania.
 
 ### 1995
 
 #### Articles Published
 
-CLARK, S.J., E. Colson, J. Lee, and T. Scudder (1995). **Ten Thousand Tonga: A Longitudinal Anthropological Study from Southern Zambia: 1956-1991**. *Population Studies* *49* (1), 91-109. \[ [DOI](https://doi.org/10.1080/0032472031000148266) \]
+CLARK, S.J., E. Colson, J. Lee, T. Scudder. (1995). **Ten Thousand Tonga: A Longitudinal Anthropological Study from Southern Zambia: 1956-1991**. *Population Studies* *49* (1), 91–109. \[ [DOI](https://doi.org/10.1080/0032472031000148266) \]
+
+#### Grants
+
+NSF, Cultural Anthropology, SBR-9505738: \$69,000 per year. 1995. **Long Term Study of Social Change in Rural Zambia**. Scudder, T. (PI). Period: 1995 – 1998. **Role: Investigator.** Principal Authors: T. Scudder, E. Colson and S. J. CLARK. Hosting Institution: California Institute of Technology (Caltech).
+
+### Software
+
+CLARK, S.J. (2025a). **SVDMx: Child/Child-Adult Mortality-Indexed Model Mortality Age Schedules**. *CRAN*, R package version 0.1.0 *doi:10.32614/CRAN.package.SVDMx*. \[ [CRAN](https://doi.org/10.32614/CRAN.package.SVDMx) \] \[ [GitHub](https://github.com/sinafala/SVDMx) \]
+
+CLARK, S.J. (2025b). **Replication Code for a General Age-Specific Mortality Model with an Example Indexed by Child Mortality or Both Child and Adult Mortality**. *GitHub*, replication code. \[ [GitHub](https://github.com/sinafala/svd-comp) \]
+
+CLARK, S.J., D. Ma Fat, K. Herbst, Y. Chu, B. Gilbert, P. Boucher, J. Thomas, D-G. Vasilache, D. Plotner, N. Goco, M. Sharan, J. Larin. (2025). **WHO Reference Data Archive**. *World Health Organization*. Software: the archive's infrastructure, a data repository and trusted research environment built de novo with WHO. \[ [Web portal: https://data.who.int/rda](https://data.who.int/rda) \]
+
+Li, Z., T. McCormick, S.J. CLARK. (2025). **InSilicoVA: Probabilistic Verbal Autopsy Coding with 'InSilicoVA' Algorithm**. *CRAN*, R package version 1.4.2 *doi:10.32614/CRAN.package.InSilicoVA*. \[ [CRAN](https://doi.org/10.32614/CRAN.package.InSilicoVA) \]
+
+Li, Z.R., B.D. Martin, Y. Hsiao, J. Godwin, J. Paige, P. Gao, J. Wakefield, S.J. CLARK, G-A. Fuglstad, A. Riebler. (2025). **SUMMER: Small-Area-Estimation Unit/Area Models and Methods for Estimation in R**. *CRAN*, R package version 2.0.0 *doi:10.32614/CRAN.package.SUMMER*. \[ [CRAN](https://doi.org/10.32614/CRAN.package.SUMMER) \]
+
+Li, Z.R., J. Thomas, T.H. McCormick, S.J. CLARK. (2025). **openVA: Automated Method for Verbal Autopsy**. *CRAN*, R package version 1.2.0 *doi:10.32614/CRAN.package.openVA*. \[ [CRAN](https://doi.org/10.32614/CRAN.package.openVA) \]
+
+Thomas, J., E. Choi, M. Bratschi, S.J. CLARK. (2025). **openVA Pipeline between ODK and DHIS2**. *GitHub*, Python package version 0.99. \[ [GitHub](https://github.com/verbal-autopsy-software/openva_pipeline) \]
+
+Thomas, J., Z. Li, S.J. CLARK. (2025a). **Python InSilicoVA**. *GitHub*, Python package version 0.1.3. \[ [GitHub](https://github.com/verbal-autopsy-software/pyinsilicova) \]
+
+Thomas, J., Z. Li, S.J. CLARK. (2025b). **Python InterVA5**. *GitHub*, Python package version 1.0.0. \[ [GitHub](https://github.com/verbal-autopsy-software/interva) \]
+
+CLARK, S.J., Z. Li, J. Thomas, E. Choi, T. McCormick, P. Byass, N. Maire. (2024). **openVA GitHub Site**. *GitHub*, software organization. \[ [GitHub](https://github.com/verbal-autopsy-software) \]
+
+Thomas, J., E. Choi, Y. Chu, S.J. CLARK. (2024). **pyCrossVA**. *GitHub*, Python package. \[ [GitHub](https://github.com/verbal-autopsy-software/pyCrossVA) \]
+
+Thomas, J., Z.R. Li, S. Zhao, E. Choi, S.J. CLARK. (2024). **pyOpenVA: Automated Method for Verbal Autopsy - Python Version with One-click Installation**. *GitHub*, Python application version 1.1. \[ [GitHub](https://github.com/verbal-autopsy-software/pyopenva_GUI) \]
+
+Thomas, J., Z. Li, T. McCormick, S.J. CLARK. (2023). **R Shiny App for Using openVA**. *GitHub*, openVA App version 1.0.0. \[ [GitHub](https://github.com/verbal-autopsy-software/openVA_App) \]
+
+Thomas, J., E. Choi, Z.R. Li, N. Maire, T.H. McCormick, P. Byass, S.J. CLARK. (2021). **CrossVA: Verbal Autopsy Data Transformation for InSilicoVA and InterVA5 Algorithms**. *CRAN*, R package version 1.0.0 *doi:10.32614/CRAN.package.CrossVA*. \[ [CRAN](https://doi.org/10.32614/CRAN.package.CrossVA) \]
+
+Thomas, J., Z.R. Li, P. Byass, T.H. McCormick, M. Boyas, S.J. CLARK. (2021). **InterVA5: Replicate and Analyse 'InterVA5'**. *CRAN*, R package version 1.1.3 *doi:10.32614/CRAN.package.InterVA5*. \[ [CRAN](https://doi.org/10.32614/CRAN.package.InterVA5) \]
+
+CLARK, S.J. (2019). **Download and Parse USA Mortality Data from usa.mortality.org**. *GitHub*, code repository. \[ [GitHub](https://github.com/sinafala/usa-mortality) \]
+
+CLARK, S.J. (2019). **Model Verbal Autopsy (VA) Algorithms**. *GitHub*, code repository. \[ [GitHub](https://github.com/sinafala/model-va-algorithms) \]
+
+Li, Z.R., T.H. McCormick, S.J. CLARK, P. Byass. (2019). **InterVA4: Replicate and Analyse 'InterVA4'**. *CRAN*, R package version 1.7.6 *doi:10.32614/CRAN.package.InterVA4*. \[ [CRAN](https://doi.org/10.32614/CRAN.package.InterVA4) \]
+
+Li, Z., T. McCormick, S.J. CLARK. (2018). **Tariff: Replicate Tariff Method for Verbal Autopsy**. *CRAN*, R package version 1.0.5 *doi:10.32614/CRAN.package.Tariff*. \[ [CRAN](https://doi.org/10.32614/CRAN.package.Tariff) \]

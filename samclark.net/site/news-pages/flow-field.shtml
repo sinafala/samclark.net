@@ -4,10 +4,10 @@
 
 <head>
   <meta name="author" content="Samuel J. Clark">
-  <meta name="description" content="Mortality forecasting as a flow on the Tucker subspace - a research preview from Samuel J. Clark, updated November 2026.">
-  <meta name="keywords" content="Samuel J. Clark, Sam Clark, mortality forecasting, flow field, Tucker decomposition, Lee-Carter, Hyndman-Ullah, bayesLife, MortCast, Human Mortality Database, MDMx">
+  <meta name="description" content="Mortality forecasting as a flow on the Tucker subspace - an interim research preview from Samuel J. Clark, 26 November 2026, from the arXiv update in progress, with results on the Human Mortality Database and the UN World Population Prospects.">
+  <meta name="keywords" content="Samuel J. Clark, Sam Clark, mortality forecasting, flow field, Tucker decomposition, Lee-Carter, Hyndman-Ullah, bayesLife, MortCast, Human Mortality Database, World Population Prospects, MDMx, model life tables, mortality typology">
   <meta property="og:title" content="Flow-field mortality forecasting (November 2026)">
-  <meta property="og:description" content="Research preview, updated November 2026: mortality forecasting as a flow on the Tucker subspace.">
+  <meta property="og:description" content="Interim research preview, 26 November 2026, from the arXiv update in progress: mortality forecasting as a flow on the Tucker subspace, on the Human Mortality Database and the UN World Population Prospects.">
   <title>Samuel Clark - Flow-field mortality forecasting (November 2026)</title>
   <link rel="canonical" href="https://samclark.net/site/news-pages/flow-field.shtml">
   <!--#include virtual="/site/includes/header.html" -->
@@ -21,8 +21,8 @@
     <!--#include virtual="/site/includes/nav-links-top.shtml" -->
     <div class="sam-title">Flow-field Mortality Forecaster</div>
     <div class="sam-byline">
-      Samuel J. Clark &middot; Research preview, November 2026 (replaces the
-      <a href="/site/news-pages/flow-field-2026-04.shtml" target="_parent">April 2026 preview</a>)
+      Samuel J. Clark &middot; Interim research preview from the arXiv update in progress,
+      26 November 2026
     </div>
   </header>
 
@@ -39,9 +39,10 @@
         through a low-dimensional summary of mortality derived from a multi-way decomposition of the
         sex&nbsp;&times;&nbsp;age&nbsp;&times;&nbsp;country&nbsp;&times;&nbsp;year mortality array.
         The unrestricted version of this object is the <em>flow-field forecaster</em>. We compare it
-        with the leading existing methods on the Human Mortality Database
-        [<a href="#ref-hmd-2024">6</a>]: each method sees
-        only the data up to the year its forecast starts. The results so far are encouraging.
+        with the leading existing methods on two data sets, the Human Mortality Database
+        [<a href="#ref-hmd-2024">6</a>] and the United Nations' World Population Prospects
+        [<a href="#ref-un-wpp-2024-summary">14</a>]: each method sees only the data up to the year
+        its forecast starts. The results so far are encouraging.
       </p>
 
       <hr class="sam-sep">
@@ -49,63 +50,92 @@
       <h1>How we compare forecasts</h1>
 
       <p>
-        For 43 populations in the HMD, forecasts start every five years from 1900 to 2015 and run 50 years ahead. Twelve forecasters compete. The flow-field is one. MDMx, a companion forecaster built on the same decomposition, Lee&ndash;Carter [<a href="#ref-lee-carter-1992">1</a>], Hyndman
-        &amp; Ullah's functional-data model [<a href="#ref-hyndman-ullah-2007">2</a>], Hyndman,
-        Booth &amp; Yasmeen's coherent functional model
-        [<a href="#ref-hyndman-booth-yasmeen-2013">13</a>], and the bayesLife/MortCast pipeline
-        [<a href="#ref-raftery-chunn-gerland-sevcikova-2013">3</a>, <a href="#ref-sevcikova-li-kantorova-gerland-raftery-2016">4</a>] that the United Nations
-        uses for its mortality forecasts [<a href="#ref-un-wpp-2024">5</a>] make ten more, each
-        fitted both to all past years and to the last 50 (bayesLife from its own Bayesian estimation
-        at every start year). An equal-weight average of the flow-field, MDMx and Lee&ndash;Carter
-        is the twelfth. A random walk with drift is the baseline.
+        Each forecaster is fitted only to the data for years up to the year its forecast starts, and
+        forecasts up to 50 years ahead, so the forecasts are out of sample (a few inputs, listed in
+        the paper, draw on later years). On the HMD, 43 populations are forecast from start years
+        every five years from 1900 to 2015, with data from the HMD release of 29 October 2026. On
+        WPP, 173 countries and areas with at least 100,000 people are forecast from start years
+        every five years from 1985 to 2015 and scored up to 2023; the 27 countries whose mortality
+        the UN models with the HIV/AIDS epidemic are treated separately (below). The WPP countries
+        are split by subregion into a development half (77 countries), on which the WPP forms of the
+        forecasters were chosen, and a test half (96), set aside to check them. The countries whose
+        age pattern of mortality comes from registered deaths (58 and 57) are primary, because only
+        there can a forecast be scored for accuracy.
       </p>
 
       <p>
-        A comprehensive comparison scores each forecaster on five features: life
-        expectancy for each sex, the life expectancy gap between the sexes, the age-specific differences between the
-        sexes, the age pattern of mortality (weighted by where deaths occur, with life expectancy at
-        65), and the calibration of interval forecasts. Every score measures the size of the errors,
-        relative to the baseline, so over- and under-predictions cannot offset each other. The
-        forecasters are ranked over 20,000 random weightings of the five aspects, each with a
-        resampling of the populations, so that no single choice of weights decides the result. The
-        main test uses the forecasts from 1955&ndash;2000 at 1&ndash;15 years ahead. The forecasts
-        from 2005&ndash;2015 were held out of every modelling choice and scored once, at the end.
+        Thirteen entries compete on each data set. The flow-field is one. MDMx, a companion
+        forecaster built on the same decomposition, Lee&ndash;Carter
+        [<a href="#ref-lee-carter-1992">1</a>], Hyndman &amp; Ullah's functional model
+        [<a href="#ref-hyndman-ullah-2007">2</a>], Hyndman, Booth &amp; Yasmeen's coherent model
+        [<a href="#ref-hyndman-booth-yasmeen-2013">13</a>] and the bayesLife/MortCast pipeline
+        [<a href="#ref-raftery-chunn-gerland-sevcikova-2013">3</a>, <a href="#ref-sevcikova-li-kantorova-gerland-raftery-2016">4</a>]
+        that the United Nations uses for its forecasts [<a href="#ref-un-wpp-2024">5</a>] make ten
+        more, each fitted both to all past years and to the last 50. An equal-weight average of the
+        flow-field, MDMx and Lee&ndash;Carter is the twelfth. The thirteenth is built from the
+        flow-field and MDMx: on the HMD the <em>flow-field trend</em>, which adds the trend over the
+        last ten years in each population's departure from the flow-field, carried forward and
+        fading with a half-life of five years; on WPP the <em>tensor forecast</em>, which takes each
+        component of the decomposition from whichever of MDMx and the flow-field forecasts it
+        better. A random walk with drift is the baseline.
+      </p>
+
+      <p>
+        The overall comparison scores every entry on nine measures in five families (life
+        expectancy of each sex, the gap between the sexes, the age-specific differences between the
+        sexes, the age pattern of mortality, and the interval forecasts), each relative to the
+        baseline, and ranks the entries over 20,000 random weightings of the families, each with a
+        resampling of the populations, so that no single choice of weights decides the result. An
+        entry's share is the fraction of the draws in which it ranks first. The main tests use
+        horizons of 1&ndash;15 years: on the HMD the forecasts from 1955&ndash;2000, and on WPP the
+        test half. The entries are also ranked at 16&ndash;25 years ahead, and beyond 25 years
+        their errors in life expectancy are compared.
       </p>
 
       <h1>What we're seeing so far</h1>
 
+      <h2>The overall comparison (Table 1)</h2>
+
       <p>
-        From 1955&ndash;2000, at 1&ndash;15 years ahead, the flow-field ranks first in 90% of the
-        20,000 draws, ahead of the ensemble average (7%) and MDMx. Its error in life expectancy is
-        0.42 years at 1&ndash;5 years ahead and 0.97 years at 11&ndash;15, against 0.48 and 1.55 for
-        the baseline, and it is the only forecaster that beats the baseline on every one of the
-        nine measures. Its lead is clearest beyond five years ahead; at 1&ndash;5 years the ensemble
-        is as accurate. On the held-out forecasts from 2005&ndash;2015 the flow-field keeps its
-        lead, with an error of 0.25 years at 1&ndash;5 years ahead. Forecasts from the early
-        twentieth century, outside today's regime of mortality decline, are a harder test: there
-        the flow-field still ranks first, but in fewer than half of the draws (47%, ahead of the
-        ensemble's 29%).
+        Table 1 gives the overall comparison at 1&ndash;15 and 16&ndash;25 years ahead, with the
+        error in life expectancy at birth over the same horizons. On the HMD the flow-field trend
+        ranks first in 99% of the draws at 1&ndash;15 years and in 100% at 16&ndash;25 years, and
+        the flow-field has the second-best mean rank at both. A share counts first places only, so
+        the flow-field, which its trend version beats in practically every draw, has a share near
+        0%. The two also have the smallest errors: 0.70 years at 1&ndash;15 years and 1.18 and 1.19
+        at 16&ndash;25, against 0.88 and 2.16 for bayesLife fitted to the last 50 years and 1.01 and
+        2.30 for the random walk.
+      </p>
+
+      <p>
+        On WPP's test half the tensor forecast ranks first in 60% of the draws at 1&ndash;15 years
+        and bayesLife fitted to all years in 36%. At 16&ndash;25 years bayesLife ranks first more
+        often (51%, against 25% for the tensor forecast) and has the better mean rank. The tensor
+        forecast has the smallest error over both ranges of horizons: 0.83 years at 1&ndash;15 years
+        and 1.91 at 16&ndash;25, against 0.87 and 1.92 for bayesLife fitted to all years.
       </p>
 
       <table class="headline">
         <colgroup>
-          <col class="col-method">
-          <col class="col-cells">
-          <col class="col-num">
-          <col class="col-num">
-          <col class="col-num">
-          <col class="col-num">
-          <col class="col-num">
+          <col class="col-method" style="width: 22%;">
+          <col class="col-cells" style="width: 13%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
         </colgroup>
         <thead>
           <tr>
             <th class="method">Method</th>
             <th>fitted to</th>
-            <th>first<br><span class="hint">share of draws</span></th>
-            <th>rank<br><span class="hint">mean, of 12</span></th>
-            <th>error<br><span class="hint">1&ndash;5 years</span></th>
-            <th>error<br><span class="hint">11&ndash;15 years</span></th>
-            <th>held out<br><span class="hint">1&ndash;5 years</span></th>
+            <th>first<br><span class="hint">1&ndash;15 years</span></th>
+            <th>rank<br><span class="hint">1&ndash;15 years</span></th>
+            <th>error<br><span class="hint">1&ndash;15 years</span></th>
+            <th>first<br><span class="hint">16&ndash;25 years</span></th>
+            <th>rank<br><span class="hint">16&ndash;25 years</span></th>
+            <th>error<br><span class="hint">16&ndash;25 years</span></th>
           </tr>
           <tr class="dir">
             <th></th>
@@ -113,105 +143,587 @@
             <th><span class="arrow">&uarr;</span> higher better</th>
             <th><span class="arrow">&darr;</span> lower better</th>
             <th><span class="arrow">&darr;</span> lower better</th>
+            <th><span class="arrow">&uarr;</span> higher better</th>
             <th><span class="arrow">&darr;</span> lower better</th>
             <th><span class="arrow">&darr;</span> lower better</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td colspan="7" class="grp">Human Mortality Database forecasts</td>
+            <td colspan="8" class="grp">Human Mortality Database, forecasts from 1955&ndash;2000</td>
           </tr>
           <tr class="ff">
+            <td class="method">Flow-field trend</td>
+            <td style="font-weight: normal;">&mdash;</td>
+            <td style="font-weight: normal;"><strong>99%</strong></td>
+            <td style="font-weight: normal;"><strong>1.03</strong></td>
+            <td style="font-weight: normal;"><strong>0.70</strong></td>
+            <td style="font-weight: normal;"><strong>100%</strong></td>
+            <td style="font-weight: normal;"><strong>1.00</strong></td>
+            <td style="font-weight: normal;"><strong>1.18</strong></td>
+          </tr>
+          <tr>
             <td class="method">Flow-field</td>
             <td>&mdash;</td>
-            <td>90%</td>
-            <td>1.15</td>
-            <td>0.42</td>
-            <td>0.97</td>
-            <td>0.25</td>
-          </tr>
-          <tr>
-            <td class="method">Ensemble</td>
-            <td>&mdash;</td>
-            <td>7%</td>
-            <td>2.73</td>
-            <td>0.41</td>
-            <td>1.09</td>
-            <td>0.34</td>
-          </tr>
-          <tr>
-            <td class="method">MDMx</td>
-            <td>all years</td>
-            <td>1%</td>
-            <td>3.25</td>
-            <td>0.49</td>
-            <td>1.38</td>
-            <td>0.29</td>
+            <td>0%</td>
+            <td><u>2.26</u></td>
+            <td><strong>0.70</strong></td>
+            <td>0%</td>
+            <td><u>2.00</u></td>
+            <td><u>1.19</u></td>
           </tr>
           <tr>
             <td class="method">bayesLife/<wbr>MortCast</td>
             <td>last 50</td>
-            <td>1%</td>
-            <td>5.20</td>
-            <td>0.45</td>
-            <td>1.34</td>
-            <td>0.32</td>
+            <td><u>1%</u></td>
+            <td><em>4.56</em></td>
+            <td>0.88</td>
+            <td>0%</td>
+            <td>8.27</td>
+            <td>2.16</td>
+          </tr>
+          <tr>
+            <td class="method">MDMx</td>
+            <td>all years</td>
+            <td>0%</td>
+            <td>4.66</td>
+            <td>0.92</td>
+            <td>0%</td>
+            <td>4.02</td>
+            <td>1.90</td>
+          </tr>
+          <tr>
+            <td class="method">Ensemble</td>
+            <td>&mdash;</td>
+            <td>0%</td>
+            <td>4.88</td>
+            <td><em>0.74</em></td>
+            <td>0%</td>
+            <td><em>3.74</em></td>
+            <td><em>1.48</em></td>
+          </tr>
+          <tr>
+            <td class="method">bayesLife/<wbr>MortCast</td>
+            <td>all years</td>
+            <td>0%</td>
+            <td>5.99</td>
+            <td>0.97</td>
+            <td>0%</td>
+            <td>8.78</td>
+            <td>2.39</td>
           </tr>
           <tr>
             <td class="method">Coherent model</td>
             <td>last 50</td>
             <td>0%</td>
-            <td>7.01</td>
-            <td>0.69</td>
-            <td>1.66</td>
-            <td>0.61</td>
+            <td>8.40</td>
+            <td>1.12</td>
+            <td>0%</td>
+            <td>6.67</td>
+            <td>2.20</td>
           </tr>
           <tr>
             <td class="method">Hyndman&ndash;Ullah</td>
             <td>all years</td>
             <td>0%</td>
-            <td>8.14</td>
-            <td>0.77</td>
-            <td>1.91</td>
-            <td>0.65</td>
+            <td>9.78</td>
+            <td>1.29</td>
+            <td>0%</td>
+            <td>9.71</td>
+            <td>2.53</td>
           </tr>
           <tr>
             <td class="method">Lee&ndash;Carter</td>
             <td>last 50</td>
             <td>0%</td>
-            <td>9.93</td>
-            <td>0.54</td>
-            <td>1.20</td>
-            <td>0.57</td>
+            <td>11.20</td>
+            <td>0.85</td>
+            <td>0%</td>
+            <td>11.19</td>
+            <td>1.69</td>
           </tr>
           <tr>
             <td class="method">Random walk</td>
             <td>all years</td>
             <td>&mdash;</td>
             <td>&mdash;</td>
-            <td>0.48</td>
-            <td>1.55</td>
-            <td>0.38</td>
+            <td>1.01</td>
+            <td>&mdash;</td>
+            <td>&mdash;</td>
+            <td>2.30</td>
+          </tr>
+          <tr>
+            <td colspan="8" class="grp">World Population Prospects, test half, countries with registered deaths</td>
+          </tr>
+          <tr class="ff">
+            <td class="method">Tensor forecast</td>
+            <td style="font-weight: normal;">&mdash;</td>
+            <td style="font-weight: normal;"><strong>60%</strong></td>
+            <td style="font-weight: normal;"><strong>1.75</strong></td>
+            <td style="font-weight: normal;"><strong>0.83</strong></td>
+            <td style="font-weight: normal;"><u>25%</u></td>
+            <td style="font-weight: normal;"><em>2.69</em></td>
+            <td style="font-weight: normal;"><strong>1.91</strong></td>
+          </tr>
+          <tr>
+            <td class="method">bayesLife/<wbr>MortCast</td>
+            <td>all years</td>
+            <td><u>36%</u></td>
+            <td><u>1.96</u></td>
+            <td><u>0.87</u></td>
+            <td><strong>51%</strong></td>
+            <td><strong>1.73</strong></td>
+            <td><u>1.92</u></td>
+          </tr>
+          <tr>
+            <td class="method">bayesLife/<wbr>MortCast</td>
+            <td>last 50</td>
+            <td>0%</td>
+            <td><em>3.05</em></td>
+            <td><u>0.87</u></td>
+            <td>11%</td>
+            <td><u>2.39</u></td>
+            <td><em>1.93</em></td>
+          </tr>
+          <tr>
+            <td class="method">MDMx</td>
+            <td>all years</td>
+            <td>1%</td>
+            <td>4.44</td>
+            <td><u>0.87</u></td>
+            <td>0%</td>
+            <td>5.90</td>
+            <td>2.08</td>
+          </tr>
+          <tr>
+            <td class="method">Flow-field</td>
+            <td>&mdash;</td>
+            <td><em>2%</em></td>
+            <td>4.69</td>
+            <td>0.90</td>
+            <td><em>13%</em></td>
+            <td>3.74</td>
+            <td>1.95</td>
+          </tr>
+          <tr>
+            <td class="method">Ensemble</td>
+            <td>&mdash;</td>
+            <td>0%</td>
+            <td>6.83</td>
+            <td>0.90</td>
+            <td>0%</td>
+            <td>5.57</td>
+            <td>1.98</td>
+          </tr>
+          <tr>
+            <td class="method">Coherent model</td>
+            <td>all years</td>
+            <td>0%</td>
+            <td>8.20</td>
+            <td>1.17</td>
+            <td>0%</td>
+            <td>9.00</td>
+            <td>2.84</td>
+          </tr>
+          <tr>
+            <td class="method">Hyndman&ndash;Ullah</td>
+            <td>all years</td>
+            <td>0%</td>
+            <td>10.56</td>
+            <td>1.21</td>
+            <td>0%</td>
+            <td>11.81</td>
+            <td>2.90</td>
+          </tr>
+          <tr>
+            <td class="method">Lee&ndash;Carter</td>
+            <td>last 50</td>
+            <td>0%</td>
+            <td>11.80</td>
+            <td>1.18</td>
+            <td>0%</td>
+            <td>10.08</td>
+            <td>2.40</td>
+          </tr>
+          <tr>
+            <td class="method">Random walk</td>
+            <td>all years</td>
+            <td>&mdash;</td>
+            <td>&mdash;</td>
+            <td>1.47</td>
+            <td>&mdash;</td>
+            <td>&mdash;</td>
+            <td>3.82</td>
           </tr>
         </tbody>
       </table>
 
       <p>
-        First (share of the draws ranked first) and rank (mean rank) come from the comprehensive
-        comparison, for the forecasts from 1955&ndash;2000 at 1&ndash;15 years ahead. Errors are
-        mean absolute errors in life expectancy at birth (the average of the two sexes), in years,
-        at 1&ndash;5 and 11&ndash;15 years ahead. The held-out column scores the forecasts from
-        2005&ndash;2015, which no modelling choice used. Each method is shown fitted to the period
-        that serves it better (all past years, or the last 50); the ensemble averages the
-        flow-field, MDMx and Lee&ndash;Carter; the random walk with drift is the baseline, not a
-        competitor.
+        <strong>Table&nbsp;1.</strong> The overall comparison: <em>first</em> is the share of the
+        20,000 draws in which an entry ranks first, and <em>rank</em> its mean rank among the
+        thirteen entries, at 1&ndash;15 and 16&ndash;25 years ahead. Errors are mean absolute errors
+        in life expectancy at birth (the average of the two sexes), in years, over the same
+        horizons. Bold, underlined, italic: the best, second and third value in each column for each
+        data set (the random walk is not ranked). On the HMD the forecasts start in 1955&ndash;2000;
+        on WPP the rows are the test half's countries with registered deaths. Each method is shown
+        fitted to the period that serves it better at 1&ndash;15 years (all past years, or the last
+        50), and bayesLife to both; on WPP the flow-field, MDMx and the ensemble take their WPP
+        forms. The ensemble averages the flow-field, MDMx and Lee&ndash;Carter; the random walk with
+        drift is the baseline, not a competitor.
+      </p>
+
+      <h2>Error and bias at longer horizons (Table 2)</h2>
+
+      <p>
+        Table 2 gives the error and the bias of life expectancy at birth at 16&ndash;25, 26&ndash;35
+        and 36&ndash;50 years ahead. On the HMD the flow-field trend and the flow-field have the two
+        smallest errors in every band, and beyond 25 years less than half of bayesLife's (2.27 years
+        at 36&ndash;50 years, against 5.99 and 6.45 for bayesLife's two fitting periods). Every
+        entry except the random walk forecasts life expectancy too low, more so the further ahead,
+        and the random walk forecasts it too high. The flow-field trend and the flow-field are the
+        least biased (&minus;1.77 and &minus;1.83 years at 36&ndash;50 years, against &minus;5.97
+        for bayesLife fitted to the last 50 years and +4.47 for the random walk).
+      </p>
+
+      <p>
+        On WPP's test half the tensor forecast has the smallest error and the smallest bias in every
+        band, with bayesLife's errors within 0.04 years of it. Here too every entry except the
+        random walk forecasts life expectancy too low. Few WPP forecasts reach beyond 25 years, so
+        those bands are descriptive.
+      </p>
+
+      <table class="headline">
+        <colgroup>
+          <col class="col-method" style="width: 22%;">
+          <col class="col-cells" style="width: 13%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
+          <col class="col-num" style="width: 10.8%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th class="method">Method</th>
+            <th>fitted to</th>
+            <th>error<br><span class="hint">16&ndash;25 years</span></th>
+            <th>error<br><span class="hint">26&ndash;35 years</span></th>
+            <th>error<br><span class="hint">36&ndash;50 years</span></th>
+            <th>bias<br><span class="hint">16&ndash;25 years</span></th>
+            <th>bias<br><span class="hint">26&ndash;35 years</span></th>
+            <th>bias<br><span class="hint">36&ndash;50 years</span></th>
+          </tr>
+          <tr class="dir">
+            <th></th>
+            <th>&mdash;</th>
+            <th><span class="arrow">&darr;</span> lower better</th>
+            <th><span class="arrow">&darr;</span> lower better</th>
+            <th><span class="arrow">&darr;</span> lower better</th>
+            <th><span class="arrow">&harr;</span> nearer 0 better</th>
+            <th><span class="arrow">&harr;</span> nearer 0 better</th>
+            <th><span class="arrow">&harr;</span> nearer 0 better</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="8" class="grp">Human Mortality Database, forecasts from 1955&ndash;2000</td>
+          </tr>
+          <tr class="ff">
+            <td class="method">Flow-field trend</td>
+            <td style="font-weight: normal;">&mdash;</td>
+            <td style="font-weight: normal;"><strong>1.18</strong></td>
+            <td style="font-weight: normal;"><strong>1.52</strong></td>
+            <td style="font-weight: normal;"><strong>2.27</strong></td>
+            <td style="font-weight: normal;"><strong>&minus;0.39</strong></td>
+            <td style="font-weight: normal;"><strong>&minus;0.73</strong></td>
+            <td style="font-weight: normal;"><strong>&minus;1.77</strong></td>
+          </tr>
+          <tr>
+            <td class="method">Flow-field</td>
+            <td>&mdash;</td>
+            <td><u>1.19</u></td>
+            <td><strong>1.52</strong></td>
+            <td><strong>2.27</strong></td>
+            <td><u>&minus;0.45</u></td>
+            <td><u>&minus;0.79</u></td>
+            <td><u>&minus;1.83</u></td>
+          </tr>
+          <tr>
+            <td class="method">bayesLife/<wbr>MortCast</td>
+            <td>last 50</td>
+            <td>2.16</td>
+            <td>3.55</td>
+            <td>5.99</td>
+            <td>&minus;2.07</td>
+            <td>&minus;3.52</td>
+            <td>&minus;5.97</td>
+          </tr>
+          <tr>
+            <td class="method">MDMx</td>
+            <td>all years</td>
+            <td>1.90</td>
+            <td>2.62</td>
+            <td>3.27</td>
+            <td>&minus;1.55</td>
+            <td>&minus;2.36</td>
+            <td>&minus;3.06</td>
+          </tr>
+          <tr>
+            <td class="method">Ensemble</td>
+            <td>&mdash;</td>
+            <td><em>1.48</em></td>
+            <td><em>1.97</em></td>
+            <td><em>2.70</em></td>
+            <td><em>&minus;1.15</em></td>
+            <td><em>&minus;1.71</em></td>
+            <td><em>&minus;2.53</em></td>
+          </tr>
+          <tr>
+            <td class="method">bayesLife/<wbr>MortCast</td>
+            <td>all years</td>
+            <td>2.39</td>
+            <td>3.92</td>
+            <td>6.45</td>
+            <td>&minus;2.28</td>
+            <td>&minus;3.89</td>
+            <td>&minus;6.44</td>
+          </tr>
+          <tr>
+            <td class="method">Coherent model</td>
+            <td>last 50</td>
+            <td>2.20</td>
+            <td>2.84</td>
+            <td>3.21</td>
+            <td>&minus;1.77</td>
+            <td>&minus;2.34</td>
+            <td>&minus;2.61</td>
+          </tr>
+          <tr>
+            <td class="method">Hyndman&ndash;Ullah</td>
+            <td>all years</td>
+            <td>2.53</td>
+            <td>3.20</td>
+            <td>3.65</td>
+            <td>&minus;2.22</td>
+            <td>&minus;2.83</td>
+            <td>&minus;3.19</td>
+          </tr>
+          <tr>
+            <td class="method">Lee&ndash;Carter</td>
+            <td>last 50</td>
+            <td>1.69</td>
+            <td>2.18</td>
+            <td>2.82</td>
+            <td>&minus;1.45</td>
+            <td>&minus;1.99</td>
+            <td>&minus;2.69</td>
+          </tr>
+          <tr>
+            <td class="method">Random walk</td>
+            <td>all years</td>
+            <td>2.30</td>
+            <td>3.39</td>
+            <td>4.69</td>
+            <td>+1.45</td>
+            <td>+2.84</td>
+            <td>+4.47</td>
+          </tr>
+          <tr>
+            <td colspan="8" class="grp">World Population Prospects, test half, countries with registered deaths (last band 36&ndash;38 years)</td>
+          </tr>
+          <tr class="ff">
+            <td class="method">Tensor forecast</td>
+            <td style="font-weight: normal;">&mdash;</td>
+            <td style="font-weight: normal;"><strong>1.91</strong></td>
+            <td style="font-weight: normal;"><strong>2.21</strong></td>
+            <td style="font-weight: normal;"><strong>2.25</strong></td>
+            <td style="font-weight: normal;"><strong>&minus;0.97</strong></td>
+            <td style="font-weight: normal;"><strong>&minus;1.21</strong></td>
+            <td style="font-weight: normal;"><strong>&minus;0.99</strong></td>
+          </tr>
+          <tr>
+            <td class="method">bayesLife/<wbr>MortCast</td>
+            <td>all years</td>
+            <td><u>1.92</u></td>
+            <td><u>2.23</u></td>
+            <td><em>2.29</em></td>
+            <td>&minus;1.30</td>
+            <td>&minus;1.65</td>
+            <td>&minus;1.52</td>
+          </tr>
+          <tr>
+            <td class="method">bayesLife/<wbr>MortCast</td>
+            <td>last 50</td>
+            <td><em>1.93</em></td>
+            <td><u>2.23</u></td>
+            <td><em>2.29</em></td>
+            <td>&minus;1.31</td>
+            <td>&minus;1.65</td>
+            <td>&minus;1.52</td>
+          </tr>
+          <tr>
+            <td class="method">MDMx</td>
+            <td>all years</td>
+            <td>2.08</td>
+            <td>2.46</td>
+            <td>2.42</td>
+            <td>&minus;1.36</td>
+            <td>&minus;1.74</td>
+            <td><em>&minus;1.42</em></td>
+          </tr>
+          <tr>
+            <td class="method">Flow-field</td>
+            <td>&mdash;</td>
+            <td>1.95</td>
+            <td>2.28</td>
+            <td><u>2.26</u></td>
+            <td><u>&minus;1.01</u></td>
+            <td><u>&minus;1.36</u></td>
+            <td><u>&minus;1.25</u></td>
+          </tr>
+          <tr>
+            <td class="method">Ensemble</td>
+            <td>&mdash;</td>
+            <td>1.98</td>
+            <td>2.29</td>
+            <td>2.39</td>
+            <td><em>&minus;1.28</em></td>
+            <td><em>&minus;1.59</em></td>
+            <td>&minus;1.48</td>
+          </tr>
+          <tr>
+            <td class="method">Coherent model</td>
+            <td>all years</td>
+            <td>2.84</td>
+            <td>3.68</td>
+            <td>3.87</td>
+            <td>&minus;1.83</td>
+            <td>&minus;2.22</td>
+            <td>&minus;1.68</td>
+          </tr>
+          <tr>
+            <td class="method">Hyndman&ndash;Ullah</td>
+            <td>all years</td>
+            <td>2.90</td>
+            <td>3.71</td>
+            <td>4.07</td>
+            <td>&minus;2.02</td>
+            <td>&minus;2.47</td>
+            <td>&minus;2.22</td>
+          </tr>
+          <tr>
+            <td class="method">Lee&ndash;Carter</td>
+            <td>last 50</td>
+            <td>2.40</td>
+            <td>2.79</td>
+            <td>3.27</td>
+            <td>&minus;1.48</td>
+            <td>&minus;1.68</td>
+            <td>&minus;1.76</td>
+          </tr>
+          <tr>
+            <td class="method">Random walk</td>
+            <td>all years</td>
+            <td>3.82</td>
+            <td>5.91</td>
+            <td>8.22</td>
+            <td>+3.01</td>
+            <td>+5.16</td>
+            <td>+7.61</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <strong>Table&nbsp;2.</strong> Error and bias at longer horizons: the mean absolute error
+        and the mean error (forecast minus observed; negative means too low) of life expectancy at
+        birth (the average of the two sexes), in years, by horizon band, for the same forecasts and
+        rows as Table 1; bold, underlined, italic: the best, second and third value in each column
+        for each data set (the random walk is not ranked). On WPP the longest band holds 36&ndash;38
+        years ahead, reached only from the 1985 start year.
+      </p>
+
+      <h2>Computation</h2>
+
+      <p>
+        Each run forecasts every horizon up to 50 years at once. On the HMD the flow-field takes a
+        median of 0.11 seconds per start year for all its populations, MDMx 7&ndash;19 seconds,
+        Lee&ndash;Carter, Hyndman&ndash;Ullah and the coherent model together 19&ndash;26 seconds,
+        and bayesLife a median of 0.8 hours per run. On WPP's 173 countries the flow-field takes a
+        median of 10 seconds per start year and bayesLife 33 hours per run. The third forecasters
+        add a fraction of a second to their parents' time.
+      </p>
+
+      <h2>Countries with HIV/AIDS epidemics</h2>
+
+      <p>
+        The 27 countries whose mortality the UN models with HIV/AIDS are not in the tables. They are
+        forecast separately, as an advanced pilot, by the flow-field with an HIV term driven by
+        UNAIDS' estimates of HIV prevalence and of treatment coverage, so these forecasts are
+        conditional on the course of the epidemic and of treatment as UNAIDS now estimates it. On
+        the test half's countries the term cuts the error on the point measures from 0.904 of the
+        random walk's to 0.695, and the error in life expectancy is 0.657 of the random walk's,
+        against 0.947 for bayesLife. Part of the form was chosen on these countries, so this is not
+        a blind test.
+      </p>
+
+      <h2>Caveats</h2>
+
+      <p>
+        The forms of the forecasters, and the two third forecasters, were chosen by their errors on
+        part of each data set (on the HMD, start years up to 2010; on WPP, the development half),
+        which favours them there. The HMD's start years 2005&ndash;2015 and WPP's test half were set
+        aside as checks, but both were scored more than once while the forecasters were developed,
+        so neither is untouched by selection.
+      </p>
+
+      <h1>Also in the paper</h1>
+
+      <p>
+        <strong>No types of mortality age pattern.</strong> Sorting country-years by how their
+        schedules depart from the schedule typical at the same life expectancy, a mixture search
+        with four gates finds one type on the HMD: beyond the level and the shape that goes with it,
+        the departures form no groups that recur when other populations are drawn, although mclust's
+        BIC keeps adding clusters up to the largest number tried (15). On WPP it finds two, but 93%
+        of the second cluster's country-years come from tables based on registered deaths, so the
+        split largely follows how the tables are made, and the registration-based countries alone
+        give one type. Both data sets are described instead by the typical schedule at each level
+        and a continuum of departures along three stable signatures (on the HMD: child against adult
+        mortality, the oldest old, and young adults; the oldest-old signature may reflect how the
+        data at the oldest ages are modelled).
+      </p>
+
+      <p>
+        <strong>Eras of change.</strong> Each population's path through this space of level,
+        signatures and sex differential turns many times, and the turns are real: on the HMD 33
+        survive every robustness check, where simulated histories without real turns give at most 8
+        in 95% of cases. But their timing is particular to each population. The turns are not
+        concentrated at any level of life expectancy, documented episodes such as the
+        post-communist mortality crisis and the smoking epidemic match them no better than placebo
+        dates, and whether populations share kinds of change cannot be decided with these data.
+      </p>
+
+      <p>
+        <strong>Wars, epidemics and HIV.</strong> A year of war or epidemic is modelled as the
+        population's baseline plus an intensity times a profile over sex and age, with a profile for
+        each type of event and for each event with enough country-years. A fitter reads the level,
+        the signature scores and any disruption from a single life table; with false positives held
+        to 5%, it detects 62% of detectable disruptions on the HMD and 49% on WPP. On WPP, HIV/AIDS
+        is a disruption type of its own, a profile of excess mortality driven by the untreated
+        prevalence of HIV: it cuts the error of reconstructing held-out HIV-affected life tables to
+        0.54 of an HIV-blind baseline's on the development half (0.61 on the test half). Offered HIV
+        as a hypothesis, the fitter finds it in 98% of the test half's life tables where untreated
+        prevalence is 10% or more, and estimates life expectancy without HIV with a mean absolute
+        error of 2.3 years (3.3 on the test half).
       </p>
 
       <p class="sam-disclaimer">
-        <em>NB:</em> The numerical results presented here are preliminary, drawn from a manuscript
-        in preparation. They can shift as the evaluation is refined and as the comparisons receive
-        external scrutiny. Treat what's
-        reported here as a research preview rather than a settled comparison.
+        <em>NB:</em> The numerical results presented here are interim results from an update of the
+        MDMx working paper on arXiv that is in progress; the update includes the flow-field
+        forecaster and adds the World Population Prospects. They can still shift before it is posted
+        and as the comparisons receive external scrutiny. Treat what's reported here as a research
+        preview rather than a settled comparison.
       </p>
 
       <h1>References &amp; further reading</h1>
@@ -245,7 +757,8 @@
         <li id="ref-un-wpp-2024">
           United Nations, Department of Economic and Social Affairs, Population Division (2024).
           <em>World Population Prospects 2024: Methodology of the United Nations population
-          estimates and projections</em>. UN&nbsp;DESA/POP/2024/DC/NO.10.
+          estimates and projections</em>. UN&nbsp;DESA/POP/2024/DC/NO.&nbsp;10, July 2024 [Advance
+          unedited version].
           <a href="https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf" target="_blank">population.un.org/wpp/.../WPP2024_Methodology-Report_Final.pdf</a>
         </li>
         <li id="ref-hmd-2024">
@@ -291,12 +804,19 @@
           261&ndash;283.
           <a href="https://doi.org/10.1007/s13524-012-0145-5" target="_blank">doi:10.1007/s13524-012-0145-5</a>
         </li>
+        <li id="ref-un-wpp-2024-summary">
+          United Nations, Department of Economic and Social Affairs, Population Division (2024).
+          <em>World Population Prospects 2024: Summary of Results</em>.
+          UN&nbsp;DESA/POP/2024/TR/NO.&nbsp;9. Used with its interim update of 19 January 2026,
+          which revised only Togo's population counts and left every mortality rate unchanged.
+          <a href="https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf" target="_blank">population.un.org/wpp/.../WPP2024_Summary-of-Results.pdf</a>
+        </li>
       </ol>
 
       <div class="sam-note-left" style="margin-top: 14px;">
-        Code, the underlying Quarto computational book, and reproducibility materials will be
-        released with the published paper. Updates and contact:
-        <a href="mailto:work@samclark.net">work@samclark.net</a>. Updated 2026-11-01
+        Code, the computational companions that reproduce every result, and reproducibility
+        materials will be released with the paper. Updates and contact:
+        <a href="mailto:work@samclark.net">work@samclark.net</a>. Updated 2026-11-26
       </div>
 
     </div>

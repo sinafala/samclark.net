@@ -5,7 +5,7 @@
 <head>
   <meta name="author" content="Samuel J. Clark">
   <meta name="description" content="Samuel J. Clark, Professor of Sociology at The Ohio State University, develops methods, software, and data resources to measure mortality and cause of death where data are incomplete.">
-  <meta name="keywords" content="Samuel J. Clark, Samuel Clark, Sam Clark, demography, demographer, epidemiology, epidemiologist, statistics, statistician, Africa, methods, verbal autopsy, Ohio State University, University of Washington, University of Colorado at Boulder, Penn, Caltech, Ohio, Kenya, South Africa, Zambia, Brazil">
+  <meta name="keywords" content="Samuel J. Clark, Samuel Clark, Sam Clark, demography, demographer, sociology, sociologist, epidemiology, epidemiologist, statistics, statistician, Africa, methods, verbal autopsy, Ohio State University, University of Washington, University of Colorado at Boulder, Penn, Caltech, Ohio, Kenya, South Africa, Zambia, Brazil">
   <meta property="og:title" content="Samuel J. Clark">
   <meta property="og:description" content="Samuel J. Clark, Professor of Sociology at The Ohio State University, develops methods, software, and data resources to measure mortality and cause of death where data are incomplete.">
   <meta property="og:url" content="https://samclark.net/">
@@ -80,10 +80,10 @@
         <a href="/site/media/fullsize/sam.jpg" target="_blank"><img class="sam-index" title="Sam" alt="Sam" src="/site/media/thumbs/sam.jpg" width="125"></a>
 
       </div>
-      <div class="column-right-index" style="align-self:center;">
+      <div class="column-right-index">
 
         <h2>
-          I am a formal demographer, epidemiologist, and data scientist. I develop statistical methods, open-source software, and data resources to measure population health – primarily mortality – where the underlying data are incomplete.
+          I am a formal demographer and sociologist. I develop statistical methods, open-source software, and data resources to measure population health – primarily mortality – where the underlying data are incomplete. I use them to study how inequality, households, and migration shape health in sub-Saharan Africa and the US.
         </h2>
 
         <p>
@@ -147,7 +147,7 @@
           <b>Mortality models.</b> Low-dimensional models of age-specific mortality:
           <a href="/site/projects/methods.shtml#svd-comp" target="_parent">SVD-Comp</a>, a version
           of which has been part of UN World Population Prospects since the 2022 revision, and its
-          successor <a href="https://arxiv.org/abs/2603.20518" target="_blank">MDMx</a>, which
+          successor <a href="/site/projects/mdmx.shtml" target="_parent">MDMx</a>, which
           models many populations through time in a single framework to smooth, estimate, and
           forecast mortality. Try the
           <a href="https://samclark.shinyapps.io/mdmx" target="_blank">MDMx app</a>; an interactive
@@ -211,16 +211,24 @@
       <h3>Update to MDMx Mortality Forecasting Work</h3>
 
         <p>
-          Preliminary results from my
+          Interim results from my
           <a href="/site/news-pages/flow-field.shtml" target="_blank">flow-field mortality
-          forecasting</a> work, updated in November 2026: in an evaluation on the Human
-          Mortality Database with forecasts from 1955&ndash;2000, the flow-field method ranked first
-          among twelve forecasters in 90% of the draws of a comprehensive comparison. It kept its
-          lead on forecasts from 2005&ndash;2015 that were held out.
+          forecasting</a> work (26 November 2026), from the update of the arXiv paper in progress,
+          now on two data sets. In an overall comparison of
+          thirteen forecasters on the Human Mortality Database, with forecasts from 1955&ndash;2000,
+          the flow-field trend (the flow-field with the trend of each population's departure from
+          it) ranks first in 99% of the draws at 1&ndash;15 years ahead and in 100% at 16&ndash;25
+          years. On a test half of the countries in the UN's World Population Prospects, a tensor
+          forecast built from the flow-field and MDMx ranks first in 60% of the draws at 1&ndash;15
+          years, against 36% for bayesLife, the UN's own method, which ranks first more often at
+          16&ndash;25 years. Click the table below, or follow this link to the
+          <a href="/site/news-pages/flow-field.shtml" target="_blank">full research preview</a>,
+          which also gives the error and bias of the forecasts up to 50 years ahead and brief
+          summaries of the paper's other results.
         </p>
 
       <div class="sam-image">
-        <a href="/site/news-pages/flow-field.shtml" target="_blank"><img class="mtb" style="width: 70%; height: auto;" title="Forecast comparison by method" alt="Table comparing the flow-field method with six other mortality forecasters and a random-walk yardstick on Human Mortality Database data, forecasts made in real time: share of draws ranked first, mean rank, and error in life expectancy, including held-out forecasts from 2005 to 2015; the flow-field ranks first" src="/site/media/thumbs/method-comparison-table.JPG"></a>
+        <a href="/site/news-pages/flow-field.shtml" target="_blank"><img class="mtb" style="width: 70%; height: auto;" title="Forecast comparison by method: click for the full research preview" alt="Table comparing the flow-field forecasters with other mortality forecasters and a random-walk baseline on the Human Mortality Database and the World Population Prospects, each fitted only to data up to the start of its forecast: share of draws ranked first and mean rank at 1 to 15 and 16 to 25 years ahead, and error in life expectancy; the flow-field trend ranks first on the HMD, and the tensor forecast first on a test half of the WPP countries, ahead of bayesLife" src="/site/media/thumbs/method-comparison-table-2026-11-26.JPG"></a>
       </div>
 
       <h2>2026-10</h2>

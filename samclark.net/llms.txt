@@ -29,6 +29,7 @@ Contact: work@samclark.net
 - [Software](https://samclark.net/site/projects/software.shtml): R and Python packages, apps, and replication code
 - [Small-area estimates](https://samclark.net/site/projects/small-area-estimates.shtml): space-time estimates of under-five mortality from survey data, and the SUMMER package
 - [Africa: epidemiology and demography](https://samclark.net/site/projects/africa-epidemiology-demography.shtml): HIV, the epidemiological transition, and household composition and mortality
+- [MDMx](https://samclark.net/site/projects/mdmx.shtml): Multi-dimensional Mortality, one tensor decomposition of the Human Mortality Database for model life tables, life table fitting, prediction from summary indicators, and mortality forecasting
 - [MDMx working paper](https://arxiv.org/abs/2603.20518): Multi-dimensional Mortality (MDMx): sex-age-specific model life tables, fitting, prediction from summary indicators, and forecasting
 - [Flow-field forecasting working paper](https://arxiv.org/abs/2603.24299): mortality forecasting as a flow field in Tucker decomposition space
 - [MDMx app](https://samclark.shinyapps.io/mdmx): Shiny app implementing the MDMx methods
@@ -37,7 +38,9 @@ Contact: work@samclark.net
 
 - [Full text of the main pages](https://samclark.net/llms-full.txt): the pages above as one markdown file
 - [News](https://samclark.net/site/pages/news.shtml): dated research news and notes since 2021
-- [Flow-field forecasting preview](https://samclark.net/site/news-pages/flow-field.shtml): preliminary real-time comparison of twelve mortality forecasters on the Human Mortality Database (November 2026)
+- [Flow-field forecasting preview](https://samclark.net/site/news-pages/flow-field.shtml): comparison of thirteen mortality forecasters on the Human Mortality Database and the United Nations World Population Prospects, each fitted only to data up to the start of its forecast; interim results from the arXiv update in progress (26 November 2026)
+- [Flow-field forecasting preview, 10 November 2026](https://samclark.net/site/news-pages/flow-field-2026-11-10.shtml): the earlier, superseded preview of the comparison on the Human Mortality Database
+- [Flow-field forecasting preview, 1 November 2026](https://samclark.net/site/news-pages/flow-field-2026-11-01.shtml): the earlier, superseded preview of the same comparison
 - [Flow-field forecasting preview, April 2026](https://samclark.net/site/news-pages/flow-field-2026-04.shtml): the earlier, superseded preview comparing four methods
 - [OSU Department of Sociology publications](https://samclark.net/site/news-pages/osu-sociology-bibliography-2026-11.shtml): searchable, unofficial compilation of published and forthcoming work by members of the department (November 2026)
 - [SVD tutorial](https://samclark.net/site/tutorials/svd-demography.shtml): interactive tutorial on the SVD, SVD-Comp, and Lee–Carter

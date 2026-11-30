@@ -83,6 +83,13 @@
           forms.
         </li>
       </ul>
+      <p>
+        The successor to SVD-Comp is
+        <a href="/site/projects/mdmx.shtml" target="_parent">MDMx</a> (Multi-dimensional Mortality),
+        which extends the component model to a tensor decomposition of mortality by sex, age,
+        population and year, and builds model life tables, life table fitting, prediction from
+        summary indicators and forecasting on it.
+      </p>
 
       <h1>Various probabilisitic methods for population estimation and forecasting</h1>
 

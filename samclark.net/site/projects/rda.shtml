@@ -28,6 +28,9 @@
         <select name="index" onchange="location = this.value; this.selectedIndex = 0;">
           <option>Topic</option>
           <option value="#project">Project</option>
+          <option value="#status">Status</option>
+          <option value="#using">Using the RDA</option>
+          <option value="#team">Team</option>
           <option value="#rda">RDA</option>
           <option value="#background">Background</option>
           <option value="#sci">SCI</option>
@@ -43,45 +46,112 @@
 
   <main>
 
-    <div class="sam-block">
+    <div id="beginning" class="sam-block">
 
       <p id="project">
-        I am leading a project to create a <b>Reference Data Archive</b> for verbal autopsy and
-        other mortality data. The <a href="https://openva.net" target="_blank">openVA Team</a> has
-        played a central role in this project, especially
-        <a href="https://y-chu.github.io" target="_blank">Yue Chu</a> and
-        <a href="https://jarathomas.github.io" target="_blank">Jason Thomas</a>. The archive is
-        hosted at the
-        <a href="https://www.ungeneva.org/en/about/organizations/who" target="_blank">WHO</a>
-        Headquarters in Geneva at
-        <a href="https://data.who.int/rda" target="_blank"><b>https://data.who.int/rda</b></a> and
-        is publicly available to all researchers and VA users. The overall objective is to improve
-        verbal autopsy cause of death ascertainment, especially in routine mortality surveillance.
-        Deaths will come from the <a href="https://champshealth.org" target="_blank">CHAMPS</a> and
-        COMSA projects -
-        <a href="https://publichealth.jhu.edu/institute-for-international-programs/our-work/countrywide-mortality-surveillance-for-action-comsa-in-mozambique" target="_blank">Mozambique</a>
-        and <a href="https://www.healsl.org" target="_blank">Sierra Leone</a>, the sites that are
-        part of the <a href="https://mitsalliance.org" target="_blank">MITS Alliance</a>, and the
-        Brazilian mortality surveillance system (SVO), starting with the city of
-        <a href="https://svoc.usp.br/" target="_blank">S&atilde;o Paulo SVO</a>. The
-        <a href="https://www.gatesfoundation.org" target="_blank">Gates Foundation</a> supported
-        this work and the team has included Doris Ma Fat, Philippe Boucher, and George Vasilache
-        associated with the <em>Data, Digital Health, Analytics and AI Department (DDA)</em> of the
-        WHO; <a href="https://www.ahri.org/scientist/kobus-herbst/" target="_blank">Kobus Herbst</a>
-        and <a href="https://www.linkedin.com/in/brendan-gilbert-6026b949/" target="_blank">Brendan
-        Gilbert</a> at <a href="https://www.ahri.org" target="_blank">AHRI</a>; and
-        <a href="https://www.linkedin.com/in/normangoco/" target="_blank">Norman Goco</a> and
-        <a href="https://www.linkedin.com/in/david-plotner/" target="_blank">David Plotner</a> at
-        <a href="https://www.rti.org" target="_blank">RTI</a>. Below is a more detailed motivation
-        and explanation of the archive.
+        The <b>Reference Data Archive (RDA)</b> is an archive of <em>reference deaths</em> at the
+        <a href="https://www.who.int" target="_blank">WHO</a>: deaths whose cause was established
+        independently, by autopsy, minimally-invasive tissue sampling (MITS) with an expert panel,
+        or medical records, usually alongside a verbal autopsy. They are the data needed to train
+        and validate cause-of-death methods, especially automated verbal autopsy. The RDA has been
+        live at WHO Headquarters in Geneva since 12 December 2025, at
+        <a href="https://data.who.int/rda" target="_blank"><b>https://data.who.int/rda</b></a>
+        (<a href="/site/pages/news.shtml#2025-12-12" target="_parent">News 2025-12-12</a>). I lead
+        the team that created it; the <a href="https://openva.net" target="_blank">openVA Team</a>
+        at Ohio State and WHO's <em>Data, Digital Health, Analytics and AI Department (DDA)</em> run
+        it together. The <a href="https://www.gatesfoundation.org" target="_blank">Gates
+        Foundation</a> funded its creation and its maintenance to date.
       </p>
+
+      <h1 id="status">Status, November 2026 <a href="#beginning" class="back">&#x25B2;</a></h1>
 
       <p>
-        <em>The RDA is now live at WHO</em> - see
-        <a href="/site/pages/news.shtml#2025-12-12" target="_blank">News 2025-12-12</a>.
+        The RDA has two parts. A <em>trusted research environment</em> on WHO premises lets vetted
+        researchers analyze all of the individual-level data in Julia, R or Python; the data never
+        leave it. An online <em>data repository</em> publishes documented datasets, and the results
+        researchers produce in the trusted research environment, under data-use licences. It holds
+        four datasets with 3,178 reference deaths:
+      </p>
+      <ul>
+        <li>
+          S&atilde;o Paulo, Brazil (<a href="https://svoc.usp.br/" target="_blank">SVOC</a>,
+          University of S&atilde;o Paulo), 2016&ndash;2018: 2,265 adult deaths with conventional
+          autopsy and a pathologist's cause; analysis in the trusted research environment.
+        </li>
+        <li>
+          S&atilde;o Paulo, Brazil (SVOC routine), 2025: 292 adult deaths with an adapted WHO 2022
+          verbal autopsy and a pathologist-reviewed cause; analysis in the trusted research
+          environment.
+        </li>
+        <li>
+          Perinatal MITS Nepal (Kaski district; Gandaki Medical College), 2023&ndash;2026: 300
+          perinatal deaths with MITS and a DeCoDe panel cause; licensed download.
+        </li>
+        <li>
+          MakMITSCODE Uganda (Iganga-Mayuge HDSS; Makerere University), 2023&ndash;2026: 321 deaths
+          under age five with MITS, a DeCoDe panel cause and WHO 2022 verbal autopsy narratives;
+          licensed download.
+        </li>
+      </ul>
+      <p>
+        Two more <a href="https://mitsalliance.org" target="_blank">MITS Alliance</a> sites are
+        coming soon, and about 1,000 more deaths from Brazil with the WHO 2022 verbal autopsy, MITS
+        pathology and full autopsy are due by the end of 2026. Each dataset will carry a citable
+        DOI; DOIs are the one piece not yet live.
       </p>
 
-      <h1 id="rda">Reference Data Archive and Verbal Autopsy</h1>
+      <h1 id="using">Using the RDA <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <ul>
+        <li>
+          Start at <a href="https://data.who.int/rda" target="_blank">data.who.int/rda</a>: the
+          repository, the analysis environment, a user guide and two short tutorial videos.
+        </li>
+        <li>
+          Sign in with an <a href="https://orcid.org" target="_blank">ORCID iD</a>, the one identity
+          for both parts.
+        </li>
+        <li>
+          Repository: <a href="https://extranet.who.int/rda/nada" target="_blank">extranet.who.int/rda/nada</a>.
+          Browse the catalogue; to download a dataset, accept its data-use agreement and apply. An
+          RDA administrator reviews the request and emails the link and the citation to use.
+        </li>
+        <li>
+          Trusted research environment: email
+          <a href="mailto:assistance-RDA@who.int">assistance-RDA@who.int</a> with your ORCID iD and
+          a short description of what you want to do.
+        </li>
+        <li>
+          Contributing data: write to the same address. Providers sign a Participation Agreement
+          and, if they want downloads of their individual-level data, a Microdata Use Agreement
+          that sets the terms. Title to the data stays with the provider, and WHO names the
+          contributing institutions and people on the platform.
+        </li>
+        <li>
+          Code: <a href="https://github.com/RDAORG" target="_blank">github.com/RDAORG</a>.
+        </li>
+      </ul>
+
+      <h1 id="team">Team <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <p>
+        The RDA Development Team: Samuel J. Clark (lead),
+        <a href="https://y-chu.github.io" target="_blank">Yue Chu</a> and
+        <a href="https://jarathomas.github.io" target="_blank">Jason Thomas</a> of the openVA Team at
+        The Ohio State University;
+        <a href="https://www.ahri.org/scientist/kobus-herbst/" target="_blank">Kobus Herbst</a> and
+        <a href="https://www.linkedin.com/in/brendan-gilbert-6026b949/" target="_blank">Brendan Gilbert</a>
+        at <a href="https://www.ahri.org" target="_blank">AHRI</a>, who provide technical support;
+        Doris Ma Fat, Philippe Boucher, Dan-George Vasilache, Joven Larin and Mona Sharan at WHO
+        DDA; and <a href="https://www.linkedin.com/in/normangoco/" target="_blank">Norman Goco</a>
+        and <a href="https://www.linkedin.com/in/david-plotner/" target="_blank">David Plotner</a> at
+        <a href="https://www.rti.org" target="_blank">RTI International</a>, who coordinate with
+        the MITS Alliance sites. Data come from SVOC (University of S&atilde;o Paulo) and, through
+        the MITS Alliance, from Perinatal MITS Nepal (Gandaki Medical College) and MakMITSCODE
+        (Makerere University, Iganga-Mayuge HDSS). Below is the motivation for the archive.
+      </p>
+
+      <h1 id="rda">Reference Data Archive and Verbal Autopsy <a href="#beginning" class="back">&#x25B2;</a></h1>
 
       <h2 id="background">General Background</h2>
 
@@ -95,8 +165,8 @@
       <p>
         Best practice for identifying cause of death is an inquiry conducted by a trained physician,
         coroner, or medical examiner supported by pathology, and if necessary, an autopsy. The
-        required resources, human capital, and infrastructure required for this are not widely
-        available in most low- and middle-income countries.
+        resources, human capital, and infrastructure required for this are not widely available in
+        most low- and middle-income countries.
       </p>
       <p>
         Verbal autopsy is a feasible alternative that can be deployed widely. Verbal autopsy is an
@@ -126,7 +196,7 @@
         and a cause assigned through an independent method that does not involve a computer
         algorithm. The physician approach is affected by bias on the part of the physicians and the
         fact that it is fundamentally indirect, removed from the real experience of actual deaths.
-        The reference death approach is uses information provided by real deaths and is thereby a
+        The reference death approach uses information provided by real deaths and is thereby a
         direct reflection of the relationship between signs/symptoms and causes for those specific
         reference deaths. A given set of reference deaths embodies the relationships between the
         specific signs/symptoms that were experienced by those deaths and the specific causes that
@@ -136,11 +206,11 @@
       </p>
       <p>
         Computer algorithms and reference death-based symptom-cause information are the way forward
-        for at-scale verbal autopsy - because it is feasible, reproducible, and with the creation
-        and growth of a representative reference death, will become increasingly accurate in diverse
-        settings. Reasonable algorithms exist - InSilicoVA, InterVA, Tariff 2.0 - but existing
-        reference death-based symptom-cause information is highly limited, not compatible with WHO
-        standard verbal autopsies, and largely devoid of pathology-based information.
+        for at-scale verbal autopsy: they are feasible and reproducible, and with the creation and
+        growth of a representative reference death archive, they will become increasingly accurate
+        in diverse settings. Reasonable algorithms exist - InSilicoVA, InterVA, Tariff 2.0 - but
+        existing reference death-based symptom-cause information is highly limited, not compatible
+        with WHO standard verbal autopsies, and largely devoid of pathology-based information.
       </p>
 
       <h2 id="sci">Symptom-Cause Information and Algorithm Accuracy</h2>
@@ -151,7 +221,7 @@
         method approach - SmartVA Analyze. All three algorithms typically identify the correct
         underlying cause of death up to a maximum of about 60%. There is wide variability in their
         performance depending on both the population from which the deaths come and the
-        symptom-cause information utilized by the algorithm . For these three algorithms, given a
+        symptom-cause information utilized by the algorithm. For these three algorithms, given a
         set of verbal autopsy signs/symptoms, the symptom-cause information is more important than
         the algorithm logic in identifying cause of death.
       </p>
@@ -176,14 +246,14 @@
         minimally-invasive tissue sampling; or acknowledges the fact that the symptom-cause
         relationship varies by epidemiological profile, place, and time. Algorithms under
         development now by the openVA Team address all three potential sources of improvement by
-        building a new latent factor model for verbal autopsy cause classification . This approach
+        building a new latent factor model for verbal autopsy cause classification. This approach
         allows covariates such as minimally-invasive tissue sample-derived indicators (and others)
-        to be directly included in the creation of symptom cause information, and for that
+        to be directly included in the creation of symptom-cause information, and for that
         information to be applied differently in different contexts (domains), thus accounting for
         heterogeneity in epidemiology, place, and time. The effect of the covariates is to sharpen
         the quantification of the relationships between symptoms - including groups of symptoms -
         and causes. Preliminary testing using the Population Health Metrics Research Consortium
-        reference death dataset demonstrate that this new approach may increase overall accuracy of
+        reference death dataset suggests that this new approach may increase overall accuracy of
         verbal autopsy cause classification from roughly 60% to roughly 75% in the absence of
         covariates. The addition of meaningful covariates such as minimally-invasive tissue sampling
         indicators is likely to significantly increase this accuracy and make the process more
@@ -193,22 +263,23 @@
       <h2 id="objective">Overall Objective</h2>
 
       <p>
-        The overall objective of this project is to develop the tools necessary to create a
-        pathology-based reference data archive that will allow verbal autopsy to be a
-        pathology-informed method. When fully populated the pathology-based reference data archive
-        will greatly improve the ability of verbal autopsy to accurately identify cause of death in
-        a wide variety of settings around the world.
+        The overall objective of the project is a pathology-based reference data archive that allows
+        verbal autopsy to be a pathology-informed method. As it fills, the archive will greatly
+        improve the ability of verbal autopsy to accurately identify cause of death in a wide
+        variety of settings around the world.
       </p>
       <p>Specifically, a large, high quality, pathology-based reference data archive:</p>
       <ol>
-        <li>will provide symptom-cause information for computer algorithms that</li>
-        <ol type="a">
-          <li>
-            incorporates pathology-based information from minimally-invasive tissue samples, medical
-            records, or other biomarkers, and
-          </li>
-          <li>is accurate in a wide variety of contexts;</li>
-        </ol>
+        <li>
+          will provide symptom-cause information for computer algorithms that
+          <ol type="a">
+            <li>
+              incorporates pathology-based information from minimally-invasive tissue samples,
+              medical records, or other biomarkers, and
+            </li>
+            <li>is accurate in a wide variety of contexts;</li>
+          </ol>
+        </li>
         <li>
           will allow development, testing, and validation of new computer algorithms for verbal
           autopsy cause classification that are able to utilize pathology-based symptom-cause
@@ -220,7 +291,7 @@
         </li>
         <li>
           will support the continued development and validation of WHO standard verbal autopsy
-          instruments and related materials ; and
+          instruments and related materials; and
         </li>
         <li>
           will provide a key resource to define and support future research on verbal autopsy.
@@ -229,7 +300,7 @@
 
       <h2 id="p-rda">Pathology-based Reference Data Archive</h2>
 
-      <p>The pathology-based reference data archive will consist of deaths having all three of:</p>
+      <p>The ideal reference death in the archive has all three of:</p>
       <ol>
         <li>
           pathology-based biomarkers from minimally-invasive tissue samples (MITS), medical records,
@@ -239,33 +310,38 @@
         <li>WHO standard verbal autopsy signs/symptoms, and</li>
         <li>
           a reference cause assigned using a reliable process that does not involve a verbal autopsy
-          cause-coding computer algorithm - such as traditional autopsy or DeCode panel.
+          cause-coding computer algorithm, such as traditional autopsy or a DeCoDe panel.
         </li>
       </ol>
       <p>
-        For the reference deaths to be useful, the archive infrastructure will provide tools to
-        receive, check, store, and disseminate both the data and the symptom-cause information.
-        Reference deaths will come from a variety of sources and data products will be freely
-        available to the verbal autopsy and minimally-invasive tissue sample communities.
+        For the reference deaths to be useful, the archive's infrastructure provides the tools to
+        receive, check, store, and disseminate both the data and the symptom-cause information
+        derived from them. Data arrive clean, de-identified and documented (protocol, ethics
+        approval, instruments, data dictionary); each source gets a re-runnable ingestion package,
+        and every datum stays linked to its source, protocol and ethics approval. Reference deaths
+        come from a growing range of sources, and data products are available to the verbal
+        autopsy and MITS communities under data-use licences.
       </p>
       <p>
-        Operation of the archive will require a robust governance structure and policies/procedures
-        to organize the activities of the operators, data providers, and data users and ensure that
-        data are handled in an ethical manner. These will be jointly defined/created by the WHO and
-        openVA Team.
+        The archive's governance is in place: a Participation Agreement for data providers, an
+        optional Microdata Use Agreement through which providers set the terms for downloads of
+        their data, review of every access request, and review of every result released from the
+        trusted research environment.
       </p>
 
-      <h1 id="impact">Anticipated Impact</h1>
+      <h1 id="impact">Impact <a href="#beginning" class="back">&#x25B2;</a></h1>
 
       <p>
         WHO standard verbal autopsy tools support the ongoing rapid expansion of verbal autopsy in
         routine use in national-level vital statistics systems in a growing number of low- and
-        middle-income countries. The pathology-based reference data archive will be a global good
-        built on and augmenting WHO standard verbal autopsy tools. The eventual archive will be
-        hosted and operated by the WHO.
+        middle-income countries. The RDA is a global good built on and augmenting WHO standard
+        verbal autopsy tools. It is hosted at WHO, and the plan is a hand-over to routine operation
+        by WHO, with the openVA Team in a supporting role. Its data model can hold far more than
+        reference deaths, such as WHO cause-specific mortality data, life tables, and mortality data
+        from health and demographic surveillance sites, so its scope is widening.
       </p>
 
-      <h1 id="rda-demo">Demonstration of Ingesting and Sharing Data (2025-10)</h1>
+      <h1 id="rda-demo">Demonstration of Ingesting and Sharing Data (2025-10) <a href="#beginning" class="back">&#x25B2;</a></h1>
 
       <p>
         Below is a 10-minute video of Yue Chu demonstrating most of the RDA as we're getting ready

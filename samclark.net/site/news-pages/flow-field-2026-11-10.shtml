@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta name="author" content="Samuel J. Clark">
+  <meta name="description" content="Mortality forecasting as a flow on the Tucker subspace - a research preview from Samuel J. Clark, 10 November 2026, superseded by the 26 November 2026 update.">
+  <meta name="keywords" content="Samuel J. Clark, Sam Clark, mortality forecasting, flow field, Tucker decomposition, Lee-Carter, Hyndman-Ullah, bayesLife, MortCast, Human Mortality Database, MDMx">
+  <meta property="og:title" content="Flow-field mortality forecasting (10 November 2026)">
+  <meta property="og:description" content="Research preview, 10 November 2026: mortality forecasting as a flow on the Tucker subspace.">
+  <title>Samuel Clark - Flow-field mortality forecasting (10 November 2026)</title>
+  <link rel="canonical" href="https://samclark.net/site/news-pages/flow-field-2026-11-10.shtml">
+  <!--#include virtual="/site/includes/header.html" -->
+</head>
+
+<body>
+
+<div class="container">
+
+  <header>
+    <!--#include virtual="/site/includes/nav-links-top.shtml" -->
+    <div class="sam-title">Flow-field Mortality Forecaster</div>
+    <div class="sam-byline">
+      Samuel J. Clark &middot; Research preview of the final draft results, 10 November 2026
+      (superseded by the <a href="/site/news-pages/flow-field.shtml" target="_parent">26 November
+      2026 update</a>; it replaced the
+      <a href="/site/news-pages/flow-field-2026-11-01.shtml" target="_parent">1 November 2026
+      preview</a>)
+    </div>
+  </header>
+
+  <main>
+
+    <div class="sam-block">
+
+      <p class="lead">
+        Modern mortality forecasting follows two main traditions descended from Lee &amp; Carter's
+        seminal 1992 paper [<a href="#ref-lee-carter-1992">1</a>]. One decomposes age-by-time
+        mortality into a few summary patterns and projects those patterns forward. The other models
+        how fast life expectancy improves at each level of life expectancy. We argue that both can
+        be viewed as restricted versions of <em>a single underlying object</em>: a smooth trajectory
+        through a low-dimensional summary of mortality derived from a multi-way decomposition of the
+        sex&nbsp;&times;&nbsp;age&nbsp;&times;&nbsp;country&nbsp;&times;&nbsp;year mortality array.
+        The unrestricted version of this object is the <em>flow-field forecaster</em>. We compare it
+        with the leading existing methods on the Human Mortality Database
+        [<a href="#ref-hmd-2024">6</a>]: each method sees
+        only the data up to the year its forecast starts. The results so far are encouraging.
+      </p>
+
+      <hr class="sam-sep">
+
+      <h1>How we compare forecasts</h1>
+
+      <p>
+        For 43 populations in the HMD, forecasts start every five years from 1900 to 2015 and run 50 years ahead. Twelve forecasters compete. The flow-field is one. MDMx, a companion forecaster built on the same decomposition, Lee&ndash;Carter [<a href="#ref-lee-carter-1992">1</a>], Hyndman
+        &amp; Ullah's functional-data model [<a href="#ref-hyndman-ullah-2007">2</a>], Hyndman,
+        Booth &amp; Yasmeen's coherent functional model
+        [<a href="#ref-hyndman-booth-yasmeen-2013">13</a>], and the bayesLife/MortCast pipeline
+        [<a href="#ref-raftery-chunn-gerland-sevcikova-2013">3</a>, <a href="#ref-sevcikova-li-kantorova-gerland-raftery-2016">4</a>] that the United Nations
+        uses for its mortality forecasts [<a href="#ref-un-wpp-2024">5</a>] make ten more, each
+        fitted both to all past years and to the last 50 (bayesLife from its own Bayesian estimation
+        at every start year). An equal-weight average of the flow-field, MDMx and Lee&ndash;Carter
+        is the twelfth. A random walk with drift is the baseline. Each forecaster is fitted only to
+        the data for years up to its start year, taken from the HMD release of 29 October 2026, and
+        a few inputs, listed in the paper, draw on later years.
+      </p>
+
+      <p>
+        An overall comparison scores each forecaster on five features: life
+        expectancy for each sex, the life expectancy gap between the sexes, the age-specific differences between the
+        sexes, the age pattern of mortality (weighted by where deaths occur, with life expectancy at
+        65), and the calibration of interval forecasts. Every score measures the size of the errors,
+        relative to the baseline, so over- and under-predictions cannot offset each other. The
+        forecasters are ranked over 20,000 random weightings of the five aspects, each with a
+        resampling of the populations, so that no single choice of weights decides the result. The
+        main test uses the forecasts from 1955&ndash;2000 at 1&ndash;15 years ahead. The forecasts
+        from 1900&ndash;1950, and those from 2005&ndash;2015, which reach at most 20 years ahead,
+        are reported separately.
+      </p>
+
+      <h1>What we're seeing so far</h1>
+
+      <p>
+        From 1955&ndash;2000, at 1&ndash;15 years ahead, the flow-field ranks first in 66% of the
+        20,000 draws, ahead of bayesLife fitted to the last 50 years (24%), bayesLife fitted to all
+        years (6%) and the ensemble average (4%), and in 54% when the start years are resampled
+        instead of the populations. Its error in life expectancy is 0.42 years at 1&ndash;5 years
+        ahead and 0.98 years at 11&ndash;15, against 0.48 and 1.55 for the baseline, and it is the
+        only forecaster that beats the baseline on every one of the nine measures. Its lead comes
+        from the longer horizons, because bayesLife fitted to the last 50 years ranks first in the
+        most draws at 1&ndash;5 and 6&ndash;10 years ahead (86% and 44%), and the flow-field only
+        from 11&ndash;15 years ahead (88%).
+      </p>
+
+      <p>
+        bayesLife is the established method closest to the flow-field in idea, because it also makes
+        the pace of improvement depend on the level of life expectancy. Set against it, the
+        flow-field forecasts life expectancy more accurately and with much less bias in every
+        horizon band, from every group of start years. From 1955&ndash;2000, at 1&ndash;15 years
+        ahead, the flow-field's mean error is 0.11 years in absolute value, against 0.66 and 0.76
+        for bayesLife fitted to the last 50 years and to all years. Their interval forecasts are
+        about as well calibrated, and the flow-field needs about four orders of magnitude less
+        computation, a median of 0.09 seconds per start year for all populations against 0.8 hours
+        for bayesLife. However, the two are level on women's life expectancy, and bayesLife is more
+        accurate on the age-specific differences between the sexes.
+      </p>
+
+      <p>
+        On life expectancy alone, the flow-field (first in 54% of the draws) can hardly be told
+        apart from the ensemble (33%), and MDMx, the companion forecaster, does no better than the
+        baseline at 1&ndash;5 years ahead. From 2005&ndash;2015 the flow-field again ranks first
+        (58% of the draws), with bayesLife fitted to all years close behind (42%), and its error is
+        0.25 years at 1&ndash;5 years ahead. Forecasts from the early twentieth century, outside
+        today's regime of mortality decline, are a harder test, and there the result is contested,
+        because the flow-field ranks first in the most draws (44%, ahead of the ensemble's 31%) but
+        the ensemble has the slightly lower mean rank. Finally, the form of the flow-field and
+        MDMx's anchor to the last observed schedule were chosen among alternatives by their errors
+        at start years up to 2010, which favours both in these comparisons.
+      </p>
+
+      <table class="headline">
+        <colgroup>
+          <col class="col-method">
+          <col class="col-cells">
+          <col class="col-num">
+          <col class="col-num">
+          <col class="col-num">
+          <col class="col-num">
+          <col class="col-num">
+        </colgroup>
+        <thead>
+          <tr>
+            <th class="method">Method</th>
+            <th>fitted to</th>
+            <th>first<br><span class="hint">share of draws</span></th>
+            <th>rank<br><span class="hint">mean, of 12</span></th>
+            <th>error<br><span class="hint">1&ndash;5 years</span></th>
+            <th>error<br><span class="hint">11&ndash;15 years</span></th>
+            <th>from 2005<br><span class="hint">1&ndash;5 years</span></th>
+          </tr>
+          <tr class="dir">
+            <th></th>
+            <th>&mdash;</th>
+            <th><span class="arrow">&uarr;</span> higher better</th>
+            <th><span class="arrow">&darr;</span> lower better</th>
+            <th><span class="arrow">&darr;</span> lower better</th>
+            <th><span class="arrow">&darr;</span> lower better</th>
+            <th><span class="arrow">&darr;</span> lower better</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="7" class="grp">Human Mortality Database forecasts</td>
+          </tr>
+          <tr class="ff">
+            <td class="method">Flow-field</td>
+            <td>&mdash;</td>
+            <td>66%</td>
+            <td>1.63</td>
+            <td>0.42</td>
+            <td>0.98</td>
+            <td>0.25</td>
+          </tr>
+          <tr>
+            <td class="method">bayesLife/<wbr>MortCast</td>
+            <td>last 50</td>
+            <td>24%</td>
+            <td>2.40</td>
+            <td>0.45</td>
+            <td>1.34</td>
+            <td>0.32</td>
+          </tr>
+          <tr>
+            <td class="method">Ensemble</td>
+            <td>&mdash;</td>
+            <td>4%</td>
+            <td>3.87</td>
+            <td>0.41</td>
+            <td>1.09</td>
+            <td>0.33</td>
+          </tr>
+          <tr>
+            <td class="method">bayesLife/<wbr>MortCast</td>
+            <td>all years</td>
+            <td>6%</td>
+            <td>3.90</td>
+            <td>0.48</td>
+            <td>1.49</td>
+            <td>0.30</td>
+          </tr>
+          <tr>
+            <td class="method">MDMx</td>
+            <td>all years</td>
+            <td>0%</td>
+            <td>4.64</td>
+            <td>0.49</td>
+            <td>1.38</td>
+            <td>0.29</td>
+          </tr>
+          <tr>
+            <td class="method">Coherent model</td>
+            <td>last 50</td>
+            <td>0%</td>
+            <td>7.38</td>
+            <td>0.63</td>
+            <td>1.60</td>
+            <td>0.54</td>
+          </tr>
+          <tr>
+            <td class="method">Hyndman&ndash;Ullah</td>
+            <td>all years</td>
+            <td>0%</td>
+            <td>8.76</td>
+            <td>0.72</td>
+            <td>1.87</td>
+            <td>0.60</td>
+          </tr>
+          <tr>
+            <td class="method">Lee&ndash;Carter</td>
+            <td>last 50</td>
+            <td>0%</td>
+            <td>10.20</td>
+            <td>0.54</td>
+            <td>1.20</td>
+            <td>0.57</td>
+          </tr>
+          <tr>
+            <td class="method">Random walk</td>
+            <td>all years</td>
+            <td>&mdash;</td>
+            <td>&mdash;</td>
+            <td>0.48</td>
+            <td>1.55</td>
+            <td>0.38</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        First (share of the draws ranked first) and rank (mean rank) come from the overall
+        comparison, for the forecasts from 1955&ndash;2000 at 1&ndash;15 years ahead. Errors are
+        mean absolute errors in life expectancy at birth (the average of the two sexes), in years,
+        at 1&ndash;5 and 11&ndash;15 years ahead. The last column scores the forecasts from
+        2005&ndash;2015 at 1&ndash;5 years ahead. Each method is shown fitted to the period that
+        serves it better (all past years, or the last 50), and bayesLife to both, because each of
+        its fitting periods comes second in one group of start years; the ensemble averages the
+        flow-field, MDMx and Lee&ndash;Carter; the random walk with drift is the baseline, not a
+        competitor.
+      </p>
+
+      <p class="sam-disclaimer">
+        <em>NB:</em> The numerical results presented here come from the final draft of the paper,
+        which will update the MDMx working paper on arXiv and includes the flow-field forecaster.
+        They can still shift before it is posted and as the comparisons receive external scrutiny.
+        Treat what's reported here as a research preview rather than a settled comparison.
+      </p>
+
+      <h1>References &amp; further reading</h1>
+
+      <ol class="refs">
+        <li id="ref-lee-carter-1992">
+          Lee, R.&nbsp;D. &amp; Carter, L.&nbsp;R. (1992). Modeling and forecasting
+          U.S.&nbsp;mortality. <em>Journal of the American Statistical Association</em> 87(419):
+          659&ndash;671.
+          <a href="https://doi.org/10.1080/01621459.1992.10475265" target="_blank">doi:10.1080/01621459.1992.10475265</a>
+        </li>
+        <li id="ref-hyndman-ullah-2007">
+          Hyndman, R.&nbsp;J. &amp; Ullah, M.&nbsp;S. (2007). Robust forecasting of mortality and
+          fertility rates: A functional data approach. <em>Computational Statistics &amp; Data
+          Analysis</em> 51(10): 4942&ndash;4956.
+          <a href="https://doi.org/10.1016/j.csda.2006.07.028" target="_blank">doi:10.1016/j.csda.2006.07.028</a>
+        </li>
+        <li id="ref-raftery-chunn-gerland-sevcikova-2013">
+          Raftery, A.&nbsp;E., Chunn, J.&nbsp;L., Gerland, P. &amp;
+          &Scaron;ev&ccaron;&iacute;kov&aacute;, H. (2013). Bayesian probabilistic projections of
+          life expectancy for all countries. <em>Demography</em> 50(3): 777&ndash;801.
+          <a href="https://doi.org/10.1007/s13524-012-0193-x" target="_blank">doi:10.1007/s13524-012-0193-x</a>
+        </li>
+        <li id="ref-sevcikova-li-kantorova-gerland-raftery-2016">
+          &Scaron;ev&ccaron;&iacute;kov&aacute;, H., Li, N., Kantorov&aacute;, V., Gerland, P. &amp;
+          Raftery, A.&nbsp;E. (2016). Age-specific mortality and fertility rates for probabilistic
+          population projections. In R.&nbsp;Schoen (Ed.), <em>Dynamic Demographic Analysis</em>,
+          pp. 285&ndash;310. Springer.
+          <a href="https://doi.org/10.1007/978-3-319-26603-9_15" target="_blank">doi:10.1007/978-3-319-26603-9_15</a>
+        </li>
+        <li id="ref-un-wpp-2024">
+          United Nations, Department of Economic and Social Affairs, Population Division (2024).
+          <em>World Population Prospects 2024: Methodology of the United Nations population
+          estimates and projections</em>. UN&nbsp;DESA/POP/2024/DC/NO.10.
+          <a href="https://population.un.org/wpp/assets/Files/WPP2024_Methodology-Report_Final.pdf" target="_blank">population.un.org/wpp/.../WPP2024_Methodology-Report_Final.pdf</a>
+        </li>
+        <li id="ref-hmd-2024">
+          Human Mortality Database (2026). Max Planck Institute for Demographic Research (Germany),
+          University of California, Berkeley (USA), and French Institute for Demographic Studies
+          (France). <a href="https://www.mortality.org" target="_blank">www.mortality.org</a>
+        </li>
+        <li id="ref-tucker-1966">
+          Tucker, L.&nbsp;R. (1966). Some mathematical notes on three-mode factor analysis.
+          <em>Psychometrika</em> 31(3): 279&ndash;311.
+          <a href="https://doi.org/10.1007/BF02289464" target="_blank">doi:10.1007/BF02289464</a>
+        </li>
+        <li id="ref-li-lee-2005">
+          Li, N. &amp; Lee, R. (2005). Coherent mortality forecasts for a group of populations: An
+          extension of the Lee&ndash;Carter method. <em>Demography</em> 42(3): 575&ndash;594.
+          <a href="https://doi.org/10.1353/dem.2005.0021" target="_blank">doi:10.1353/dem.2005.0021</a>
+        </li>
+        <li id="ref-li-lee-gerland-2013">
+          Li, N., Lee, R. &amp; Gerland, P. (2013). Extending the Lee&ndash;Carter method to model
+          the rotation of age patterns of mortality decline for long-term projections.
+          <em>Demography</em> 50(6): 2037&ndash;2051.
+          <a href="https://doi.org/10.1007/s13524-013-0232-2" target="_blank">doi:10.1007/s13524-013-0232-2</a>
+        </li>
+        <li id="ref-raftery-lalic-gerland-2014">
+          Raftery, A.&nbsp;E., Lalic, N. &amp; Gerland, P. (2014). Joint probabilistic projection of
+          female and male life expectancy. <em>Demographic Research</em> 30(27): 795&ndash;822.
+          <a href="https://doi.org/10.4054/DemRes.2014.30.27" target="_blank">doi:10.4054/DemRes.2014.30.27</a>
+        </li>
+        <li id="ref-fosdick-hoff-2014">
+          Fosdick, B.&nbsp;K. &amp; Hoff, P.&nbsp;D. (2014). Separable factor analysis with
+          applications to mortality data. <em>Annals of Applied Statistics</em> 8(1): 120&ndash;147.
+          <a href="https://doi.org/10.1214/13-AOAS694" target="_blank">doi:10.1214/13-AOAS694</a>
+        </li>
+        <li id="ref-basellini-camarda-booth-2023">
+          Basellini, U., Camarda, C.&nbsp;G. &amp; Booth, H. (2023). Thirty years on: A review of
+          the Lee&ndash;Carter method for forecasting mortality. <em>International Journal of
+          Forecasting</em> 39(3): 1033&ndash;1049.
+          <a href="https://doi.org/10.1016/j.ijforecast.2022.11.002" target="_blank">doi:10.1016/j.ijforecast.2022.11.002</a>
+        </li>
+        <li id="ref-hyndman-booth-yasmeen-2013">
+          Hyndman, R.&nbsp;J., Booth, H. &amp; Yasmeen, F. (2013). Coherent mortality forecasting:
+          The product-ratio method with functional time series models. <em>Demography</em> 50(1):
+          261&ndash;283.
+          <a href="https://doi.org/10.1007/s13524-012-0145-5" target="_blank">doi:10.1007/s13524-012-0145-5</a>
+        </li>
+      </ol>
+
+      <div class="sam-note-left" style="margin-top: 14px;">
+        Code, the computational companion that reproduces every result, and reproducibility
+        materials will be released with the paper. Updates and contact:
+        <a href="mailto:work@samclark.net">work@samclark.net</a>. Updated 2026-11-10
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer><!--#include virtual="/site/includes/bottom.shtml" --></footer>
+
+</div>
+</body>
+</html>

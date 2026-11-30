@@ -598,7 +598,7 @@ span.big     { font-size: 16px; }
   display:       flex;
   max-width:     575px;
   margin-bottom: 10px;
-  align-items:   center;
+  align-items:   flex-start;   /* image and text both start at the top of the row */
 }
 
 .column-left-index {
@@ -614,6 +614,11 @@ span.big     { font-size: 16px; }
   margin-left:  5px;
   text-align:   left;
 }
+
+/* The row is top-aligned, so drop the top margin of the first element in the
+   text column (the intro h2): its first line then starts level with the top
+   of the image instead of 10 px below it. */
+.column-right-index > :first-child { margin-top: 0; }
 
 /* --- 25 / 75 split for people pages (photo + bio) ---------------- */
 
@@ -928,8 +933,8 @@ a.sam-feedback-btn:focus {
    ============================================================================
    Hanging-indent citation paragraph, plus the search and filter controls
    at the top of bibliography.shtml (driven by /site/js/bib-filter.js; see
-   the header comment there for the page contract). Bibliography page also
-   uses h2.bib-year and h3.bib (see section 5).
+   the header comment there for the page contract) and its Impact panel.
+   Bibliography page also uses h2.bib-year and h3.bib (see section 5).
 
    The controls copy the look of the OSU sociology bibliography's controls
    (page-scoped socbib-* styles in that page): 10-11 px type, #c8c8c8
@@ -1127,6 +1132,73 @@ p.bibfilter-empty {
   .bibfilter-panel { max-height: max(100px, calc(100vh / var(--desktop-zoom) - 245px)); }
 }
 
+/* --- Impact ------------------------------------------------------- */
+
+/* Show impact (the bar's second button, styled as .bibfilter-btn) puts
+   this panel in place of the list: the citation-impact analysis in the
+   CV's words, then the most-cited publications. web_bib.py writes it from
+   the citation-impact results; bib-filter.js shows and hides it. */
+div.bibimpact[hidden] {
+  display: none;
+}
+
+p.bibimpact-lede {
+  margin: 0 0 6px 0;
+}
+
+ul.bibimpact-list {
+  margin:       0 0 10px 0;
+  padding-left: 20px;
+  font-size:    12px;
+}
+
+ul.bibimpact-list li {
+  margin: 0 0 5px 0;
+}
+
+p.bibimpact-note {
+  font-size: 11px;
+  color:     #555;
+}
+
+/* Most-cited publications: title (linked to its entry), citing works, FWCI. */
+table.bibimpact-tab {
+  border-collapse: collapse;
+  width:           100%;
+  font-size:       11px;
+  line-height:     14px;
+}
+
+.bibimpact-tab th {
+  padding:        2px 6px;
+  border-bottom:  1px solid #c8c8c8;
+  font-weight:    normal;
+  color:          #555;
+  text-align:     right;
+  vertical-align: bottom;
+  white-space:    nowrap;
+}
+
+.bibimpact-tab td {
+  padding:              3px 6px;
+  border-bottom:        1px solid #eee;
+  text-align:           right;
+  vertical-align:       top;
+  white-space:          nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.bibimpact-tab th.t,
+.bibimpact-tab td.t {
+  padding-left: 0;
+  text-align:   left;
+  white-space:  normal;
+}
+
+.bibimpact-tab th[title] {
+  cursor: help;
+}
+
 
 /* ============================================================================
    15. PILL NAVIGATION  (legacy)
@@ -1228,6 +1300,54 @@ iframe.biography {
   min-width: 100%;
   height:    300px;
   border:    0;
+}
+
+/* Embedded PDF.js viewer (cv.shtml; options in /site/js/pdf-viewer.js).
+   Same iOS width pair as iframe.biography.
+
+   Phones: the frame runs into the .sam-block edge padding (section 2), so
+   the page gets 24 px more room and the viewer's toolbar has room for Save
+   and Print; it is capped at the screen width less the body's 8 px side
+   margins, which matters only on a 320 px screen.
+
+   Desktop: the frame undoes the body zoom (section 2), so the viewer inside
+   it runs at the browser's own scale. Safari (and WebKit on an iPad) would
+   otherwise zoom the viewer a second time and cut off its right side, and
+   Firefox would draw the PDF blurred. Lengths here are multiplied by the
+   zoom so the frame keeps its size on the page. The viewer's toolbar then
+   shows at normal desktop size, smaller than the zoomed page around it.
+
+   Height: the frame fills what is left of the window under the CV links,
+   so the whole frame is on screen with the footer and only the PDF scrolls
+   (inside the frame). 250 px (phone) and 236 px (desktop) are the header,
+   the CV links and the footer, measured in Chromium, Firefox and WebKit;
+   WebKit's phone footer is the tallest. If the links above the frame
+   change, re-measure: too small a figure makes the page scroll a little as
+   well. svh is the height with the phone's browser bars showing (plain vh
+   first for older browsers). On desktop, vh is in screen pixels here
+   because the frame is unzoomed, so the 236 px is scaled up instead of
+   100vh being divided down (compare .bibfilter-panel). */
+iframe.pdf-viewer {
+  display:       block;
+  width:         1px;
+  min-width:     min(calc(100% + 2 * var(--mobile-edge-pad)), calc(100vw - 16px));
+  height:        max(240px, calc(100vh - 250px));
+  height:        max(240px, calc(100svh - 250px));
+  margin:        6px calc(-1 * var(--mobile-edge-pad)) 4px calc(-1 * var(--mobile-edge-pad));
+  border:        0.5px solid #c8c8c8;
+  border-radius: 3px;
+}
+
+@media (min-width: 780px) {
+  iframe.pdf-viewer {
+    zoom:          calc(1 / var(--desktop-zoom));
+    min-width:     100%;
+    height:        max(calc(240px * var(--desktop-zoom)),
+                       calc(100vh - 236px * var(--desktop-zoom)));
+    margin:        calc(6px * var(--desktop-zoom)) 0px calc(4px * var(--desktop-zoom)) 0px;
+    border-width:  calc(0.5px * var(--desktop-zoom));
+    border-radius: calc(3px * var(--desktop-zoom));
+  }
 }
 
 

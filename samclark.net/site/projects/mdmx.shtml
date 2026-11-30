@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta name="author" content="Samuel J. Clark">
+  <meta name="description" content="Samuel J. Clark's project page for MDMx (Multi-dimensional Mortality): model life tables, life table fitting, prediction from summary indicators and mortality forecasting built on one tensor decomposition of the Human Mortality Database.">
+  <meta name="keywords" content="Samuel J. Clark, Samuel Clark, Sam Clark, MDMx, multi-dimensional mortality, mortality, model life tables, mortality forecasting, flow field, Tucker decomposition, tensor decomposition, SVD, SVD-Comp, life table fitting, Human Mortality Database, demography.">
+  <meta property="og:title" content="MDMx: Multi-dimensional Mortality">
+  <meta property="og:description" content="Sam Clark project: MDMx, one tensor decomposition for model life tables, fitting, prediction from summary indicators, and mortality forecasting">
+  <title>Samuel Clark - MDMx: Multi-dimensional Mortality</title>
+  <link rel="canonical" href="https://samclark.net/site/projects/mdmx.shtml">
+  <!--#include virtual="/site/includes/header.html" -->
+</head>
+
+<body>
+
+<div class="container">
+
+  <header>
+    <!--#include virtual="/site/includes/nav-links-top.shtml" -->
+
+    <div class="sam-title">MDMx: Multi-dimensional Mortality</div>
+
+    <div class="sam-block-index">
+      <h1>
+        Index
+        <select name="index" onchange="location = this.value; this.selectedIndex = 0;">
+          <option>Topic</option>
+          <option value="#project">Project</option>
+          <option value="#status">Status</option>
+          <option value="#data">Data</option>
+          <option value="#framework">One basis</option>
+          <option value="#forecasting">Two forecasters</option>
+          <option value="#evaluation">Evaluation</option>
+          <option value="#theory">Mortality change</option>
+          <option value="#limits">Limits and next steps</option>
+          <option value="#background">Background</option>
+          <option value="#links">Papers and links</option>
+        </select>
+      </h1>
+    </div>
+
+  </header>
+
+  <main>
+
+    <div id="beginning" class="sam-block">
+
+      <p id="project">
+        <b>MDMx</b>, for <em>Multi-dimensional Mortality</em>, builds model life tables, life table
+        fitting, the prediction of mortality schedules from summary indicators, and mortality
+        forecasting on one decomposition of the
+        <a href="https://www.mortality.org" target="_blank">Human Mortality Database</a> (HMD).
+        Mortality is treated as a single four-dimensional array, indexed by sex, single year of age,
+        population and calendar year, and a Tucker tensor decomposition of it gives sex and age
+        bases that every population and year share. Each observed mortality schedule of the two
+        sexes then becomes a small matrix of coordinates in one common space, and every tool below
+        works in that space. MDMx is the successor to my
+        <a href="/site/projects/methods.shtml#svd-comp" target="_parent">SVD-Comp</a> component
+        model of mortality.
+      </p>
+
+      <h1 id="status">Status, November 2026 <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <p>
+        MDMx was first written up in two arXiv working papers in March 2026: the framework paper,
+        <a href="https://arxiv.org/abs/2603.20518" target="_blank">Multi-dimensional Mortality
+        (MDMx): Sex-Age-Specific Model Life Tables, Fitting, Prediction from Summary Mortality
+        Indicators, and Forecasting</a>, and a companion on forecasting,
+        <a href="https://arxiv.org/abs/2603.24299" target="_blank">Mortality Forecasting as a Flow
+        Field in Tucker Decomposition Space</a>. The
+        <a href="https://samclark.shinyapps.io/mdmx" target="_blank">MDMx app</a> accompanied them,
+        and since 10 November 2026 it implements the revision described below.
+      </p>
+
+      <p>
+        I am now finishing a thorough revision of the framework paper. It is estimated throughout
+        from the HMD release of 29 October 2026, includes the flow-field forecaster beside MDMx's
+        own, and evaluates both against established forecasting methods from rolling origins. This
+        page describes that revision, from the draft of 9 November 2026. The revised article will be
+        posted together with its code, a single Python package, and a computational companion, a
+        Quarto book that reproduces every figure, table and number in the article.
+      </p>
+
+      <p class="sam-disclaimer">
+        <em>NB:</em> The results on this page come from a manuscript in preparation, and they can
+        change before it is posted.
+      </p>
+
+      <h1 id="data">The data <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <p>
+        Everything is estimated from one release of the HMD, which computes period life tables from
+        official death counts and population estimates with one documented method. Of its 50
+        populations, 48 are used, from 41 countries and territories. Their series run from 1751 to
+        2025 but differ widely in length: Sweden's starts in 1751, while only 12 start before 1900.
+        The quantity modelled is the logit of the probability of dying at each single year of age
+        from 0 to 109, for females and males. Of 4,596 curated country-years, 540 are years of war,
+        epidemic or other crisis. They are kept out of the decomposition, and the wars and epidemics
+        are modelled separately.
+      </p>
+
+      <h1 id="framework">One basis for every task <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <p>
+        The sex and age bases are estimated from the observed schedules alone, with no parametric
+        form in age or in time, and each observed country-year keeps its own coordinates in them.
+        With 50 age components those coordinates represent the observed schedules with a root mean
+        squared error of 0.052 on the logit scale, and their life expectancy differs from the
+        observed by 0.021 years on average. The decomposition is used to obtain the shared basis,
+        not to compress the data. Every schedule the framework generates, fits, predicts or
+        forecasts is a combination of the same age patterns for both sexes, apart from the
+        disruption profile of an exceptional year and the detail that a forecast keeps from the last
+        observed schedule.
+      </p>
+
+      <div class="sam-image">
+        <img class="mtb" title="The first six MDMx age basis functions" alt="Six small line charts of the first six of the 50 MDMx age basis functions, by age from 0 to 109. The first is negative at almost every age, lowest around age 10, and near zero at the oldest ages; each later one changes sign" src="/site/media/thumbs/mdmx-age-basis.png"><strong>Figure&nbsp;1.</strong>
+        The first six of the 50 age basis functions, after smoothing (green) and before (thin grey).
+        The first is close to the mean observed schedule and carries the level of mortality. Each
+        later one changes sign, so it moves mortality between age groups and leaves the level to the
+        first.
+      </div>
+
+      <p>
+        Built on the basis:
+      </p>
+
+      <ul>
+        <li>
+          <b>A typology of mortality age patterns.</b> Country-years are clustered on how their
+          schedules depart from the schedule that is typical at the same life expectancy. There are
+          five clusters, one of which collects the noisy schedules of small populations. The
+          typology is stable across refits but not when the populations are resampled, so it
+          describes these populations and does not claim types that other populations would
+          reproduce.
+        </li>
+        <li>
+          <b>Model life tables at any level of mortality.</b> For a type and a target life
+          expectancy, MDMx generates the schedule of both sexes, calibrated so that its life
+          expectancy is the target exactly.
+        </li>
+        <li>
+          <b>Exceptional mortality.</b> A year of war or epidemic is a baseline plus an intensity
+          times a profile over sex and age. One profile per type serves wars and enteric pandemics
+          about as well as one per event; respiratory pandemics differ, because the 1918 influenza
+          struck young adults and COVID-19 the old.
+        </li>
+        <li>
+          <b>A life table fitter.</b> Given one life table and nothing else, the fitter estimates
+          its type, its level and whether a disruption is present. On schedules it has not seen, at
+          5% false positives, it detects 49% of the detectable disruptions, in a median of 2.4
+          milliseconds. From one schedule alone, a disruption is hard to tell from a change of
+          level.
+        </li>
+        <li>
+          <b>Prediction from summary indicators.</b> A neural network predicts the full schedule of
+          both sexes from child mortality (the probability of dying before age 5), or from child and
+          adult mortality (adding the probability of dying between ages 15 and 60), and its
+          predictions reproduce their inputs exactly. This is SVD-Comp rewritten in the Tucker
+          framework; on populations it has not seen, it is as accurate as Log-Quad and SVD-Comp.
+        </li>
+      </ul>
+
+      <h1 id="forecasting">Two forecasters <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <p>
+        Both forecasters produce the complete schedule of both sexes, at all 110 ages, for every
+        year ahead. They work in the same space, the leading five principal components of the
+        coordinates, and both keep the detail of the population's last observed schedule.
+      </p>
+
+      <ul>
+        <li>
+          <b>Anchored MDMx</b> extrapolates each population's own trend, damped and pulled towards
+          the drift of all populations.
+        </li>
+        <li>
+          <b>The flow field</b> moves each population along the paths that populations at the same
+          level of mortality followed. Its level moves at the speed observed at that level, pooled
+          over all populations, and, beyond the levels the leading populations have reached, at
+          their recent pace. The rest of the age pattern follows a shape law of the level.
+        </li>
+      </ul>
+
+      <p>
+        Like bayesLife, the method the United Nations uses to forecast life expectancy, the flow
+        field makes the pace of improvement depend on the level of mortality. Unlike bayesLife, it
+        forecasts the whole schedule of both sexes jointly, with one speed for all populations,
+        estimated without a parametric form.
+      </p>
+
+      <h1 id="evaluation">How the forecasters compare <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <p>
+        Twelve entries are compared from forecast origins every five years from 1900 to 2015:
+        anchored MDMx, the flow field, Lee&ndash;Carter, the functional model of Hyndman and Ullah,
+        the coherent functional model of Hyndman, Booth and Yasmeen, bayesLife, and an equally
+        weighted ensemble of anchored MDMx, the flow field and Lee&ndash;Carter. All but the flow
+        field and the ensemble are fitted both to all years and to the last 50. Each model is fitted
+        only to data for years up to its origin, with a few exceptions that the article lists. The
+        overall comparison ranks the entries on five families of measures (life expectancy of each
+        sex, the gap between the sexes, the sex differences by age, the age pattern, and the
+        prediction intervals) over 20,000 random draws of the families' weights, each with the
+        populations resampled.
+      </p>
+
+      <div class="sam-keyfinding">
+        <h3 class="kf">The headline</h3>
+        <p>
+          From origins 1955&ndash;2000, at horizons of 1&ndash;15 years, the flow field ranks first
+          overall in 66% of the draws, ahead of bayesLife fitted to the last 50 years (24%). Against
+          bayesLife, the established method closest to it in idea, the flow field forecasts life
+          expectancy more accurately and with much less bias, with intervals about as well
+          calibrated, in 0.09 seconds per origin against a median of 0.8 hours: four orders of
+          magnitude less computation.
+        </p>
+      </div>
+
+      <p>
+        The lead is narrower than those shares suggest:
+      </p>
+
+      <ul>
+        <li>
+          It depends on the horizon. bayesLife fitted to the last 50 years is first at 1&ndash;5
+          years ahead (86% of the draws) and at 6&ndash;10 years (44%, against 35% for the flow
+          field); the flow field is first at 11&ndash;15 years (88%).
+        </li>
+        <li>
+          On the error of life expectancy alone, the flow field cannot be told apart from the
+          ensemble, nor from Lee&ndash;Carter started at the observed rates of the jump-off year,
+          and at 1&ndash;5 years ahead the leading methods differ by hundredths of a year.
+        </li>
+        <li>
+          Anchored MDMx is in fifth and sixth place of the twelve, and at the shortest horizons it
+          does no better than a random walk with drift.
+        </li>
+        <li>
+          From the early origins, 1900&ndash;1950, the comparison is contested between the flow
+          field and the ensemble. From the recent origins, 2005&ndash;2015, which reach at most 20
+          years ahead, the flow field is first in 58% of the draws and bayesLife fitted to all years
+          in 42%.
+        </li>
+        <li>
+          The flow field's form and MDMx's anchor were selected on origins up to 2010, which favours
+          them.
+        </li>
+        <li>
+          At long horizons every structured forecaster under-predicts life expectancy, mainly
+          because old-age mortality fell faster than any of them carried forward.
+        </li>
+      </ul>
+
+      <p>
+        The <a href="/site/news-pages/flow-field.shtml" target="_parent">research preview</a>,
+        updated on 26 November 2026, reports interim results from the arXiv update in progress,
+        which adds the World Population Prospects and a third forecaster on each data set; where its
+        numbers differ from those here, the preview's are the later ones. Its
+        <a href="/site/news-pages/flow-field-2026-11-10.shtml" target="_parent">10 November
+        version</a> summarises the same results as this page, and its
+        <a href="/site/news-pages/flow-field-2026-11-01.shtml" target="_parent">1 November
+        version</a> an earlier state of this evaluation.
+      </p>
+
+      <h1 id="theory">What the flow field says about mortality change <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <p>
+        Fitted to all the data, the flow field implies an annual gain in life expectancy at every
+        level of life expectancy, which can be read against what is known about mortality change.
+        The implied gain rises to 0.44 years a year at a life expectancy of 59 and slows once life
+        expectancy passes about 70. A dip near 71 comes mostly from the stagnation of the 14
+        populations of Central and Eastern Europe, which a speed pooled over all populations reads
+        as a property of the level. Along the same path the gap between female and male life
+        expectancy widens and then narrows: 3.2 years at a life expectancy of 45, 7.2 years at 70
+        and 5.3 at 80. The sources of the gains rotate from the young to the old, with ages
+        0&ndash;14 giving 68% of a gain at a life expectancy of 45 and 6% at 80, and ages 65 and
+        over 4% and 58%.
+      </p>
+
+      <div class="sam-image">
+        <img class="mtb" title="The pace of improvement and the gap between the sexes against the level of life expectancy" alt="Two scatter plots against life expectancy at birth from about 20 to 85 years. Left: the annual gain in life expectancy, with the flow field's implied gain rising to a peak near 59, dipping near 71 and settling near 0.2 years per year. Right: female minus male life expectancy, rising from about 3 years to a peak near 70 and then narrowing" src="/site/media/thumbs/mdmx-flow-field-pace.png"><strong>Figure&nbsp;2.</strong>
+        What the flow field fitted to all the data implies. <em>Left:</em> the annual gain in life
+        expectancy against its level, observed (grey points; dots are medians, open squares the
+        medians without Central and Eastern Europe) and implied by the flow field (solid line;
+        dashed, refitted without those populations). The dotted vertical line marks the frontier
+        point, beyond which few populations show how mortality improved. <em>Right:</em> female
+        minus male life expectancy against the level, in the same way.
+      </div>
+
+      <h1 id="limits">Limits and next steps <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <p>
+        The HMD is not globally representative. Its populations are mostly European, with several
+        other high-income countries, and it includes no country of sub-Saharan Africa, South Asia or
+        South-East Asia and little of Latin America. Other data are needed to apply the bases, the
+        typology, the disruption profiles and the forecasters elsewhere, for example where HIV/AIDS
+        has produced age patterns with no analogue in the HMD.
+      </p>
+
+      <p>
+        The next step is a second data set, the single-age life tables of the United Nations' World
+        Population Prospects, which cover every country. For the forecasters, most of the remaining
+        error lies in the pace of improvement at old ages and at the frontier. Beyond forecasting,
+        the framework can supply the mortality input of population projections, and the same
+        decomposition can be applied to fertility, so that the components of population change share
+        one framework.
+      </p>
+
+      <h1 id="background">Background <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <p>
+        MDMx is the latest step in work that began with
+        <a href="/site/cv/clark-2001_phd_an-investigation-into-the-impact-of-hiv-on-population-dynamics-in-africa.pdf" target="_blank">my
+        dissertation</a>, where I used the singular value decomposition (SVD) to build a component
+        model of mortality and applied it to the mortality of 19 sites of the INDEPTH Network in
+        Africa and Asia, at a time when no model life table system represented sub-Saharan Africa. A
+        later working paper used model-based clustering to find typical age patterns of mortality in
+        the HMD and built a system of model life tables on them
+        (<a href="/site/pages/bibliography.shtml#clarkSharrow2011" target="_parent">Clark and
+        Sharrow, 2011</a>).
+        <a href="/site/projects/methods.shtml#svd-comp" target="_parent">SVD-Comp</a> then predicted
+        complete single-year-of-age schedules from child mortality, or from child and adult
+        mortality; a version of it has been part of the United Nations' World Population Prospects
+        since the 2022 revision.
+      </p>
+
+      <p>
+        Those methods work on mortality flattened into a matrix, which gives each sex, or each
+        population, a basis of its own. MDMx keeps sex, age, population and year apart, so that the
+        sex and age bases are shared while each country-year keeps coordinates of its own. An
+        interactive <a href="/site/tutorials/svd-demography.shtml" target="_parent">tutorial</a>
+        explains the SVD, SVD-Comp, and how MDMx extends them.
+      </p>
+
+      <h1 id="links">Papers and links <a href="#beginning" class="back">&#x25B2;</a></h1>
+
+      <ul>
+        <li>
+          <a href="https://arxiv.org/abs/2603.20518" target="_blank">Multi-dimensional Mortality
+          (MDMx): Sex-Age-Specific Model Life Tables, Fitting, Prediction from Summary Mortality
+          Indicators, and Forecasting</a>, arXiv:2603.20518 (March 2026); the revision described
+          here will update it.
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2603.24299" target="_blank">Mortality Forecasting as a Flow
+          Field in Tucker Decomposition Space</a>, arXiv:2603.24299 (March 2026).
+        </li>
+        <li>
+          <a href="https://samclark.shinyapps.io/mdmx" target="_blank">MDMx app</a> (Shiny), updated
+          on 10 November 2026 to the revision described here.
+        </li>
+        <li>
+          <a href="/site/news-pages/flow-field.shtml" target="_parent">Flow-field research
+          preview</a> (updated 26 November 2026).
+        </li>
+        <li>
+          <a href="/site/tutorials/svd-demography.shtml" target="_parent">SVD tutorial</a>: the SVD,
+          SVD-Comp and MDMx.
+        </li>
+        <li>
+          <a href="/site/projects/methods.shtml#svd-comp" target="_parent">SVD-Comp</a>, the
+          component model that MDMx extends.
+        </li>
+        <li>
+          <a href="https://www.mortality.org" target="_blank">Human Mortality Database</a>, the
+          source of the data.
+        </li>
+      </ul>
+
+    </div>
+
+  </main>
+
+  <footer><!--#include virtual="/site/includes/bottom.shtml" --></footer>
+
+</div>
+</body>
+</html>
